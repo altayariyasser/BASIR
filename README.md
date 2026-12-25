@@ -1,4 +1,4 @@
-﻿# BASIR · بصير
+# BASIR · بصير
 Arabic and English voice coaching for hands-on assembly. A trainee can ask “خلصت؟” and the coach checks the visible result before advancing. It can request a clearer view, explain a known mistake and check the fix.
 
 [Walkthrough, architecture, dataset review and five-day plan](DESIGN.md)
@@ -6,7 +6,7 @@ Arabic and English voice coaching for hands-on assembly. A trainee can ask “خ
 **Stage** · Research and model selection. The app is in design. No safety certification or verification of hidden mechanical conditions.
 
 ## Benchmark results
-Scores are pending measurement. Rank by false approvals first, then useful feedback, delay and memory within each device.
+Measured RTX 4070 scores are in the [desktop benchmark report](benchmarks/desktop_4070/README.md). Laptop scores are kept separately. Rank by false approvals first, then useful feedback, delay and memory within each device.
 
 | Engine | Starting point | Alternatives | Test |
 |---|---|---|---|

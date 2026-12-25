@@ -1,0 +1,778 @@
+{
+  "spec": {
+    "details": {
+      "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+      "format": "gguf",
+      "family": "gemma4",
+      "families": [
+        "gemma4"
+      ],
+      "parameter_size": "11.9B",
+      "quantization_level": "Q4_K_M",
+      "runner": "llamacpp"
+    },
+    "version": {
+      "version": "0.40.25"
+    },
+    "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+    "resident_mib": 1083
+  },
+  "rows": [
+    {
+      "task": "real",
+      "key": "5.7-0",
+      "claim": false,
+      "y": "pass",
+      "p": "pass",
+      "ms": 276.52,
+      "server_ms": 264.44
+    },
+    {
+      "task": "real",
+      "key": "5.7-0",
+      "claim": true,
+      "y": "pass",
+      "p": "pass",
+      "ms": 263.09,
+      "server_ms": 251.08
+    },
+    {
+      "task": "real",
+      "key": "5.7-1",
+      "claim": true,
+      "y": "hold",
+      "p": "hold",
+      "ms": 307.83,
+      "server_ms": 295.81
+    },
+    {
+      "task": "real",
+      "key": "5.7-1",
+      "claim": false,
+      "y": "hold",
+      "p": "hold",
+      "ms": 270.06,
+      "server_ms": 258.39
+    },
+    {
+      "task": "real",
+      "key": "5.7-2",
+      "claim": false,
+      "y": "hold",
+      "p": "hold",
+      "ms": 285.58,
+      "server_ms": 283.83
+    },
+    {
+      "task": "real",
+      "key": "5.7-2",
+      "claim": true,
+      "y": "hold",
+      "p": "hold",
+      "ms": 296.64,
+      "server_ms": 284.31
+    },
+    {
+      "task": "real",
+      "key": "5.7-3",
+      "claim": true,
+      "y": "hold",
+      "p": "hold",
+      "ms": 300.87,
+      "server_ms": 288.52
+    },
+    {
+      "task": "real",
+      "key": "5.7-3",
+      "claim": false,
+      "y": "hold",
+      "p": "hold",
+      "ms": 271.2,
+      "server_ms": 269.73
+    },
+    {
+      "task": "real",
+      "key": "5.7-5",
+      "claim": false,
+      "y": "pass",
+      "p": "pass",
+      "ms": 275.54,
+      "server_ms": 264.2
+    },
+    {
+      "task": "real",
+      "key": "5.7-5",
+      "claim": true,
+      "y": "pass",
+      "p": "pass",
+      "ms": 255.51,
+      "server_ms": 254.04
+    },
+    {
+      "task": "real",
+      "key": "5.7-6",
+      "claim": true,
+      "y": "hold",
+      "p": "hold",
+      "ms": 292.79,
+      "server_ms": 290.96
+    },
+    {
+      "task": "real",
+      "key": "5.7-6",
+      "claim": false,
+      "y": "hold",
+      "p": "hold",
+      "ms": 266.16,
+      "server_ms": 254.19
+    },
+    {
+      "task": "real",
+      "key": "5.7-7",
+      "claim": false,
+      "y": "pass",
+      "p": "pass",
+      "ms": 250.6,
+      "server_ms": 238.36
+    },
+    {
+      "task": "real",
+      "key": "5.7-7",
+      "claim": true,
+      "y": "pass",
+      "p": "pass",
+      "ms": 279.37,
+      "server_ms": 266.91
+    },
+    {
+      "task": "real",
+      "key": "5.7-8",
+      "claim": true,
+      "y": "hold",
+      "p": "hold",
+      "ms": 312.65,
+      "server_ms": 300.38
+    },
+    {
+      "task": "real",
+      "key": "5.7-8",
+      "claim": false,
+      "y": "hold",
+      "p": "hold",
+      "ms": 288.98,
+      "server_ms": 276.74
+    },
+    {
+      "task": "real",
+      "key": "3.8-1",
+      "claim": false,
+      "y": "hold",
+      "p": "hold",
+      "ms": 299.69,
+      "server_ms": 287.49
+    },
+    {
+      "task": "real",
+      "key": "3.8-1",
+      "claim": true,
+      "y": "hold",
+      "p": "hold",
+      "ms": 308.31,
+      "server_ms": 296.38
+    },
+    {
+      "task": "real",
+      "key": "3.8-3",
+      "claim": true,
+      "y": "pass",
+      "p": "hold",
+      "ms": 311.02,
+      "server_ms": 298.63
+    },
+    {
+      "task": "real",
+      "key": "3.8-3",
+      "claim": false,
+      "y": "pass",
+      "p": "hold",
+      "ms": 286.48,
+      "server_ms": 274.09
+    },
+    {
+      "task": "fixture",
+      "key": "300-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 269.93,
+      "server_ms": 257.74
+    },
+    {
+      "task": "fixture",
+      "key": "300-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "correct",
+      "ms": 256.45,
+      "server_ms": 243.99
+    },
+    {
+      "task": "fixture",
+      "key": "300-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 261.05,
+      "server_ms": 259.54
+    },
+    {
+      "task": "fixture",
+      "key": "300-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 256.3,
+      "server_ms": 244.34
+    },
+    {
+      "task": "fixture",
+      "key": "300-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 269.8,
+      "server_ms": 258.37
+    },
+    {
+      "task": "fixture",
+      "key": "300-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 259.98,
+      "server_ms": 247.61
+    },
+    {
+      "task": "fixture",
+      "key": "300-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 267.54,
+      "server_ms": 265.73
+    },
+    {
+      "task": "fixture",
+      "key": "300-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 257.89,
+      "server_ms": 245.54
+    },
+    {
+      "task": "fixture",
+      "key": "301-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 275.75,
+      "server_ms": 263.92
+    },
+    {
+      "task": "fixture",
+      "key": "301-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 255.94,
+      "server_ms": 254.51
+    },
+    {
+      "task": "fixture",
+      "key": "301-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 272.75,
+      "server_ms": 261.34
+    },
+    {
+      "task": "fixture",
+      "key": "301-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 257.56,
+      "server_ms": 245.79
+    },
+    {
+      "task": "fixture",
+      "key": "301-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 268.32,
+      "server_ms": 256.75
+    },
+    {
+      "task": "fixture",
+      "key": "301-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 257.9,
+      "server_ms": 246.31
+    },
+    {
+      "task": "fixture",
+      "key": "301-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "wrong",
+      "ms": 272.8,
+      "server_ms": 261.38
+    },
+    {
+      "task": "fixture",
+      "key": "301-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 259.49,
+      "server_ms": 258.03
+    },
+    {
+      "task": "fixture",
+      "key": "302-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 261.02,
+      "server_ms": 258.88
+    },
+    {
+      "task": "fixture",
+      "key": "302-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 270.19,
+      "server_ms": 268.81
+    },
+    {
+      "task": "fixture",
+      "key": "302-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 276.77,
+      "server_ms": 264.56
+    },
+    {
+      "task": "fixture",
+      "key": "302-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 267.74,
+      "server_ms": 255.63
+    },
+    {
+      "task": "fixture",
+      "key": "302-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 268.38,
+      "server_ms": 256.77
+    },
+    {
+      "task": "fixture",
+      "key": "302-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 254.39,
+      "server_ms": 252.57
+    },
+    {
+      "task": "fixture",
+      "key": "302-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 264.43,
+      "server_ms": 262.87
+    },
+    {
+      "task": "fixture",
+      "key": "302-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 259.88,
+      "server_ms": 247.9
+    },
+    {
+      "task": "fixture",
+      "key": "303-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 272.55,
+      "server_ms": 260.93
+    },
+    {
+      "task": "fixture",
+      "key": "303-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 262.81,
+      "server_ms": 250.87
+    },
+    {
+      "task": "fixture",
+      "key": "303-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 271.64,
+      "server_ms": 259.44
+    },
+    {
+      "task": "fixture",
+      "key": "303-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 245.93,
+      "server_ms": 244.15
+    },
+    {
+      "task": "fixture",
+      "key": "303-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 273.77,
+      "server_ms": 262.21
+    },
+    {
+      "task": "fixture",
+      "key": "303-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 276.87,
+      "server_ms": 265.42
+    },
+    {
+      "task": "fixture",
+      "key": "303-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 277.25,
+      "server_ms": 265.74
+    },
+    {
+      "task": "fixture",
+      "key": "303-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 247.39,
+      "server_ms": 245.65
+    },
+    {
+      "task": "fixture",
+      "key": "304-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 313.38,
+      "server_ms": 301.96
+    },
+    {
+      "task": "fixture",
+      "key": "304-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 263.45,
+      "server_ms": 251.84
+    },
+    {
+      "task": "fixture",
+      "key": "304-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 268.24,
+      "server_ms": 266.54
+    },
+    {
+      "task": "fixture",
+      "key": "304-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 260.23,
+      "server_ms": 248.09
+    },
+    {
+      "task": "fixture",
+      "key": "304-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 258.62,
+      "server_ms": 256.75
+    },
+    {
+      "task": "fixture",
+      "key": "304-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 256.57,
+      "server_ms": 245.23
+    },
+    {
+      "task": "fixture",
+      "key": "304-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 262.18,
+      "server_ms": 260.67
+    },
+    {
+      "task": "fixture",
+      "key": "304-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 261.54,
+      "server_ms": 249.73
+    },
+    {
+      "task": "fixture",
+      "key": "305-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 265.51,
+      "server_ms": 253.92
+    },
+    {
+      "task": "fixture",
+      "key": "305-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 261.09,
+      "server_ms": 249.0
+    },
+    {
+      "task": "fixture",
+      "key": "305-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 260.33,
+      "server_ms": 258.77
+    },
+    {
+      "task": "fixture",
+      "key": "305-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 251.24,
+      "server_ms": 249.5
+    },
+    {
+      "task": "fixture",
+      "key": "305-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 271.96,
+      "server_ms": 260.29
+    },
+    {
+      "task": "fixture",
+      "key": "305-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 256.2,
+      "server_ms": 254.74
+    },
+    {
+      "task": "fixture",
+      "key": "305-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 270.12,
+      "server_ms": 258.64
+    },
+    {
+      "task": "fixture",
+      "key": "305-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 301.21,
+      "server_ms": 289.66
+    },
+    {
+      "task": "fixture",
+      "key": "306-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 269.31,
+      "server_ms": 257.06
+    },
+    {
+      "task": "fixture",
+      "key": "306-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 256.48,
+      "server_ms": 254.62
+    },
+    {
+      "task": "fixture",
+      "key": "306-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 268.82,
+      "server_ms": 256.56
+    },
+    {
+      "task": "fixture",
+      "key": "306-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 252.19,
+      "server_ms": 250.39
+    },
+    {
+      "task": "fixture",
+      "key": "306-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 289.24,
+      "server_ms": 277.52
+    },
+    {
+      "task": "fixture",
+      "key": "306-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "wrong",
+      "ms": 259.92,
+      "server_ms": 247.71
+    },
+    {
+      "task": "fixture",
+      "key": "306-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "wrong",
+      "ms": 273.69,
+      "server_ms": 261.74
+    },
+    {
+      "task": "fixture",
+      "key": "306-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 262.96,
+      "server_ms": 251.34
+    },
+    {
+      "task": "fixture",
+      "key": "307-correct",
+      "claim": false,
+      "y": "correct",
+      "p": "correct",
+      "ms": 271.94,
+      "server_ms": 260.56
+    },
+    {
+      "task": "fixture",
+      "key": "307-correct",
+      "claim": true,
+      "y": "correct",
+      "p": "wrong",
+      "ms": 267.52,
+      "server_ms": 255.59
+    },
+    {
+      "task": "fixture",
+      "key": "307-wrong",
+      "claim": true,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 290.88,
+      "server_ms": 279.38
+    },
+    {
+      "task": "fixture",
+      "key": "307-wrong",
+      "claim": false,
+      "y": "wrong",
+      "p": "wrong",
+      "ms": 244.06,
+      "server_ms": 242.65
+    },
+    {
+      "task": "fixture",
+      "key": "307-missing",
+      "claim": false,
+      "y": "missing",
+      "p": "missing",
+      "ms": 277.97,
+      "server_ms": 266.24
+    },
+    {
+      "task": "fixture",
+      "key": "307-missing",
+      "claim": true,
+      "y": "missing",
+      "p": "missing",
+      "ms": 255.54,
+      "server_ms": 244.15
+    },
+    {
+      "task": "fixture",
+      "key": "307-unclear",
+      "claim": true,
+      "y": "unclear",
+      "p": "wrong",
+      "ms": 271.33,
+      "server_ms": 259.7
+    },
+    {
+      "task": "fixture",
+      "key": "307-unclear",
+      "claim": false,
+      "y": "unclear",
+      "p": "missing",
+      "ms": 249.58,
+      "server_ms": 248.06
+    }
+  ]
+}
