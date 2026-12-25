@@ -1,0 +1,109 @@
+{
+  "spec": {
+    "model": "ResembleAI/chatterbox",
+    "gpu": "NVIDIA GeForce RTX 4070",
+    "torch": "2.8.0+cu128",
+    "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+    "chatterbox": "0.1.6",
+    "sample_rate": 24000,
+    "peak_allocated_mib": 3668
+  },
+  "rows": [
+    {
+      "key": 0,
+      "lang": "en",
+      "ms": 14178.82,
+      "seconds": 20.76
+    },
+    {
+      "key": 0,
+      "lang": "ar",
+      "ms": 3066.24,
+      "seconds": 4.44
+    },
+    {
+      "key": 1,
+      "lang": "en",
+      "ms": 2227.48,
+      "seconds": 2.84
+    },
+    {
+      "key": 1,
+      "lang": "ar",
+      "ms": 3084.96,
+      "seconds": 4.32
+    },
+    {
+      "key": 2,
+      "lang": "en",
+      "ms": 3392.4,
+      "seconds": 4.52
+    },
+    {
+      "key": 2,
+      "lang": "ar",
+      "ms": 1389.18,
+      "seconds": 1.48
+    },
+    {
+      "key": 3,
+      "lang": "en",
+      "ms": 2442.24,
+      "seconds": 3.16
+    },
+    {
+      "key": 3,
+      "lang": "ar",
+      "ms": 3069.98,
+      "seconds": 3.92
+    },
+    {
+      "key": 4,
+      "lang": "en",
+      "ms": 2409.52,
+      "seconds": 3.2
+    },
+    {
+      "key": 4,
+      "lang": "ar",
+      "ms": 2971.4,
+      "seconds": 4.24
+    },
+    {
+      "key": 5,
+      "lang": "en",
+      "ms": 1694.35,
+      "seconds": 2.0
+    },
+    {
+      "key": 5,
+      "lang": "ar",
+      "ms": 2614.61,
+      "seconds": 3.36
+    },
+    {
+      "key": 6,
+      "lang": "en",
+      "ms": 2433.55,
+      "seconds": 3.08
+    },
+    {
+      "key": 6,
+      "lang": "ar",
+      "ms": 2709.72,
+      "seconds": 3.72
+    },
+    {
+      "key": 7,
+      "lang": "en",
+      "ms": 1723.5,
+      "seconds": 2.12
+    },
+    {
+      "key": 7,
+      "lang": "ar",
+      "ms": 2372.51,
+      "seconds": 3.2
+    }
+  ]
+}

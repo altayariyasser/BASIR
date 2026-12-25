@@ -4,10 +4,22 @@ Measured on one Windows 11 PC with an NVIDIA RTX 4070, one model at a time. Thes
 
 Visual-reasoning models run in Ollama 0.40.25 with Q4_K_M weights. The other models run in PyTorch 2.8 with CUDA 12.8. Exact model revisions, precision and per-example answers are in `results/`.
 
+**Early picks on this evidence**
+
+| Job | Pick | Why |
+|---|---|---|
+| Visual reasoning | Gemma 4 12B | No false approvals on real or synthetic images, and about 0.3 s per answer. Weak at noticing blocked views: it never answered "unclear" on the synthetic set. |
+| Visual features | DINOv2 Base with a linear classifier | 1 false approval in 90 against 2 for SigLIP, with less memory. Synthetic images only, so confirm on your own kit. |
+| Speech input | Qwen3-ASR 1.7B for accuracy, Whisper Turbo for speed and memory | Qwen makes fewer errors on real speech in both languages. Whisper is about 5 times faster and uses about a third of the memory. |
+| Manual search | No clear winner | BGE-M3 put the right passage first for 24 of 32 questions, E5 Large for 23. |
+| Voice output | Not decided | Chatterbox is the only voice tested here and needs human listeners. |
+
 **Reading notes**
 
 - The Qwen3-VL 4B and 8B builds always reason before answering and ignore the no-thinking setting. With the 20-token limit used for the other models neither gave a single valid answer (`*_cap20_invalid.json`). The scored runs use 1024 tokens, and some answers still ran out of room. Those count as not correct, but not as approvals.
 - Other downloads were running in the background during the Gemma, Qwen3.5 and Qwen3-VL 4B tests, and desktop apps were open throughout, so treat those timings as approximate.
+
+- Chatterbox stretched one short English prompt ("Check the front wheel again.") into 20.8 s of audio. Qwen3-ASR scored 18 word errors on that clip alone. Without it, the English command error is 19.0% for Qwen3-ASR and 28.6% for Whisper. Both recognizers also stumbled on several of the same clips, so the command scores partly measure Chatterbox. Use the read-speech scores to compare recognizers.
 
 **Reproduce** · From the repository root run `python desktop_4070.py <ollama-model>`, `python encoders_4070.py <model>` or `python speech_4070.py <model>`, one fresh process per model. Run Chatterbox before the speech-input models, because they reuse its audio. Then run `python benchmarks/desktop_4070/summarize.py`.
 
@@ -50,7 +62,8 @@ Eight short coaching prompts per language. Real-time factor is processing time d
 
 | Model | Language | Median seconds per prompt | Real-time factor | Peak MiB |
 |---|---|---|---|---|
-| Chatterbox Multilingual | pending | pending | pending | pending |
+| Chatterbox Multilingual | Arabic | 2.84 | 0.74 | 3668 |
+| Chatterbox Multilingual | English | 2.42 | 0.73 | 3668 |
 
 ## Speech input
 
@@ -58,7 +71,7 @@ Word error rate, lower is better. Read speech = real recordings from FLEURS test
 
 | Model | Language | Read speech error | Synthetic command error | Median ms | Real-time factor | Peak MiB |
 |---|---|---|---|---|---|---|
-| Qwen3-ASR 1.7B | Arabic | 6.2% (n=20) | n/a | 1229 | 0.118 | 4486 |
-| Qwen3-ASR 1.7B | English | 2.9% (n=20) | n/a | 951 | 0.106 | 4486 |
-| Whisper Large v3 Turbo | Arabic | 7.9% (n=20) | n/a | 251 | 0.024 | 1637 |
-| Whisper Large v3 Turbo | English | 5.4% (n=20) | n/a | 162 | 0.018 | 1637 |
+| Qwen3-ASR 1.7B | Arabic | 6.2% (n=20) | 16.2% (n=8) | 1153 | 0.121 | 4486 |
+| Qwen3-ASR 1.7B | English | 2.9% (n=20) | 55.3% (n=8) | 863 | 0.102 | 4486 |
+| Whisper Large v3 Turbo | Arabic | 7.9% (n=20) | 8.1% (n=8) | 239 | 0.026 | 1637 |
+| Whisper Large v3 Turbo | English | 5.4% (n=20) | 25.5% (n=8) | 145 | 0.019 | 1637 |

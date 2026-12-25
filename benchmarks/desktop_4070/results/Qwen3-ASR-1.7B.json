@@ -15,7 +15,7 @@
       "lang": "en",
       "words": 16,
       "errors": 1,
-      "ms": 670.98,
+      "ms": 863.94,
       "seconds": 5.88
     },
     {
@@ -24,7 +24,7 @@
       "lang": "en",
       "words": 29,
       "errors": 0,
-      "ms": 1100.49,
+      "ms": 1062.09,
       "seconds": 8.94
     },
     {
@@ -33,7 +33,7 @@
       "lang": "en",
       "words": 14,
       "errors": 3,
-      "ms": 678.91,
+      "ms": 672.33,
       "seconds": 9.14
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "words": 16,
       "errors": 0,
-      "ms": 717.89,
+      "ms": 750.96,
       "seconds": 6.72
     },
     {
@@ -51,7 +51,7 @@
       "lang": "en",
       "words": 19,
       "errors": 0,
-      "ms": 1003.51,
+      "ms": 1023.87,
       "seconds": 10.38
     },
     {
@@ -60,7 +60,7 @@
       "lang": "en",
       "words": 23,
       "errors": 0,
-      "ms": 1137.54,
+      "ms": 1128.21,
       "seconds": 13.34
     },
     {
@@ -69,7 +69,7 @@
       "lang": "en",
       "words": 26,
       "errors": 0,
-      "ms": 1584.73,
+      "ms": 1092.01,
       "seconds": 9.6
     },
     {
@@ -78,7 +78,7 @@
       "lang": "en",
       "words": 25,
       "errors": 1,
-      "ms": 1109.35,
+      "ms": 1036.44,
       "seconds": 10.08
     },
     {
@@ -87,7 +87,7 @@
       "lang": "en",
       "words": 29,
       "errors": 2,
-      "ms": 1200.91,
+      "ms": 1291.35,
       "seconds": 19.56
     },
     {
@@ -96,7 +96,7 @@
       "lang": "en",
       "words": 12,
       "errors": 1,
-      "ms": 649.89,
+      "ms": 559.25,
       "seconds": 4.56
     },
     {
@@ -105,7 +105,7 @@
       "lang": "en",
       "words": 22,
       "errors": 0,
-      "ms": 919.79,
+      "ms": 895.25,
       "seconds": 8.54
     },
     {
@@ -114,7 +114,7 @@
       "lang": "en",
       "words": 16,
       "errors": 1,
-      "ms": 685.95,
+      "ms": 731.81,
       "seconds": 5.64
     },
     {
@@ -123,7 +123,7 @@
       "lang": "en",
       "words": 21,
       "errors": 1,
-      "ms": 874.64,
+      "ms": 910.98,
       "seconds": 6.6
     },
     {
@@ -132,7 +132,7 @@
       "lang": "en",
       "words": 15,
       "errors": 1,
-      "ms": 624.34,
+      "ms": 630.19,
       "seconds": 5.76
     },
     {
@@ -141,7 +141,7 @@
       "lang": "en",
       "words": 24,
       "errors": 1,
-      "ms": 994.13,
+      "ms": 983.39,
       "seconds": 13.18
     },
     {
@@ -150,7 +150,7 @@
       "lang": "en",
       "words": 30,
       "errors": 0,
-      "ms": 1265.05,
+      "ms": 1322.37,
       "seconds": 7.68
     },
     {
@@ -159,7 +159,7 @@
       "lang": "en",
       "words": 23,
       "errors": 0,
-      "ms": 982.23,
+      "ms": 1064.95,
       "seconds": 10.96
     },
     {
@@ -168,7 +168,7 @@
       "lang": "en",
       "words": 47,
       "errors": 1,
-      "ms": 1565.77,
+      "ms": 1691.53,
       "seconds": 12.6
     },
     {
@@ -177,7 +177,7 @@
       "lang": "en",
       "words": 20,
       "errors": 0,
-      "ms": 693.1,
+      "ms": 758.94,
       "seconds": 6.36
     },
     {
@@ -186,8 +186,80 @@
       "lang": "en",
       "words": 19,
       "errors": 0,
-      "ms": 786.94,
+      "ms": 862.49,
       "seconds": 6.48
+    },
+    {
+      "task": "synthetic",
+      "key": 0,
+      "lang": "en",
+      "words": 5,
+      "errors": 18,
+      "ms": 1054.14,
+      "seconds": 20.76
+    },
+    {
+      "task": "synthetic",
+      "key": 1,
+      "lang": "en",
+      "words": 6,
+      "errors": 3,
+      "ms": 453.61,
+      "seconds": 2.84
+    },
+    {
+      "task": "synthetic",
+      "key": 2,
+      "lang": "en",
+      "words": 4,
+      "errors": 0,
+      "ms": 238.3,
+      "seconds": 4.52
+    },
+    {
+      "task": "synthetic",
+      "key": 3,
+      "lang": "en",
+      "words": 5,
+      "errors": 1,
+      "ms": 330.4,
+      "seconds": 3.16
+    },
+    {
+      "task": "synthetic",
+      "key": 4,
+      "lang": "en",
+      "words": 9,
+      "errors": 4,
+      "ms": 541.06,
+      "seconds": 3.2
+    },
+    {
+      "task": "synthetic",
+      "key": 5,
+      "lang": "en",
+      "words": 7,
+      "errors": 0,
+      "ms": 328.49,
+      "seconds": 2.0
+    },
+    {
+      "task": "synthetic",
+      "key": 6,
+      "lang": "en",
+      "words": 5,
+      "errors": 0,
+      "ms": 261.79,
+      "seconds": 3.08
+    },
+    {
+      "task": "synthetic",
+      "key": 7,
+      "lang": "en",
+      "words": 6,
+      "errors": 0,
+      "ms": 318.88,
+      "seconds": 2.12
     },
     {
       "task": "fleurs",
@@ -195,7 +267,7 @@
       "lang": "ar",
       "words": 9,
       "errors": 1,
-      "ms": 913.53,
+      "ms": 952.36,
       "seconds": 5.88
     },
     {
@@ -204,7 +276,7 @@
       "lang": "ar",
       "words": 16,
       "errors": 1,
-      "ms": 1048.67,
+      "ms": 1148.43,
       "seconds": 10.92
     },
     {
@@ -213,7 +285,7 @@
       "lang": "ar",
       "words": 25,
       "errors": 1,
-      "ms": 2179.98,
+      "ms": 2048.35,
       "seconds": 18.0
     },
     {
@@ -222,7 +294,7 @@
       "lang": "ar",
       "words": 23,
       "errors": 0,
-      "ms": 1632.66,
+      "ms": 1627.18,
       "seconds": 14.08
     },
     {
@@ -231,7 +303,7 @@
       "lang": "ar",
       "words": 20,
       "errors": 2,
-      "ms": 1110.05,
+      "ms": 1168.2,
       "seconds": 11.0
     },
     {
@@ -240,7 +312,7 @@
       "lang": "ar",
       "words": 15,
       "errors": 2,
-      "ms": 1339.15,
+      "ms": 1183.79,
       "seconds": 9.36
     },
     {
@@ -249,7 +321,7 @@
       "lang": "ar",
       "words": 29,
       "errors": 3,
-      "ms": 1733.24,
+      "ms": 1746.11,
       "seconds": 12.12
     },
     {
@@ -258,7 +330,7 @@
       "lang": "ar",
       "words": 11,
       "errors": 3,
-      "ms": 742.75,
+      "ms": 756.03,
       "seconds": 5.22
     },
     {
@@ -267,7 +339,7 @@
       "lang": "ar",
       "words": 15,
       "errors": 0,
-      "ms": 1063.76,
+      "ms": 1157.4,
       "seconds": 9.86
     },
     {
@@ -276,7 +348,7 @@
       "lang": "ar",
       "words": 24,
       "errors": 4,
-      "ms": 1439.64,
+      "ms": 1599.61,
       "seconds": 15.3
     },
     {
@@ -285,7 +357,7 @@
       "lang": "ar",
       "words": 21,
       "errors": 2,
-      "ms": 1434.16,
+      "ms": 1570.51,
       "seconds": 12.44
     },
     {
@@ -294,7 +366,7 @@
       "lang": "ar",
       "words": 10,
       "errors": 0,
-      "ms": 834.52,
+      "ms": 696.85,
       "seconds": 5.7
     },
     {
@@ -303,7 +375,7 @@
       "lang": "ar",
       "words": 7,
       "errors": 1,
-      "ms": 946.6,
+      "ms": 692.84,
       "seconds": 6.48
     },
     {
@@ -312,7 +384,7 @@
       "lang": "ar",
       "words": 23,
       "errors": 0,
-      "ms": 1435.48,
+      "ms": 1644.08,
       "seconds": 12.02
     },
     {
@@ -321,7 +393,7 @@
       "lang": "ar",
       "words": 13,
       "errors": 0,
-      "ms": 870.3,
+      "ms": 1227.11,
       "seconds": 8.72
     },
     {
@@ -330,7 +402,7 @@
       "lang": "ar",
       "words": 16,
       "errors": 0,
-      "ms": 1126.36,
+      "ms": 1298.68,
       "seconds": 11.08
     },
     {
@@ -339,7 +411,7 @@
       "lang": "ar",
       "words": 26,
       "errors": 1,
-      "ms": 1905.27,
+      "ms": 1753.42,
       "seconds": 15.88
     },
     {
@@ -348,7 +420,7 @@
       "lang": "ar",
       "words": 22,
       "errors": 0,
-      "ms": 1667.28,
+      "ms": 1812.24,
       "seconds": 10.92
     },
     {
@@ -357,7 +429,7 @@
       "lang": "ar",
       "words": 15,
       "errors": 1,
-      "ms": 1331.72,
+      "ms": 1347.11,
       "seconds": 11.64
     },
     {
@@ -366,8 +438,80 @@
       "lang": "ar",
       "words": 15,
       "errors": 0,
-      "ms": 961.77,
+      "ms": 980.35,
       "seconds": 10.62
+    },
+    {
+      "task": "synthetic",
+      "key": 0,
+      "lang": "ar",
+      "words": 6,
+      "errors": 0,
+      "ms": 413.97,
+      "seconds": 4.44
+    },
+    {
+      "task": "synthetic",
+      "key": 1,
+      "lang": "ar",
+      "words": 5,
+      "errors": 2,
+      "ms": 438.21,
+      "seconds": 4.32
+    },
+    {
+      "task": "synthetic",
+      "key": 2,
+      "lang": "ar",
+      "words": 3,
+      "errors": 1,
+      "ms": 220.96,
+      "seconds": 1.48
+    },
+    {
+      "task": "synthetic",
+      "key": 3,
+      "lang": "ar",
+      "words": 4,
+      "errors": 0,
+      "ms": 317.01,
+      "seconds": 3.92
+    },
+    {
+      "task": "synthetic",
+      "key": 4,
+      "lang": "ar",
+      "words": 6,
+      "errors": 1,
+      "ms": 530.93,
+      "seconds": 4.24
+    },
+    {
+      "task": "synthetic",
+      "key": 5,
+      "lang": "ar",
+      "words": 4,
+      "errors": 0,
+      "ms": 379.46,
+      "seconds": 3.36
+    },
+    {
+      "task": "synthetic",
+      "key": 6,
+      "lang": "ar",
+      "words": 4,
+      "errors": 0,
+      "ms": 400.53,
+      "seconds": 3.72
+    },
+    {
+      "task": "synthetic",
+      "key": 7,
+      "lang": "ar",
+      "words": 5,
+      "errors": 2,
+      "ms": 550.41,
+      "seconds": 3.2
     }
   ]
 }
