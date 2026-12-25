@@ -1,7 +1,7 @@
 # BASIR laptop benchmarks (RTX 3050 Laptop, 4 GB)
 
 Lightweight candidate measurements for BASIR, following `LAPTOP_BENCHMARKS.md`.
-Findings and recommendations are in **[reports/REPORT.md](reports/REPORT.md)**. Instructions for the desktop RTX 4070 follow-up run are in **[DESKTOP_4070.md](DESKTOP_4070.md)**.
+Findings and recommendations are in **[reports/REPORT.md](reports/REPORT.md)**. Instructions for the desktop RTX 4070 follow-up run are in **[DESKTOP_4070.md](DESKTOP_4070.md)**. Its results are in **[reports/results_desktop_4070/REPORT.md](reports/results_desktop_4070/REPORT.md)**.
 
 | Folder | Experiment | Data |
 |---|---|---|

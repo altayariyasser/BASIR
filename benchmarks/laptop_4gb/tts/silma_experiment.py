@@ -8,13 +8,15 @@ Windows deviations from the upstream install (recorded in results):
   * Weights/vocoder load from .cache/silma (tts/fetch_silma.py) instead of cached_path/hf_hub downloads.
   * model.pt (2.6 GB training checkpoint) is reduced once to model_state_dict -> model_only.safetensors so the
     full checkpoint is never copied into 4 GB of VRAM.
+  * silma-tts cuts references over 8.05 s and re-transcribes them with Whisper. The permitted clip is 8.48 s, and the
+    cut removes its last words, so the limit is raised to 8.5 s to keep the full clip with its official transcript.
 Reference audio: silma-ref-voice-commercial.wav (permitted "solely as a reference voice for SILMA TTS v1").
 SILMA is not streaming: time to first audio == total generation time.
 Human pronunciation / intelligibility ratings: PENDING.
 
 Usage: <silma-venv>/python tts/silma_experiment.py
 """
-import sys, time, types
+import functools, sys, time, types
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import CACHE, MODELS, lat, model_meta, peak_mib, save, seed_all
@@ -50,6 +52,7 @@ if not slim.exists():
 import silma_tts.api as api
 local = {'hf://silma-ai/silma-tts/model.pt': slim, 'hf://silma-ai/silma-tts/vocab.txt': D / 'vocab.txt'}
 api.cached_path = lambda url, cache_dir=None: str(local[url])
+api.preprocess_ref_audio_text = functools.partial(api.preprocess_ref_audio_text, max_allowed_ref_duration=8.5)
 
 seed_all()
 t0 = time.perf_counter()
@@ -83,7 +86,7 @@ for lang in ('ar', 'en'):
                      first_audio_note='not streaming: equals full generation time', audio_s=round(secs, 2),
                      RTF=sum(totals) / 1000 / secs, nfe_step=NFE, seed=SEED, sample_rate=sr, load_s=round(load_s, 2),
                      reference_audio='silma-ref-voice-commercial.wav (Arabic speaker; English is cross-lingual)',
-                     deviations='NeMo normalization stubbed (no pynini on Windows); normalize_numbers=False',
+                     deviations='NeMo normalization stubbed (no pynini on Windows); normalize_numbers=False; reference limit raised from 8.05 s to 8.5 s',
                      pronunciation_rating='PENDING (no listeners)', intelligibility_rating='PENDING (no listeners)'))
     print({k: rows[-1][k] for k in ('lang', 'median_ms', 'p95_ms', 'RTF', 'audio_s')}, flush=True)
 for r in rows: r['peak_alloc_MiB'] = peak_mib()
