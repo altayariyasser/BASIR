@@ -1,0 +1,373 @@
+{
+  "spec": {
+    "model": "Qwen/Qwen3-ASR-1.7B",
+    "gpu": "NVIDIA GeForce RTX 4070",
+    "torch": "2.8.0+cu128",
+    "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+    "transformers": "4.57.6",
+    "qwen_asr": "0.0.6",
+    "peak_allocated_mib": 4486
+  },
+  "rows": [
+    {
+      "task": "fleurs",
+      "key": "621925716775998155.wav",
+      "lang": "en",
+      "words": 16,
+      "errors": 1,
+      "ms": 670.98,
+      "seconds": 5.88
+    },
+    {
+      "task": "fleurs",
+      "key": "2589557553267364799.wav",
+      "lang": "en",
+      "words": 29,
+      "errors": 0,
+      "ms": 1100.49,
+      "seconds": 8.94
+    },
+    {
+      "task": "fleurs",
+      "key": "8173060820032255320.wav",
+      "lang": "en",
+      "words": 14,
+      "errors": 3,
+      "ms": 678.91,
+      "seconds": 9.14
+    },
+    {
+      "task": "fleurs",
+      "key": "2652155470394119415.wav",
+      "lang": "en",
+      "words": 16,
+      "errors": 0,
+      "ms": 717.89,
+      "seconds": 6.72
+    },
+    {
+      "task": "fleurs",
+      "key": "18066939864018796519.wav",
+      "lang": "en",
+      "words": 19,
+      "errors": 0,
+      "ms": 1003.51,
+      "seconds": 10.38
+    },
+    {
+      "task": "fleurs",
+      "key": "16847628585853049714.wav",
+      "lang": "en",
+      "words": 23,
+      "errors": 0,
+      "ms": 1137.54,
+      "seconds": 13.34
+    },
+    {
+      "task": "fleurs",
+      "key": "1596269393232229615.wav",
+      "lang": "en",
+      "words": 26,
+      "errors": 0,
+      "ms": 1584.73,
+      "seconds": 9.6
+    },
+    {
+      "task": "fleurs",
+      "key": "2637301866626572038.wav",
+      "lang": "en",
+      "words": 25,
+      "errors": 1,
+      "ms": 1109.35,
+      "seconds": 10.08
+    },
+    {
+      "task": "fleurs",
+      "key": "1722118868151836971.wav",
+      "lang": "en",
+      "words": 29,
+      "errors": 2,
+      "ms": 1200.91,
+      "seconds": 19.56
+    },
+    {
+      "task": "fleurs",
+      "key": "13230261475791184258.wav",
+      "lang": "en",
+      "words": 12,
+      "errors": 1,
+      "ms": 649.89,
+      "seconds": 4.56
+    },
+    {
+      "task": "fleurs",
+      "key": "5106380017322065030.wav",
+      "lang": "en",
+      "words": 22,
+      "errors": 0,
+      "ms": 919.79,
+      "seconds": 8.54
+    },
+    {
+      "task": "fleurs",
+      "key": "10492135991603561867.wav",
+      "lang": "en",
+      "words": 16,
+      "errors": 1,
+      "ms": 685.95,
+      "seconds": 5.64
+    },
+    {
+      "task": "fleurs",
+      "key": "6817878979697223927.wav",
+      "lang": "en",
+      "words": 21,
+      "errors": 1,
+      "ms": 874.64,
+      "seconds": 6.6
+    },
+    {
+      "task": "fleurs",
+      "key": "10197164397713068203.wav",
+      "lang": "en",
+      "words": 15,
+      "errors": 1,
+      "ms": 624.34,
+      "seconds": 5.76
+    },
+    {
+      "task": "fleurs",
+      "key": "1218355507714944126.wav",
+      "lang": "en",
+      "words": 24,
+      "errors": 1,
+      "ms": 994.13,
+      "seconds": 13.18
+    },
+    {
+      "task": "fleurs",
+      "key": "283614893570272908.wav",
+      "lang": "en",
+      "words": 30,
+      "errors": 0,
+      "ms": 1265.05,
+      "seconds": 7.68
+    },
+    {
+      "task": "fleurs",
+      "key": "4496786334735634498.wav",
+      "lang": "en",
+      "words": 23,
+      "errors": 0,
+      "ms": 982.23,
+      "seconds": 10.96
+    },
+    {
+      "task": "fleurs",
+      "key": "5505398583576174352.wav",
+      "lang": "en",
+      "words": 47,
+      "errors": 1,
+      "ms": 1565.77,
+      "seconds": 12.6
+    },
+    {
+      "task": "fleurs",
+      "key": "6917907748364342404.wav",
+      "lang": "en",
+      "words": 20,
+      "errors": 0,
+      "ms": 693.1,
+      "seconds": 6.36
+    },
+    {
+      "task": "fleurs",
+      "key": "16851035292487940942.wav",
+      "lang": "en",
+      "words": 19,
+      "errors": 0,
+      "ms": 786.94,
+      "seconds": 6.48
+    },
+    {
+      "task": "fleurs",
+      "key": "18374334934488271994.wav",
+      "lang": "ar",
+      "words": 9,
+      "errors": 1,
+      "ms": 913.53,
+      "seconds": 5.88
+    },
+    {
+      "task": "fleurs",
+      "key": "10931408018112302309.wav",
+      "lang": "ar",
+      "words": 16,
+      "errors": 1,
+      "ms": 1048.67,
+      "seconds": 10.92
+    },
+    {
+      "task": "fleurs",
+      "key": "6231850542888987417.wav",
+      "lang": "ar",
+      "words": 25,
+      "errors": 1,
+      "ms": 2179.98,
+      "seconds": 18.0
+    },
+    {
+      "task": "fleurs",
+      "key": "4236800387298798932.wav",
+      "lang": "ar",
+      "words": 23,
+      "errors": 0,
+      "ms": 1632.66,
+      "seconds": 14.08
+    },
+    {
+      "task": "fleurs",
+      "key": "13811922940508003061.wav",
+      "lang": "ar",
+      "words": 20,
+      "errors": 2,
+      "ms": 1110.05,
+      "seconds": 11.0
+    },
+    {
+      "task": "fleurs",
+      "key": "11965576615136843543.wav",
+      "lang": "ar",
+      "words": 15,
+      "errors": 2,
+      "ms": 1339.15,
+      "seconds": 9.36
+    },
+    {
+      "task": "fleurs",
+      "key": "13076606421889139374.wav",
+      "lang": "ar",
+      "words": 29,
+      "errors": 3,
+      "ms": 1733.24,
+      "seconds": 12.12
+    },
+    {
+      "task": "fleurs",
+      "key": "3383052220914975538.wav",
+      "lang": "ar",
+      "words": 11,
+      "errors": 3,
+      "ms": 742.75,
+      "seconds": 5.22
+    },
+    {
+      "task": "fleurs",
+      "key": "3171812361828831637.wav",
+      "lang": "ar",
+      "words": 15,
+      "errors": 0,
+      "ms": 1063.76,
+      "seconds": 9.86
+    },
+    {
+      "task": "fleurs",
+      "key": "1420759361061420323.wav",
+      "lang": "ar",
+      "words": 24,
+      "errors": 4,
+      "ms": 1439.64,
+      "seconds": 15.3
+    },
+    {
+      "task": "fleurs",
+      "key": "17302192805096092625.wav",
+      "lang": "ar",
+      "words": 21,
+      "errors": 2,
+      "ms": 1434.16,
+      "seconds": 12.44
+    },
+    {
+      "task": "fleurs",
+      "key": "14056245330983138797.wav",
+      "lang": "ar",
+      "words": 10,
+      "errors": 0,
+      "ms": 834.52,
+      "seconds": 5.7
+    },
+    {
+      "task": "fleurs",
+      "key": "8408106628917097321.wav",
+      "lang": "ar",
+      "words": 7,
+      "errors": 1,
+      "ms": 946.6,
+      "seconds": 6.48
+    },
+    {
+      "task": "fleurs",
+      "key": "510120888053542034.wav",
+      "lang": "ar",
+      "words": 23,
+      "errors": 0,
+      "ms": 1435.48,
+      "seconds": 12.02
+    },
+    {
+      "task": "fleurs",
+      "key": "1260918510710584407.wav",
+      "lang": "ar",
+      "words": 13,
+      "errors": 0,
+      "ms": 870.3,
+      "seconds": 8.72
+    },
+    {
+      "task": "fleurs",
+      "key": "14304916134126031185.wav",
+      "lang": "ar",
+      "words": 16,
+      "errors": 0,
+      "ms": 1126.36,
+      "seconds": 11.08
+    },
+    {
+      "task": "fleurs",
+      "key": "16702308927396950177.wav",
+      "lang": "ar",
+      "words": 26,
+      "errors": 1,
+      "ms": 1905.27,
+      "seconds": 15.88
+    },
+    {
+      "task": "fleurs",
+      "key": "10366294495925707527.wav",
+      "lang": "ar",
+      "words": 22,
+      "errors": 0,
+      "ms": 1667.28,
+      "seconds": 10.92
+    },
+    {
+      "task": "fleurs",
+      "key": "10482686991657251883.wav",
+      "lang": "ar",
+      "words": 15,
+      "errors": 1,
+      "ms": 1331.72,
+      "seconds": 11.64
+    },
+    {
+      "task": "fleurs",
+      "key": "5430731972874430497.wav",
+      "lang": "ar",
+      "words": 15,
+      "errors": 0,
+      "ms": 961.77,
+      "seconds": 10.62
+    }
+  ]
+}

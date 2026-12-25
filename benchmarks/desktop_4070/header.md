@@ -6,7 +6,7 @@ Visual-reasoning models run in Ollama 0.40.25 with Q4_K_M weights. The other mod
 
 **Reading notes**
 
-- Qwen3-VL 4B always reasons before answering and ignores the no-thinking setting. With the 20-token limit used for the other models it gave no valid answer at all (`qwen3-vl_4b_cap20_invalid.json`). The scored run uses 1024 tokens, and 19 of 84 answers still ran out of room. Those count as not correct, but not as approvals.
-- Other downloads were running in the background during the visual-reasoning tests, and desktop apps were open throughout, so treat those timings as approximate.
+- The Qwen3-VL 4B and 8B builds always reason before answering and ignore the no-thinking setting. With the 20-token limit used for the other models neither gave a single valid answer (`*_cap20_invalid.json`). The scored runs use 1024 tokens, and some answers still ran out of room. Those count as not correct, but not as approvals.
+- Other downloads were running in the background during the Gemma, Qwen3.5 and Qwen3-VL 4B tests, and desktop apps were open throughout, so treat those timings as approximate.
 
 **Reproduce** · From the repository root run `python desktop_4070.py <ollama-model>`, `python encoders_4070.py <model>` or `python speech_4070.py <model>`, one fresh process per model. Run Chatterbox before the speech-input models, because they reuse its audio. Then run `python benchmarks/desktop_4070/summarize.py`.
