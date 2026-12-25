@@ -14,7 +14,8 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 CACHE = (HERE / '..' / '..' / '.cache').resolve()        # git-ignored weights / raw data
-RESULTS = HERE / 'results'
+# BASIR_RESULTS_DIR keeps other machines' runs separate, e.g. results_desktop_4070
+RESULTS = HERE / os.environ.get('BASIR_RESULTS_DIR', 'results')
 REPORTS = HERE / 'reports'
 SEED = 42
 
@@ -29,6 +30,7 @@ MODELS = {
     'qembed': ('Qwen/Qwen3-Embedding-0.6B', '97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3', 'Apache-2.0', CACHE / 'qembed'),
     'mini':   ('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2', 'e8f8c211226b894fcb81acc59f3b34ba3efd5f42', 'Apache-2.0', CACHE / 'mini'),
     'e5':     ('intfloat/multilingual-e5-small', '614241f622f53c4eeff9890bdc4f31cfecc418b3', 'MIT',
+               CACHE / 'e5' if (CACHE / 'e5' / 'model.safetensors').exists() else
                Path.home() / '.cache/huggingface/hub/models--intfloat--multilingual-e5-small/snapshots/614241f622f53c4eeff9890bdc4f31cfecc418b3'),
     'ar':     ('rhasspy/piper-voices ar_JO-clartts-medium', '6f75de497640247e030d7607ac2a5fe335b6f8e9', 'voice trained on ClArTTS (CC-BY-4.0, attribution required)', CACHE / 'ar'),
     'en':     ('rhasspy/piper-voices en_US-ljspeech-medium', '6f75de497640247e030d7607ac2a5fe335b6f8e9', 'voice trained on LJSpeech (public domain)', CACHE / 'en'),

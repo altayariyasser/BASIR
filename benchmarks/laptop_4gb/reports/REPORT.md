@@ -124,7 +124,7 @@ model's required formatting (e5 prefixes, Qwen instruction plus last-token pooli
 
 ## Handoff to the desktop RTX 4070
 
-Code, pinned revisions and requirements are ready. Run from `benchmarks/laptop_4gb`:
+Full step-by-step instructions: [../DESKTOP_4070.md](../DESKTOP_4070.md). Summary, run from `benchmarks/laptop_4gb`:
 
 ```bash
 python fetch.py qasr qembed mini && python verify_cache.py qasr qembed mini e5

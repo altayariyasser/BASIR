@@ -10,8 +10,12 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-HERE = Path(__file__).resolve().parent
-R = HERE.parent / 'results'
+import os
+RDIR = os.environ.get('BASIR_RESULTS_DIR', 'results')
+R = Path(__file__).resolve().parent.parent / RDIR
+# charts/tables for another machine go to reports/<results dir>/
+HERE = Path(__file__).resolve().parent / ('' if RDIR == 'results' else RDIR)
+HERE.mkdir(exist_ok=True)
 SERIES = ['#257de0', '#f47230', '#00b894']          # validated categorical slots 1-3 (light)
 TEXT, TEXT2, GRID = '#191919', '#666666', '#e6e6e6'
 plt.rcParams.update({'font.size': 10, 'axes.edgecolor': GRID, 'axes.labelcolor': TEXT2, 'xtick.color': TEXT2,
