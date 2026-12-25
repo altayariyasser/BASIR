@@ -1,0 +1,485 @@
+[
+ {
+  "model_key": "dino",
+  "file": "config.json",
+  "size": 547,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "dino",
+  "file": "model.safetensors",
+  "size": 88249960,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "dino",
+  "file": "preprocessor_config.json",
+  "size": 436,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mobile",
+  "file": "config.json",
+  "size": 584,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mobile",
+  "file": "model.safetensors",
+  "size": 22058321,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "eff",
+  "file": "config.json",
+  "size": 578,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "eff",
+  "file": "model.safetensors",
+  "size": 21355344,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "added_tokens.json",
+  "size": 34604,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "config.json",
+  "size": 1983,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "generation_config.json",
+  "size": 3807,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "merges.txt",
+  "size": 493869,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "model.safetensors",
+  "size": 290403936,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "normalizer.json",
+  "size": 52666,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "preprocessor_config.json",
+  "size": 184990,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "special_tokens_map.json",
+  "size": 2194,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "tokenizer.json",
+  "size": 2480466,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "tokenizer_config.json",
+  "size": 282683,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "base",
+  "file": "vocab.json",
+  "size": 835550,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "added_tokens.json",
+  "size": 34604,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "config.json",
+  "size": 1967,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "generation_config.json",
+  "size": 3868,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "merges.txt",
+  "size": 493869,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "model.safetensors",
+  "size": 966995080,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "normalizer.json",
+  "size": 52666,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "preprocessor_config.json",
+  "size": 184990,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "special_tokens_map.json",
+  "size": 2194,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "tokenizer.json",
+  "size": 2480466,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "tokenizer_config.json",
+  "size": 282683,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "small",
+  "file": "vocab.json",
+  "size": 835550,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "chat_template.json",
+  "size": 1161,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "config.json",
+  "size": 6193,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "generation_config.json",
+  "size": 142,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "merges.txt",
+  "size": 1671853,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "model.safetensors",
+  "size": 1876091704,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "preprocessor_config.json",
+  "size": 330,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "tokenizer_config.json",
+  "size": 12487,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qasr",
+  "file": "vocab.json",
+  "size": 2776833,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "config.json",
+  "size": 727,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "config_sentence_transformers.json",
+  "size": 215,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "generation_config.json",
+  "size": 117,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "merges.txt",
+  "size": 1671853,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "model.safetensors",
+  "size": 1191586416,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "modules.json",
+  "size": 349,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "tokenizer.json",
+  "size": 11423705,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "tokenizer_config.json",
+  "size": 9706,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "qembed",
+  "file": "vocab.json",
+  "size": 2776833,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "config.json",
+  "size": 645,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "config_sentence_transformers.json",
+  "size": 122,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "model.safetensors",
+  "size": 470641600,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "modules.json",
+  "size": 229,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "sentence_bert_config.json",
+  "size": 53,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "sentencepiece.bpe.model",
+  "size": 5069051,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "special_tokens_map.json",
+  "size": 239,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "tokenizer.json",
+  "size": 9081518,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "tokenizer_config.json",
+  "size": 526,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "mini",
+  "file": "unigram.json",
+  "size": 14763234,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "README.md",
+  "size": 497538,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "config.json",
+  "size": 655,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "model.safetensors",
+  "size": 470641600,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "modules.json",
+  "size": 387,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "sentence_bert_config.json",
+  "size": 57,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "sentencepiece.bpe.model",
+  "size": 5069051,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "special_tokens_map.json",
+  "size": 167,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "tokenizer.json",
+  "size": 17082730,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "e5",
+  "file": "tokenizer_config.json",
+  "size": 443,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "ar",
+  "file": "ar_JO-clartts-medium.onnx",
+  "size": 63221984,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "ar",
+  "file": "ar_JO-clartts-medium.onnx.json",
+  "size": 6064,
+  "sha256_checked": false,
+  "ok": true
+ },
+ {
+  "model_key": "en",
+  "file": "en_US-ljspeech-medium.onnx",
+  "size": 63531379,
+  "sha256_checked": true,
+  "ok": true
+ },
+ {
+  "model_key": "en",
+  "file": "en_US-ljspeech-medium.onnx.json",
+  "size": 4972,
+  "sha256_checked": false,
+  "ok": true
+ }
+]

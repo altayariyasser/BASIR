@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "experiment": "vision",
+    "data": "synthetic scenes (vision/scenes.py), split by clip",
+    "labels": {
+      "0": "correct",
+      "1": "incorrect",
+      "2": "missing",
+      "3": "obscured"
+    },
+    "classifier": "StandardScaler + LogisticRegression(C=1, lbfgs)",
+    "seed": 42,
+    "env": {
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "numpy": "2.5.4",
+      "git_commit": "b3f8031201b7f71435bd4079ac1dd3b4d1247ffa",
+      "timestamp": "2026-12-25T23:49:34",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.57.6",
+      "timm": "1.0.32",
+      "sklearn": "1.7.2",
+      "onnxruntime": "1.32.0",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "vram_total_mib": 4095,
+      "driver": "610.91"
+    }
+  },
+  "rows": [
+    {
+      "model_key": "eff",
+      "model_id": "timm/efficientnet_b0.ra_in1k",
+      "revision": "1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a",
+      "license": "Apache-2.0",
+      "task": "synthetic smoke test",
+      "precision": "fp16",
+      "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "batch": 1,
+      "feature_dim": 1280,
+      "train_frames": 555,
+      "test_frames": 193,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "incorrect_recall": 1.0,
+      "missing_recall": 1.0,
+      "obscured_recall": 1.0,
+      "open_frames": 131,
+      "false_completion_frames": 0,
+      "false_completion_rate": 0.0,
+      "n": 932,
+      "median_ms": 10.519050032598898,
+      "p95_ms": 16.338110002106983,
+      "latency_includes": "H2D copy + normalize + forward + D2H",
+      "warmup": 10,
+      "peak_alloc_MiB": 14.130859375,
+      "load_s": 4.35
+    }
+  ]
+}

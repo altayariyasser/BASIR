@@ -1,0 +1,2 @@
+model_key,model_id,revision,license,task,precision,device,batch,feature_dim,train_frames,test_frames,accuracy,macro_f1,incorrect_recall,missing_recall,obscured_recall,open_frames,false_completion_frames,false_completion_rate,n,median_ms,p95_ms,latency_includes,warmup,peak_alloc_MiB,load_s
+eff,timm/efficientnet_b0.ra_in1k,1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a,Apache-2.0,synthetic smoke test,fp16,NVIDIA GeForce RTX 3050 Laptop GPU,1,1280,555,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,932,10.519050032598898,16.338110002106983,H2D copy + normalize + forward + D2H,10,14.130859375,4.35

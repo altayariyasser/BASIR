@@ -1,0 +1,2 @@
+model_key,model_id,revision,license,task,precision,device,batch,feature_dim,train_frames,test_frames,accuracy,macro_f1,incorrect_recall,missing_recall,obscured_recall,open_frames,false_completion_frames,false_completion_rate,n,median_ms,p95_ms,latency_includes,warmup,peak_alloc_MiB,load_s
+dino,facebook/dinov2-small,ed25f3a31f01632728cabb09d1542f84ab7b0056,Apache-2.0,synthetic smoke test,fp16,NVIDIA GeForce RTX 3050 Laptop GPU,1,384,555,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,932,7.388199970591813,12.625590001698578,H2D copy + normalize + forward + D2H,10,55.23828125,5.97
