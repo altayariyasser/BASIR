@@ -1,0 +1,6 @@
+Reply with one JSON object only, with exactly these fields:
+"decision": one of confirm_step, correct_mistake, explain_missing_step, request_better_view, retrieve_information, answer_question, ask_clarification, remain_silent, escalate_to_supervisor, finish_procedure
+"step_id": the number of the step that the decision is about
+"evidence_ids": the IDs, copied from the state, of the observations and manual texts that support the decision
+"reason_code": one of matches_requirement, wrong_attribute, wrong_part, earlier_step_missing, view_not_usable, conflicting_evidence, work_in_progress, recently_corrected, trainee_question, needs_manual, unclear_speech, cannot_be_seen_by_camera
+"response": what BASIR says to the trainee, one or two short spoken sentences in the language of the "language" field (ar-SA is Saudi dialect, ar is Modern Standard Arabic, en-US is English). For a mistake, name the correct state from the requirement. Empty string for remain_silent.
