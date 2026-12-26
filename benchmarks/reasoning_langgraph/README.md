@@ -8,11 +8,11 @@ Which local language model should be the brain of BASIR's LangGraph agent? The m
 |---|---|
 | Original 120 held-out scenarios: decisions, JSON, workflow, language, grounding, native tools, memory, context | done for all 8 models |
 | Extended evidence reasoning, 149 held-out scenarios | done for the 3 shortlisted models |
-| Extended conversations, 64 held-out | done for Gemma 4 12B, Qwen3.5 9B and the rules; Qwen4 pending |
-| Corrected speed test | valid for Qwen3 8B, partly for Qwen3.5 9B, pending for the rest |
-| Hybrid routing and speaking policy | pending |
-| Everything loaded together, with the Fasee7 Najdi voice | pending |
-| Thinking on and off | pending |
+| Extended conversations, 64 held-out | done for the shortlist and the rules |
+| Corrected speed test | done for all 8; reuse of a cached prompt could not be verified in one block each for Gemma, Qwen3.5 and Mistral |
+| Hybrid routing and speaking policy | runs done, write-up pending |
+| Everything loaded together, with the Fasee7 Najdi voice | running |
+| Thinking on and off | done for the 4 models that support it |
 | Human rating of the Arabic | needs three people; no scores exist |
 
 ## Results on the original benchmark

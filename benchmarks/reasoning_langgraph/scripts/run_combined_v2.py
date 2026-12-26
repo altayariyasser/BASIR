@@ -12,7 +12,7 @@ from models import policy
 from evaluators.score import pct
 from procedures_v2 import P2
 from run_extended import ask, REF
-ENV = Path(sys.argv[1]); PROFILES = json.loads((ROOT / 'configs/profiles.json').read_text('utf8')); W = REPO / '.cache/combined_v2'; W.mkdir(parents=True, exist_ok=True); GIB = 1024
+ENV = Path(sys.argv[1]).resolve(); PROFILES = json.loads((ROOT / 'configs/profiles.json').read_text('utf8')); W = REPO / '.cache/combined_v2'; W.mkdir(parents=True, exist_ok=True); GIB = 1024
 class Proc:
     def __init__(s, exe, args, log): s.p = subprocess.Popen([str(ENV / exe), *map(str, args)], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=(REPO / f'.cache/logs/{log}.log').open('w'), text=True, encoding='utf8'); s.lock = threading.Lock(); s.ready = None
     def wait(s): s.ready = s.read(); return s.ready
