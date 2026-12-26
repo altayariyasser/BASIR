@@ -1,5 +1,5 @@
 {
- "base_commit": "a366a122a688dc5364a2684680fa54a3fe77e998",
+ "base_commit": "4f446bfd07ec99d26533a8b01d3004177f45e8ae",
  "original_test_sha256": "bc3f5c7cc4003be0e7ac909a8daeff75a938533126d6b550312614d6daad51ac",
  "experiments": [
   {
@@ -247,12 +247,12 @@
    "experiment": "Speed test, version 2",
    "file": "results/performance/qwen3.5-9b.json",
    "expected": 108,
-   "actual": 0,
+   "actual": 108,
    "configuration": "ollama qwen3.5:9b, ctx 8192, T=0, seed 42",
    "dataset_sha256": "bc3f5c7cc4003be0e7ac909a8daeff75a938533126d6b550312614d6daad51ac",
    "rerun": "no",
-   "reason": "",
-   "status": "NOT_STARTED"
+   "reason": "cached reuse not verified",
+   "status": "COMPLETED_INVALID"
   },
   {
    "model": "qwen3-8b",
@@ -319,12 +319,12 @@
    "experiment": "Speed test, version 2",
    "file": "results/performance/qwen3-8b.json",
    "expected": 108,
-   "actual": 0,
+   "actual": 108,
    "configuration": "ollama qwen3:8b, ctx 8192, T=0, seed 42",
    "dataset_sha256": "bc3f5c7cc4003be0e7ac909a8daeff75a938533126d6b550312614d6daad51ac",
    "rerun": "no",
    "reason": "",
-   "status": "NOT_STARTED"
+   "status": "COMPLETED_VALID"
   },
   {
    "model": "llama3.1-8b",
@@ -613,6 +613,18 @@
    "rerun": "no",
    "reason": "",
    "status": "NOT_STARTED"
+  },
+  {
+   "model": "rules",
+   "experiment": "multiturn_v2: rules_slim",
+   "file": "results/extended/multiturn/rules/rules_slim.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "rules only",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
   }
  ]
 }
