@@ -8,7 +8,7 @@ Which local language model should be the brain of BASIR's LangGraph agent? The m
 |---|---|
 | Original 120 held-out scenarios: decisions, JSON, workflow, language, grounding, native tools, memory, context | done for all 8 models |
 | Extended evidence reasoning, 149 held-out scenarios | done for the 3 shortlisted models |
-| Extended conversations, 64 held-out | running on the shortlist |
+| Extended conversations, 64 held-out | done for Gemma 4 12B, Qwen3.5 9B and the rules; Qwen4 pending |
 | Corrected speed test | valid for Qwen3 8B, partly for Qwen3.5 9B, pending for the rest |
 | Hybrid routing and speaking policy | pending |
 | Everything loaded together, with the Fasee7 Najdi voice | pending |

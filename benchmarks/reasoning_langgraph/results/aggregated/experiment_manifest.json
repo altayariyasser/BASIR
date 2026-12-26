@@ -1,5 +1,5 @@
 {
- "base_commit": "d29a401e844a431eebc9721e30a3bda954c31226",
+ "base_commit": "bdbd585722e637323c3d28c28c36edd961fe4517",
  "original_test_sha256": "bc3f5c7cc4003be0e7ac909a8daeff75a938533126d6b550312614d6daad51ac",
  "experiments": [
   {
@@ -868,14 +868,98 @@
   },
   {
    "model": "gemma4-12b",
+   "experiment": "multiturn_v2: closed_slim",
+   "file": "results/extended/multiturn/gemma4-12b/closed_slim.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama gemma4:12b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
+   "experiment": "multiturn_v2: hybrid_slim",
+   "file": "results/extended/multiturn/gemma4-12b/hybrid_slim.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama gemma4:12b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
+   "experiment": "multiturn_v2: scripted_json",
+   "file": "results/extended/multiturn/gemma4-12b/scripted_json.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama gemma4:12b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
    "experiment": "multiturn_v2: scripted_slim",
    "file": "results/extended/multiturn/gemma4-12b/scripted_slim.jsonl",
    "expected": 64,
-   "actual": 0,
+   "actual": 64,
    "configuration": "ollama gemma4:12b, ctx 8192, T=0, seed 42",
    "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
-   "status": "PARTIALLY_COMPLETED",
-   "rerun": "resume",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "multiturn_v2: closed_slim",
+   "file": "results/extended/multiturn/qwen3.5-9b/closed_slim.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama qwen3.5:9b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "multiturn_v2: hybrid_slim",
+   "file": "results/extended/multiturn/qwen3.5-9b/hybrid_slim.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama qwen3.5:9b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "multiturn_v2: scripted_json",
+   "file": "results/extended/multiturn/qwen3.5-9b/scripted_json.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama qwen3.5:9b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "multiturn_v2: scripted_slim",
+   "file": "results/extended/multiturn/qwen3.5-9b/scripted_slim.jsonl",
+   "expected": 64,
+   "actual": 64,
+   "configuration": "ollama qwen3.5:9b, ctx 8192, T=0, seed 42",
+   "dataset_sha256": "1d1363f0b3ac8509db443730739d9c35bb37e8ad40d849a0c53b924a7d327356",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
    "reason": ""
   },
   {
