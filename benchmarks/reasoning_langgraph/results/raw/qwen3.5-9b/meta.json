@@ -7,7 +7,7 @@
   "thinking": true,
   "license": "Apache-2.0"
  },
- "load_s": 5.4064116000004105,
+ "load_s": 5.343510799999422,
  "info": {
   "runtime": "ollama 0.40.25",
   "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
@@ -38,9 +38,10 @@
   "graph": 218.4,
   "native": 107.6,
   "memory": 19.4,
-  "context": 21.2
+  "context": 21.2,
+  "thinking": 260.6
  },
- "reload_s": 2.354884200000015,
+ "reload_s": 2.3616891000001488,
  "info_after": {
   "runtime": "ollama 0.40.25",
   "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
@@ -68,15 +69,15 @@
   "template_sha": "b507b9c2f6ca642b"
  },
  "resources": {
-  "vram_before_mib": 1054,
-  "peak_vram_total_mib": 7851,
-  "peak_vram_added_mib": 6797,
-  "ram_before_mib": 11937,
-  "peak_ram_total_mib": 13597,
-  "peak_ram_added_mib": 1660,
-  "lowest_free_ram_mib": 18264,
-  "gpu_util_mean": 86.4,
-  "cpu_util_mean": 21.4,
+  "vram_before_mib": 1448,
+  "peak_vram_total_mib": 8134,
+  "peak_vram_added_mib": 6686,
+  "ram_before_mib": 10008,
+  "peak_ram_total_mib": 11552,
+  "peak_ram_added_mib": 1544,
+  "lowest_free_ram_mib": 20309,
+  "gpu_util_mean": 87.8,
+  "cpu_util_mean": 10.3,
   "memory_watchdog_tripped": false
  }
 }
