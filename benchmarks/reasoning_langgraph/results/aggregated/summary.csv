@@ -1,0 +1,4 @@
+model,decision_accuracy,macro_f1,tool_and_arguments,false_approvals,arabic_accuracy,graph_task_success,native_tool_and_arguments,ttft_ms,tokens_per_s,p95_ms,vram_added_mib,ram_added_mib
+rules,0.7417,0.7984,0.7417,0,0.7619,,,,,,,
+qwen4-35b-a3b,0.9833,0.9875,0.925,0,0.9881,0.85,0.7333,1381.0,55.8,3363.7,10314,13515
+gemma4-12b,0.8917,0.8823,0.7667,3,0.8929,0.75,0.5917,455.5,139.7,1594.3,,

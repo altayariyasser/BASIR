@@ -7,10 +7,11 @@ from models.schemas import SCHEMA, parse
 from graph.agent import build, run_turn, messages, JSON_SYS, NATIVE_SYS
 from tools.registry import NATIVE, dumps
 from procedures import P
-ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('--split', default='test'); ap.add_argument('--phases', default='graph,native,memory,context,thinking,perf'); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('--split', default='test'); ap.add_argument('--phases', default='graph,native,memory,context,thinking,perf'); ap.add_argument('--redo', action='store_true', help='repeat phases that already have results'); a = ap.parse_args()
 DATA = [json.loads(l) for l in (ROOT / f'datasets/{a.split}.jsonl').open(encoding='utf8')]
 OUT = ROOT / 'results/raw' / (a.model if a.split == 'test' else f'dev/{a.model}'); OUT.mkdir(parents=True, exist_ok=True)
-c = make(a.model); phases = a.phases.split(',')
+c = make(a.model); phases = [p for p in a.phases.split(',') if a.redo or not (OUT / f'{p}.jsonl').exists()]
+if not phases: sys.exit(f'{a.model}: all requested phases are already saved')
 def fixture(x, dec=None): return dict(decision=dec or x['expected_decision'], missing_step=x['missing_step'], manual_note=x['manual_note'])
 def session(x): return {k: v for k, v in x['state'].items()}
 def gold_history(x): return [dict(user=t['user'], observation=t['observation'], decision=t['decision']) for t in x['sequence']]
@@ -88,9 +89,10 @@ def thinking():
     save('thinking', rows)
 def perf():
     rows = []
-    for rep in range(3):
-        for x in subset(10):
-            for mode in ('cached_prefix', 'uncached'):
+    for mode in ('cached_prefix', 'uncached'):  # separate blocks: an uncached prompt evicts the cached one
+        if mode == 'cached_prefix': c.chat(messages(JSON_SYS, session(DATA[0]) | dict(warmup=True)))
+        for rep in range(3):
+            for x in subset(10):
                 m = messages(JSON_SYS, session(x) | dict(nonce=f'{rep}{mode}'))
                 if mode == 'uncached': m[0]['content'] = f'Session key {time.time_ns()}.\n' + m[0]['content']
                 r = c.chat(m); rows.append(dict(id=x['id'], rep=rep, mode=mode, **{k: v for k, v in r.items() if k not in ('text', 'thinking')}))

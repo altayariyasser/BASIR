@@ -1,2 +1,4 @@
 __pycache__/
 *.gguf
+# The repository ignores models/ to keep weights out; this folder holds only code.
+!models/

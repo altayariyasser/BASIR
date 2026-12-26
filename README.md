@@ -121,6 +121,7 @@ Measured on one RTX 4070 (12 GB), one model at a time. These are **small first-p
 - The desktop tests used larger models than the first build plans: DINOv2 Base instead of Small, and Qwen3-ASR 1.7B instead of 0.6B. SILMA TTS has not been measured here.
 - No test used the project's own kit, a live camera, workshop noise or Saudi dialect recordings.
 - Smaller models for a 4 GB laptop are a [separate benchmark task](LAPTOP_BENCHMARKS.md), and their results will be reported separately.
+- The choice of the agent's reasoning model is a [separate benchmark in progress](benchmarks/reasoning_langgraph/README.md): two of eight models are measured so far.
 
 ## Reproduce the benchmarks
 

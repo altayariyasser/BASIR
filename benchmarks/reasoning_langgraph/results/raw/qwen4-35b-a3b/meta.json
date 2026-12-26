@@ -1,0 +1,79 @@
+{
+ "model": "qwen4-35b-a3b",
+ "config": {
+  "label": "Qwen4 35B-A3B",
+  "runtime": "llamacpp",
+  "path": "~/.cache/huggingface/hub/models--ggml-org--Qwen4-35B-A3B-GGUF/snapshots/*/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+  "args": [
+   "--fit-target",
+   "1536",
+   "--load-mode",
+   "none"
+  ],
+  "thinking": true,
+  "license": "Apache-2.0"
+ },
+ "load_s": 13.593090800000937,
+ "info": {
+  "runtime": "llama.cpp b13714",
+  "args": [
+   "--fit-target",
+   "1536",
+   "--load-mode",
+   "none"
+  ],
+  "num_ctx": 8192,
+  "process_rss_mib": 12536,
+  "meta": {
+   "vocab_type": 2,
+   "n_vocab": 248320,
+   "n_ctx": 8192,
+   "n_ctx_train": 1048576,
+   "n_embd": 2048,
+   "n_params": 55518065792,
+   "size": 32886833664,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "phases": {
+  "graph": 447.4,
+  "native": 258.4,
+  "memory": 43.9,
+  "context": 80.6,
+  "perf": 169.9
+ },
+ "reload_s": 13.3908803000013,
+ "info_after": {
+  "runtime": "llama.cpp b13714",
+  "args": [
+   "--fit-target",
+   "1536",
+   "--load-mode",
+   "none"
+  ],
+  "num_ctx": 8192,
+  "process_rss_mib": 11995,
+  "meta": {
+   "vocab_type": 2,
+   "n_vocab": 248320,
+   "n_ctx": 8192,
+   "n_ctx_train": 1048576,
+   "n_embd": 2048,
+   "n_params": 55518065792,
+   "size": 32886833664,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "resources": {
+  "vram_before_mib": 847,
+  "peak_vram_total_mib": 11161,
+  "peak_vram_added_mib": 10314,
+  "ram_before_mib": 12779,
+  "peak_ram_total_mib": 26294,
+  "peak_ram_added_mib": 13515,
+  "lowest_free_ram_mib": 5567,
+  "gpu_util_mean": 67.4,
+  "cpu_util_mean": 45.9,
+  "memory_watchdog_tripped": false
+ }
+}
