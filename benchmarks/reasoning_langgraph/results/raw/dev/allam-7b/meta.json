@@ -1,0 +1,70 @@
+{
+ "model": "allam-7b",
+ "config": {
+  "label": "ALLaM 7B",
+  "runtime": "llamacpp",
+  "path": ".cache/allam-7b-Q4_K_M.gguf",
+  "args": [
+   "-ngl",
+   "99"
+  ],
+  "ctx": 4096,
+  "tools": false,
+  "license": "Apache-2.0"
+ },
+ "load_s": 2.6115160999979707,
+ "info": {
+  "runtime": "llama.cpp b13714",
+  "args": [
+   "-ngl",
+   "99"
+  ],
+  "num_ctx": 4096,
+  "process_rss_mib": 4441,
+  "meta": {
+   "vocab_type": 1,
+   "n_vocab": 64000,
+   "n_ctx": 4096,
+   "n_ctx_train": 4096,
+   "n_embd": 4096,
+   "n_params": 7000559616,
+   "size": 4261511168,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "phases": {
+  "graph": 23.8,
+  "native": 0.0
+ },
+ "info_after": {
+  "runtime": "llama.cpp b13714",
+  "args": [
+   "-ngl",
+   "99"
+  ],
+  "num_ctx": 4096,
+  "process_rss_mib": 4454,
+  "meta": {
+   "vocab_type": 1,
+   "n_vocab": 64000,
+   "n_ctx": 4096,
+   "n_ctx_train": 4096,
+   "n_embd": 4096,
+   "n_params": 7000559616,
+   "size": 4261511168,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "resources": {
+  "vram_before_mib": 1647,
+  "peak_vram_total_mib": 7857,
+  "peak_vram_added_mib": 6210,
+  "ram_before_mib": 11991,
+  "peak_ram_total_mib": 16455,
+  "peak_ram_added_mib": 4464,
+  "lowest_free_ram_mib": 15406,
+  "gpu_util_mean": 80.2,
+  "cpu_util_mean": 18.0,
+  "memory_watchdog_tripped": false
+ }
+}

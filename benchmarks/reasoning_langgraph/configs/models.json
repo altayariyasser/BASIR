@@ -1,0 +1,10 @@
+{
+ "qwen4-35b-a3b": {"label": "Qwen4 35B-A3B", "runtime": "llamacpp", "path": "~/.cache/huggingface/hub/models--ggml-org--Qwen4-35B-A3B-GGUF/snapshots/*/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf", "args": ["--fit-target", "1536", "--load-mode", "none"], "thinking": true, "license": "Apache-2.0"},
+ "gemma4-12b": {"label": "Gemma 4 12B", "runtime": "ollama", "name": "gemma4:12b", "thinking": true, "license": "Apache-2.0"},
+ "qwen3.5-9b": {"label": "Qwen3.5 9B", "runtime": "ollama", "name": "qwen3.5:9b", "thinking": true, "license": "Apache-2.0"},
+ "qwen3-8b": {"label": "Qwen3 8B", "runtime": "ollama", "name": "qwen3:8b", "thinking": true, "license": "Apache-2.0"},
+ "llama3.1-8b": {"label": "Llama 3.1 8B", "runtime": "ollama", "name": "llama3.1:latest", "license": "Llama 3.1 Community License"},
+ "mistral-7b": {"label": "Mistral 7B", "runtime": "ollama", "name": "mistral:latest", "license": "Apache-2.0"},
+ "llama3.2-3b": {"label": "Llama 3.2 3B", "runtime": "ollama", "name": "llama3.2:3b", "license": "Llama 3.2 Community License"},
+ "allam-7b": {"label": "ALLaM 7B", "runtime": "llamacpp", "path": ".cache/allam-7b-Q4_K_M.gguf", "args": ["-ngl", "99"], "ctx": 4096, "tools": false, "license": "Apache-2.0"}
+}

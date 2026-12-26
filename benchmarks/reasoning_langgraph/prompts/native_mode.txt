@@ -1,0 +1,1 @@
+Call exactly one of the provided tools, the one that carries out your decision. If the decision is remain_silent, call no tool and reply with the single word SILENT.

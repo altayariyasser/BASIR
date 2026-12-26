@@ -1,0 +1,81 @@
+{
+ "model": "gemma4-12b",
+ "config": {
+  "label": "Gemma 4 12B",
+  "runtime": "ollama",
+  "name": "gemma4:12b",
+  "thinking": true,
+  "license": "Apache-2.0"
+ },
+ "load_s": 7.249766900000395,
+ "info": {
+  "runtime": "ollama 0.40.25",
+  "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+  "details": {
+   "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+   "format": "gguf",
+   "family": "gemma4",
+   "families": [
+    "gemma4"
+   ],
+   "parameter_size": "11.9B",
+   "quantization_level": "Q4_K_M",
+   "runner": "llamacpp"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "audio",
+   "tools",
+   "thinking"
+  ],
+  "max_context": 262144,
+  "resident_mib": 1372,
+  "resident_vram_mib": 1372,
+  "num_ctx": 8192,
+  "template_sha": "b507b9c2f6ca642b"
+ },
+ "phases": {
+  "graph": 48.0,
+  "native": 13.7
+ },
+ "info_after": {
+  "runtime": "ollama 0.40.25",
+  "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+  "details": {
+   "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+   "format": "gguf",
+   "family": "gemma4",
+   "families": [
+    "gemma4"
+   ],
+   "parameter_size": "11.9B",
+   "quantization_level": "Q4_K_M",
+   "runner": "llamacpp"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "audio",
+   "tools",
+   "thinking"
+  ],
+  "max_context": 262144,
+  "resident_mib": 1372,
+  "resident_vram_mib": 1372,
+  "num_ctx": 8192,
+  "template_sha": "b507b9c2f6ca642b"
+ },
+ "resources": {
+  "vram_before_mib": 1610,
+  "peak_vram_total_mib": 10629,
+  "peak_vram_added_mib": 9019,
+  "ram_before_mib": 11922,
+  "peak_ram_total_mib": 16851,
+  "peak_ram_added_mib": 4929,
+  "lowest_free_ram_mib": 15010,
+  "gpu_util_mean": 76.6,
+  "cpu_util_mean": 20.5,
+  "memory_watchdog_tripped": false
+ }
+}

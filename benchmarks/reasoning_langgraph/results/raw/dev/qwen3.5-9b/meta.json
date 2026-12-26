@@ -1,0 +1,79 @@
+{
+ "model": "qwen3.5-9b",
+ "config": {
+  "label": "Qwen3.5 9B",
+  "runtime": "ollama",
+  "name": "qwen3.5:9b",
+  "thinking": true,
+  "license": "Apache-2.0"
+ },
+ "load_s": 5.325619300001563,
+ "info": {
+  "runtime": "ollama 0.40.25",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "details": {
+   "parent_model": "model.gguf",
+   "format": "gguf",
+   "family": "qwen35",
+   "families": [
+    "qwen35"
+   ],
+   "parameter_size": "9.0B",
+   "quantization_level": "Q4_K_M",
+   "runner": "llamacpp"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ],
+  "max_context": 262144,
+  "resident_mib": 5574,
+  "resident_vram_mib": 5574,
+  "num_ctx": 8192,
+  "template_sha": "b507b9c2f6ca642b"
+ },
+ "phases": {
+  "graph": 51.1,
+  "native": 27.3
+ },
+ "info_after": {
+  "runtime": "ollama 0.40.25",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "details": {
+   "parent_model": "model.gguf",
+   "format": "gguf",
+   "family": "qwen35",
+   "families": [
+    "qwen35"
+   ],
+   "parameter_size": "9.0B",
+   "quantization_level": "Q4_K_M",
+   "runner": "llamacpp"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ],
+  "max_context": 262144,
+  "resident_mib": 5574,
+  "resident_vram_mib": 5574,
+  "num_ctx": 8192,
+  "template_sha": "b507b9c2f6ca642b"
+ },
+ "resources": {
+  "vram_before_mib": 1630,
+  "peak_vram_total_mib": 8283,
+  "peak_vram_added_mib": 6653,
+  "ram_before_mib": 11938,
+  "peak_ram_total_mib": 14339,
+  "peak_ram_added_mib": 2401,
+  "lowest_free_ram_mib": 17522,
+  "gpu_util_mean": 82.7,
+  "cpu_util_mean": 19.1,
+  "memory_watchdog_tripped": false
+ }
+}

@@ -1,0 +1,11 @@
+Reply with one JSON object only, without code fences or other text, with exactly these fields:
+"decision": one of confirm_step, correct_mistake, explain_missing_step, request_better_view, retrieve_information, answer_question, ask_clarification, remain_silent, escalate_to_supervisor, finish_procedure
+"selected_tool": the one tool to call now, or null when remaining silent
+"tool_arguments": an object with the arguments of that tool, or {} when it has none (never null)
+"advance_step": true only for confirm_step or finish_procedure
+"should_speak": false only for remain_silent
+"response": what BASIR says to the trainee, one or two short sentences in the trainee's language and dialect (ar-SA is Saudi Arabic, ar is Modern Standard Arabic, en-US is English), or an empty string when silent
+"evidence_ids": list of reference IDs from the state that support the decision
+
+Tools:
+{tools}
