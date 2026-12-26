@@ -1,0 +1,779 @@
+[
+ {
+  "steps": 10,
+  "kv_length": 1024,
+  "ready": {
+   "ready": true,
+   "load_s": 15.422122200001468,
+   "sample_rate": 48000,
+   "allocated_mib": 5213
+  },
+  "error": null,
+  "first_chunk_ms": 270.6,
+  "first_chunk_p95_ms": 399.0,
+  "gapless_start_ms": 868.6,
+  "rtf": 1.3,
+  "rows": [
+   {
+    "first_chunk_ms": 302.83369999960996,
+    "gapless_start_ms": 1799.5622999992338,
+    "total_ms": 5320.024999997258,
+    "audio_ms": 3680.0,
+    "rtf": 1.4456589673905593,
+    "peak_mib": 5494,
+    "reserved_mib": 5896,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 263.63920000221697,
+    "gapless_start_ms": 885.4426999989664,
+    "total_ms": 2645.9334999999555,
+    "audio_ms": 1920.0,
+    "rtf": 1.3780903645833102,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 306.72079999931157,
+    "gapless_start_ms": 653.5688999993727,
+    "total_ms": 2573.9601999994193,
+    "audio_ms": 2080.0,
+    "rtf": 1.237480865384336,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 255.4223999977694,
+    "gapless_start_ms": 521.7532000006759,
+    "total_ms": 2442.13469999886,
+    "audio_ms": 2080.0,
+    "rtf": 1.174103221153298,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 272.23659999799565,
+    "gapless_start_ms": 1533.6205999992671,
+    "total_ms": 5534.027699999569,
+    "audio_ms": 4160.0,
+    "rtf": 1.3302951201922042,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 364.50129999866476,
+    "gapless_start_ms": 992.5521999980265,
+    "total_ms": 4512.966999998753,
+    "audio_ms": 3680.0,
+    "rtf": 1.2263497282605307,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 270.5959000013536,
+    "gapless_start_ms": 729.4677999982378,
+    "total_ms": 2489.85040000116,
+    "audio_ms": 1920.0,
+    "rtf": 1.2967970833339375,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 264.9777999977232,
+    "gapless_start_ms": 976.9240999977046,
+    "total_ms": 2897.3116999986814,
+    "audio_ms": 2080.0,
+    "rtf": 1.3929383173070584,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 298.00579999937327,
+    "gapless_start_ms": 868.6163000002853,
+    "total_ms": 2789.003900001262,
+    "audio_ms": 2080.0,
+    "rtf": 1.3408672596159914,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 268.67009999841684,
+    "gapless_start_ms": 2012.3706999984279,
+    "total_ms": 6012.9554999984975,
+    "audio_ms": 4160.0,
+    "rtf": 1.4454219951919465,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 303.0194999992091,
+    "gapless_start_ms": 728.0613000006997,
+    "total_ms": 4248.469400001341,
+    "audio_ms": 3680.0,
+    "rtf": 1.1544753804351469,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 256.73199999801,
+    "gapless_start_ms": 619.5838999976695,
+    "total_ms": 2379.9629999994067,
+    "audio_ms": 1920.0,
+    "rtf": 1.239564062499691,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 398.9521000003151,
+    "gapless_start_ms": 868.0096000008052,
+    "total_ms": 2788.4040999997524,
+    "audio_ms": 2080.0,
+    "rtf": 1.3405788942306502,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 255.59940000312054,
+    "gapless_start_ms": 552.1854000017629,
+    "total_ms": 2472.6203000027454,
+    "audio_ms": 2080.0,
+    "rtf": 1.1887597596167045,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 267.92719999866677,
+    "gapless_start_ms": 1199.561099998391,
+    "total_ms": 5199.969699999201,
+    "audio_ms": 4160.0,
+    "rtf": 1.2499927163459619,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 2
+   }
+  ],
+  "resources": {
+   "vram_before_mib": 917,
+   "peak_vram_total_mib": 7015,
+   "peak_vram_added_mib": 6098,
+   "ram_before_mib": 6307,
+   "peak_ram_total_mib": 18572,
+   "peak_ram_added_mib": 12265,
+   "lowest_free_ram_mib": 13289,
+   "gpu_util_mean": 26.7,
+   "cpu_util_mean": 16.4,
+   "memory_watchdog_tripped": false
+  }
+ },
+ {
+  "steps": 25,
+  "kv_length": 1024,
+  "ready": {
+   "ready": true,
+   "load_s": 16.577937800000655,
+   "sample_rate": 48000,
+   "allocated_mib": 5213
+  },
+  "error": null,
+  "first_chunk_ms": 487.1,
+  "first_chunk_p95_ms": 771.0,
+  "gapless_start_ms": 4844.4,
+  "rtf": 2.6,
+  "rows": [
+   {
+    "first_chunk_ms": 727.7657999984513,
+    "gapless_start_ms": 6552.08609999725,
+    "total_ms": 10072.56199999756,
+    "audio_ms": 3680.0,
+    "rtf": 2.7371092391297718,
+    "peak_mib": 5494,
+    "reserved_mib": 5896,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 462.4815999995917,
+    "gapless_start_ms": 3424.1282999992836,
+    "total_ms": 5344.526000000769,
+    "audio_ms": 2080.0,
+    "rtf": 2.5694836538465236,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 464.4695999995747,
+    "gapless_start_ms": 3499.97690000062,
+    "total_ms": 5420.385099998384,
+    "audio_ms": 2080.0,
+    "rtf": 2.6059543749992233,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 487.0826999976998,
+    "gapless_start_ms": 5365.151399999013,
+    "total_ms": 7765.552400000161,
+    "audio_ms": 2560.0,
+    "rtf": 3.0334189062500627,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 571.1716000005254,
+    "gapless_start_ms": 5916.549700000032,
+    "total_ms": 9276.947400001518,
+    "audio_ms": 3520.0,
+    "rtf": 2.635496420454977,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 479.1077000008954,
+    "gapless_start_ms": 6189.024899999349,
+    "total_ms": 9709.438699999737,
+    "audio_ms": 3680.0,
+    "rtf": 2.6384344293477544,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 458.9201000017056,
+    "gapless_start_ms": 3308.146800000104,
+    "total_ms": 5228.551200001675,
+    "audio_ms": 2080.0,
+    "rtf": 2.5137265384623437,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 564.2036999997799,
+    "gapless_start_ms": 3672.136600000231,
+    "total_ms": 5592.520800000784,
+    "audio_ms": 2080.0,
+    "rtf": 2.6887119230773,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 461.6984999993292,
+    "gapless_start_ms": 4844.42690000069,
+    "total_ms": 7244.8342999996385,
+    "audio_ms": 2560.0,
+    "rtf": 2.8300133984373588,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 553.4009000002698,
+    "gapless_start_ms": 5637.255599999335,
+    "total_ms": 8997.64249999862,
+    "audio_ms": 3520.0,
+    "rtf": 2.556148437499608,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 770.962899998267,
+    "gapless_start_ms": 6539.183000001212,
+    "total_ms": 10059.605399997963,
+    "audio_ms": 3680.0,
+    "rtf": 2.73358842391249,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 492.97479999950156,
+    "gapless_start_ms": 3246.443900001468,
+    "total_ms": 5166.840300000331,
+    "audio_ms": 2080.0,
+    "rtf": 2.4840578365386206,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 479.53310000229976,
+    "gapless_start_ms": 3768.482700003078,
+    "total_ms": 5688.909300002706,
+    "audio_ms": 2080.0,
+    "rtf": 2.735052548078224,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 503.0332999995153,
+    "gapless_start_ms": 4052.573599999596,
+    "total_ms": 6452.967000001081,
+    "audio_ms": 2560.0,
+    "rtf": 2.5206902343754223,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 467.94560000125784,
+    "gapless_start_ms": 5967.83130000098,
+    "total_ms": 9328.230400002212,
+    "audio_ms": 3520.0,
+    "rtf": 2.650065454546083,
+    "peak_mib": 5495,
+    "reserved_mib": 5896,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 2
+   }
+  ],
+  "resources": {
+   "vram_before_mib": 940,
+   "peak_vram_total_mib": 7015,
+   "peak_vram_added_mib": 6075,
+   "ram_before_mib": 6428,
+   "peak_ram_total_mib": 18254,
+   "peak_ram_added_mib": 11826,
+   "lowest_free_ram_mib": 13606,
+   "gpu_util_mean": 28.0,
+   "cpu_util_mean": 15.3,
+   "memory_watchdog_tripped": false
+  }
+ },
+ {
+  "steps": 10,
+  "kv_length": "default",
+  "ready": {
+   "ready": true,
+   "load_s": 15.61871720000272,
+   "sample_rate": 48000,
+   "allocated_mib": 5466
+  },
+  "error": null,
+  "first_chunk_ms": 267.3,
+  "first_chunk_p95_ms": 452.2,
+  "gapless_start_ms": 1092.1,
+  "rtf": 1.2,
+  "rows": [
+   {
+    "first_chunk_ms": 279.6291000013298,
+    "gapless_start_ms": 1076.2730000028387,
+    "total_ms": 4596.7579999996815,
+    "audio_ms": 3680.0,
+    "rtf": 1.249119021739044,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 341.3743000019167,
+    "gapless_start_ms": 902.6270000015211,
+    "total_ms": 2663.016200000129,
+    "audio_ms": 1920.0,
+    "rtf": 1.386987604166734,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 257.28629999866826,
+    "gapless_start_ms": 1711.6316999982519,
+    "total_ms": 3632.029500000499,
+    "audio_ms": 2080.0,
+    "rtf": 1.7461680288463937,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 299.54150000048685,
+    "gapless_start_ms": 733.7460000033025,
+    "total_ms": 2974.14480000225,
+    "audio_ms": 2400.0,
+    "rtf": 1.2392270000009376,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 267.44809999945574,
+    "gapless_start_ms": 1075.0688000007358,
+    "total_ms": 5075.526200002059,
+    "audio_ms": 4160.0,
+    "rtf": 1.2200784134620335,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 294.55550000056974,
+    "gapless_start_ms": 940.9100999987277,
+    "total_ms": 4461.312499999622,
+    "audio_ms": 3680.0,
+    "rtf": 1.2123131793477233,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 255.20130000222707,
+    "gapless_start_ms": 1415.5413999999291,
+    "total_ms": 3176.038300000073,
+    "audio_ms": 1920.0,
+    "rtf": 1.6541866145833712,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 452.20809999955236,
+    "gapless_start_ms": 1285.3628000030585,
+    "total_ms": 3205.7515000014973,
+    "audio_ms": 2080.0,
+    "rtf": 1.5412266826930276,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 253.18780000088736,
+    "gapless_start_ms": 694.8764999995183,
+    "total_ms": 2935.266899999988,
+    "audio_ms": 2400.0,
+    "rtf": 1.223027874999995,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 297.4919999978738,
+    "gapless_start_ms": 1149.7481000005791,
+    "total_ms": 5150.147299998935,
+    "audio_ms": 4160.0,
+    "rtf": 1.2380161778843592,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 261.32810000126483,
+    "gapless_start_ms": 1092.1177000022726,
+    "total_ms": 4612.532899998769,
+    "audio_ms": 3680.0,
+    "rtf": 1.2534056793474915,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 253.62870000026305,
+    "gapless_start_ms": 1414.3267999991076,
+    "total_ms": 3174.7161999992386,
+    "audio_ms": 1920.0,
+    "rtf": 1.6534980208329368,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 253.19900000249618,
+    "gapless_start_ms": 662.9400000002352,
+    "total_ms": 2583.3215000020573,
+    "audio_ms": 2080.0,
+    "rtf": 1.2419814903856046,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 267.2631999994337,
+    "gapless_start_ms": 1277.8092999994988,
+    "total_ms": 3518.210899997939,
+    "audio_ms": 2400.0,
+    "rtf": 1.4659212083324746,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 260.8555000006163,
+    "gapless_start_ms": 1109.8376000009011,
+    "total_ms": 5110.249900000781,
+    "audio_ms": 4160.0,
+    "rtf": 1.228425456730957,
+    "peak_mib": 5747,
+    "reserved_mib": 6200,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 2
+   }
+  ],
+  "resources": {
+   "vram_before_mib": 940,
+   "peak_vram_total_mib": 7319,
+   "peak_vram_added_mib": 6379,
+   "ram_before_mib": 6393,
+   "peak_ram_total_mib": 18632,
+   "peak_ram_added_mib": 12239,
+   "lowest_free_ram_mib": 13229,
+   "gpu_util_mean": 33.9,
+   "cpu_util_mean": 14.9,
+   "memory_watchdog_tripped": false
+  }
+ },
+ {
+  "steps": 10,
+  "compiled": true,
+  "kv_length": 1024,
+  "ready": {
+   "ready": true,
+   "load_s": 17.749792599999637,
+   "sample_rate": 48000,
+   "allocated_mib": 5214
+  },
+  "error": null,
+  "first_chunk_ms": 274.8,
+  "first_chunk_p95_ms": 343.2,
+  "gapless_start_ms": 981.4,
+  "rtf": 1.3,
+  "rows": [
+   {
+    "first_chunk_ms": 274.7553999979573,
+    "gapless_start_ms": 762.5921000003291,
+    "total_ms": 4283.012699997926,
+    "audio_ms": 3680.0,
+    "rtf": 1.1638621467385668,
+    "peak_mib": 5494,
+    "reserved_mib": 5972,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 255.42229999700794,
+    "gapless_start_ms": 914.847199999931,
+    "total_ms": 2675.3115999999864,
+    "audio_ms": 1920.0,
+    "rtf": 1.3933914583333262,
+    "peak_mib": 5494,
+    "reserved_mib": 5972,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 304.3499999985215,
+    "gapless_start_ms": 826.3903999996546,
+    "total_ms": 2746.80570000055,
+    "audio_ms": 2080.0,
+    "rtf": 1.320579663461803,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 342.65270000105374,
+    "gapless_start_ms": 725.64270000119,
+    "total_ms": 2646.034800000052,
+    "audio_ms": 2080.0,
+    "rtf": 1.2721321153846405,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 295.4976999972132,
+    "gapless_start_ms": 1188.4817999998631,
+    "total_ms": 5188.877699998557,
+    "audio_ms": 4160.0,
+    "rtf": 1.2473263701919608,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 0
+   },
+   {
+    "first_chunk_ms": 269.1019999983837,
+    "gapless_start_ms": 981.4282000011008,
+    "total_ms": 4501.907099998789,
+    "audio_ms": 3680.0,
+    "rtf": 1.2233443206518448,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 302.5616999984777,
+    "gapless_start_ms": 1338.5844999995606,
+    "total_ms": 3098.9644000001135,
+    "audio_ms": 1920.0,
+    "rtf": 1.6140439583333925,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 258.0911999975797,
+    "gapless_start_ms": 1033.3353000006173,
+    "total_ms": 2953.7200999984634,
+    "audio_ms": 2080.0,
+    "rtf": 1.4200577403838766,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 264.7553000024345,
+    "gapless_start_ms": 516.8984000029741,
+    "total_ms": 2437.3824000031163,
+    "audio_ms": 2080.0,
+    "rtf": 1.1718184615399598,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 343.23740000036196,
+    "gapless_start_ms": 1570.0847000007343,
+    "total_ms": 5570.470200000273,
+    "audio_ms": 4160.0,
+    "rtf": 1.3390553365385272,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 1
+   },
+   {
+    "first_chunk_ms": 267.50559999709367,
+    "gapless_start_ms": 1464.234600000491,
+    "total_ms": 4984.701199999108,
+    "audio_ms": 3680.0,
+    "rtf": 1.354538369564975,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "لحظة، السهم على الجهة الغلط. لفه لجهة المروحة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 300.19109999921056,
+    "gapless_start_ms": 1003.0936000023212,
+    "total_ms": 2763.587600002211,
+    "audio_ms": 1920.0,
+    "rtf": 1.4393685416678181,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "تمام، الخطوة مكتملة.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 266.6358000024047,
+    "gapless_start_ms": 641.906100003398,
+    "total_ms": 2562.305000003107,
+    "audio_ms": 2080.0,
+    "rtf": 1.2318774038476477,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "السلك ما يزيد طوله عن مترين.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 253.1462000006286,
+    "gapless_start_ms": 620.2954000019236,
+    "total_ms": 2540.7795999999507,
+    "audio_ms": 2080.0,
+    "rtf": 1.22152865384613,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "ورني القطعة بوضوح من قريب.",
+    "rep": 2
+   },
+   {
+    "first_chunk_ms": 288.73249999742256,
+    "gapless_start_ms": 1170.2609999993,
+    "total_ms": 5170.671899999434,
+    "audio_ms": 4160.0,
+    "rtf": 1.2429499759614022,
+    "peak_mib": 5495,
+    "reserved_mib": 5972,
+    "text": "باقي خطوة قبل هذي، ركب القاعدة أول وبعدها كمل.",
+    "rep": 2
+   }
+  ],
+  "resources": {
+   "vram_before_mib": 941,
+   "peak_vram_total_mib": 7092,
+   "peak_vram_added_mib": 6151,
+   "ram_before_mib": 6494,
+   "peak_ram_total_mib": 18450,
+   "peak_ram_added_mib": 11956,
+   "lowest_free_ram_mib": 13411,
+   "gpu_util_mean": 29.4,
+   "cpu_util_mean": 16.0,
+   "memory_watchdog_tripped": false
+  }
+ }
+]

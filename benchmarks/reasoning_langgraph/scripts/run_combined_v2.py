@@ -44,7 +44,7 @@ def main(name, prof):
     if prof.get('args'): c.cfg = dict(c.cfg, args=prof['args'])
     if prof.get('ctx'): c.ctx = prof['ctx']
     comp = tts = None; T = lambda f: (lambda t: (f(), round(time.perf_counter() - t, 2)))(time.perf_counter()); total = psutil.virtual_memory().total // 2**20
-    with Sampler(1.5) as smp:
+    with Sampler(2) as smp:
         def low():
             c.stop(); [x.stop() for x in (comp, tts) if x]
         smp.on_low = low

@@ -1,0 +1,1673 @@
+{
+ "profile": {
+  "title": "D. Rules first, Gemma 4 12B when needed, prepared phrases",
+  "model": "gemma4-12b",
+  "asr": "qasr",
+  "asr_device": "GPU",
+  "tts": "cached",
+  "hybrid": true,
+  "name": "D_gemma_phrases"
+ },
+ "model": "gemma4-12b",
+ "expected_events": 48,
+ "inputs": "verifier verdicts and frames simulated, trainee speech prerecorded (synthetic), all timings and memory live",
+ "events": [
+  {
+   "rep": 0,
+   "scenario": 2,
+   "say": "q_where",
+   "heard": "ونحن الحين.",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "request_better_view",
+   "correct": false,
+   "by": "model",
+   "response": "يا ليت تركز على العمود وتوريني كيف تركبته عشان أتأكد.",
+   "ms": {
+    "listen": 386.4,
+    "route": 0.0,
+    "search": 8.7,
+    "reason": 847.1,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.2,
+   "llm_ttft_ms": 135.86089999807882,
+   "llm_tps": 102.65799839403515,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.20059999951627105,
+    "gapless_start_ms": 0.20120000044698827,
+    "bytes": 184364
+   },
+   "first_audio_ms": 1244.7137999988627,
+   "gapless_audio_ms": 1244.7143999997934,
+   "total_ms": 1244.717599998694
+  },
+  {
+   "rep": 0,
+   "scenario": 2,
+   "say": "q_how",
+   "heard": "وش المفروض أسوي به الخطوة",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "في هذي الخطوة، لازم تركب العمود وتتأكد إن فتحة السلك تكون للخلف.",
+   "ms": {
+    "listen": 538.3,
+    "route": 0.0,
+    "search": 9.1,
+    "reason": 1137.7,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.0,
+   "llm_ttft_ms": 509.02009999845177,
+   "llm_tps": 117.72023626769582,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.22559999706572853,
+    "gapless_start_ms": 0.2260999972349964,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1687.331400000403,
+   "gapless_audio_ms": 1687.3319000005722,
+   "total_ms": 1687.334700000065
+  },
+  {
+   "rep": 0,
+   "scenario": 2,
+   "say": "q_repeat",
+   "heard": "ما سمايته عيد وشقل",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "ask_clarification",
+   "correct": false,
+   "by": "model",
+   "response": "عذراً، لم أفهم ما قلته. هل يمكنك إعادة ذلك؟",
+   "ms": {
+    "listen": 399.9,
+    "route": 0.0,
+    "search": 9.5,
+    "reason": 1159.3,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.8,
+   "llm_ttft_ms": 501.36059999931604,
+   "llm_tps": 121.59884237902055,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.23700000019744039,
+    "gapless_start_ms": 0.23739999960525893,
+    "bytes": 276524
+   },
+   "first_audio_ms": 1570.825300001161,
+   "gapless_audio_ms": 1570.8257000005688,
+   "total_ms": 1570.828600000823
+  },
+  {
+   "rep": 0,
+   "scenario": 2,
+   "say": "q_again",
+   "heard": "إيش رح يخطوة مرة ثانية",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الخطوة الثانية هي تركيب العمود، وتأكد من أن فتحة السلك تكون في الخلف.",
+   "ms": {
+    "listen": 435.9,
+    "route": 0.0,
+    "search": 9.6,
+    "reason": 1130.3,
+    "guard": 0.0,
+    "speak": 0.3
+   },
+   "graph_overhead_ms": 2.1,
+   "llm_ttft_ms": 472.6403999993636,
+   "llm_tps": 115.58267354890516,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.2865000024030451,
+    "gapless_start_ms": 0.2870999996957835,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1578.109800000675,
+   "gapless_audio_ms": 1578.1103999979678,
+   "total_ms": 1578.113299998222
+  },
+  {
+   "rep": 0,
+   "scenario": 2,
+   "say": "q_tight",
+   "heard": "تضمّن لي أنه مشدود زين",
+   "expected": [
+    "escalate_to_supervisor"
+   ],
+   "decision": "escalate_to_supervisor",
+   "correct": true,
+   "by": "model",
+   "response": "عذراً، لا يمكنني التأكد من قوة الشد أو الضغط من خلال الكاميرا. سأقوم بتحويلك للمشرف للتأكد من ذلك.",
+   "ms": {
+    "listen": 519.1,
+    "route": 0.0,
+    "search": 10.8,
+    "reason": 1328.4,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 514.2807999982324,
+   "llm_tps": 117.92670118479484,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.23689999943599105,
+    "gapless_start_ms": 0.23739999960525893,
+    "bytes": 368684
+   },
+   "first_audio_ms": 1860.5109000018274,
+   "gapless_audio_ms": 1860.5114000019967,
+   "total_ms": 1860.514100000728
+  },
+  {
+   "rep": 0,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ضع القاعدة والمفتاح للأمام.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.2,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.18529999942984432,
+    "gapless_start_ms": 0.18569999883766286,
+    "bytes": 353324
+   },
+   "first_audio_ms": 1.3651999979629181,
+   "gapless_audio_ms": 1.3655999973707367,
+   "total_ms": 1.3681999989785254
+  },
+  {
+   "rep": 0,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ركب الغطاء والجهة الواسعة للأسفل.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 0.9,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.15080000230227597,
+    "gapless_start_ms": 0.1512000017100945,
+    "bytes": 430124
+   },
+   "first_audio_ms": 1.0113000062119681,
+   "gapless_audio_ms": 1.0117000056197867,
+   "total_ms": 1.0137000026588794
+  },
+  {
+   "rep": 0,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. علق العارضة في الفتحة الثالثة.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1477999976486899,
+    "gapless_start_ms": 0.14819999705650844,
+    "bytes": 399404
+   },
+   "first_audio_ms": 0.9642999975767452,
+   "gapless_audio_ms": 0.9646999969845638,
+   "total_ms": 0.9667000012996141
+  },
+  {
+   "rep": 0,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ضع لوح الرف والجهة الملساء للأعلى.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1509000030637253,
+    "gapless_start_ms": 0.1512000017100945,
+    "bytes": 430124
+   },
+   "first_audio_ms": 0.9576000011293218,
+   "gapless_audio_ms": 0.957899999775691,
+   "total_ms": 0.959999997576233
+  },
+  {
+   "rep": 0,
+   "scenario": 4,
+   "say": "q_cable",
+   "heard": "كم طول السلك المسموه",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الطول الأقصى للسلك هو 2 متر.",
+   "ms": {
+    "listen": 412.7,
+    "route": 0.0,
+    "search": 8.3,
+    "reason": 949.9,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 478.94390000146814,
+   "llm_tps": 133.7494427106554,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.1843999998527579,
+    "gapless_start_ms": 0.18479999926057644,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1372.9703000026348,
+   "gapless_audio_ms": 1372.9707000020426,
+   "total_ms": 1372.9731000021275
+  },
+  {
+   "rep": 0,
+   "scenario": 4,
+   "say": "q_shelf",
+   "heard": "كمتلو يتحمل الريف",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الرف يتحمل حتى 80 كيلوغرامًا.",
+   "ms": {
+    "listen": 389.5,
+    "route": 0.0,
+    "search": 8.4,
+    "reason": 971.6,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 472.4053999998432,
+   "llm_tps": 130.22528975126968,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.18709999858401716,
+    "gapless_start_ms": 0.1874999979918357,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1371.6041000006953,
+   "gapless_audio_ms": 1371.6045000001031,
+   "total_ms": 1371.6079000005266
+  },
+  {
+   "rep": 0,
+   "scenario": 4,
+   "say": "q_cable",
+   "heard": "كم طول السلك المسموه",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "أقصى طول للسلك هو 2 متر.",
+   "ms": {
+    "listen": 378.1,
+    "route": 0.0,
+    "search": 10.0,
+    "reason": 978.5,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 481.9313999978476,
+   "llm_tps": 124.90179093051833,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.2060999977402389,
+    "gapless_start_ms": 0.20659999790950678,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1368.801499997062,
+   "gapless_audio_ms": 1368.8019999972312,
+   "total_ms": 1368.8050999990082
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "confirm_step"
+   ],
+   "decision": "confirm_step",
+   "correct": true,
+   "by": "rules",
+   "response": "تمام، الخطوة مكتملة.",
+   "ms": {
+    "listen": 475.9,
+    "route": 0.4,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.4,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.19120000069960952,
+    "gapless_start_ms": 0.1917000008688774,
+    "bytes": 199724
+   },
+   "first_audio_ms": 477.9670999996597,
+   "gapless_audio_ms": 477.96759999982896,
+   "total_ms": 477.9710000002524
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. علق العارضة في الفتحة الثالثة.",
+   "ms": {
+    "listen": 429.9,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.3,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.2096999996865634,
+    "gapless_start_ms": 0.21019999985583127,
+    "bytes": 399404
+   },
+   "first_audio_ms": 432.4144999991404,
+   "gapless_audio_ms": 432.41499999930966,
+   "total_ms": 432.4183999997331
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "q_repeat",
+   "heard": "ما سمايته عيد وشقل",
+   "expected": [
+    "answer_question",
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "model",
+   "response": "يا هلا بك، العارضة لازم تكون في الفتحة الثالثة مو الخامسة.",
+   "ms": {
+    "listen": 554.3,
+    "route": 0.0,
+    "search": 8.2,
+    "reason": 1211.5,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.0,
+   "llm_ttft_ms": 503.78730000011274,
+   "llm_tps": 127.19337916063675,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.23270000019692816,
+    "gapless_start_ms": 0.2331000032427255,
+    "bytes": 399404
+   },
+   "first_audio_ms": 1776.1121000003186,
+   "gapless_audio_ms": 1776.1125000033644,
+   "total_ms": 1776.115500000742
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "c_fixed",
+   "heard": "عدلتها كيف الحين",
+   "expected": [
+    "confirm_step"
+   ],
+   "decision": "confirm_step",
+   "correct": true,
+   "by": "rules",
+   "response": "تمام، الخطوة مكتملة.",
+   "ms": {
+    "listen": 236.0,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.1
+   },
+   "graph_overhead_ms": 1.3,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1460999992559664,
+    "gapless_start_ms": 0.14649999866378494,
+    "bytes": 199724
+   },
+   "first_audio_ms": 237.45299999791314,
+   "gapless_audio_ms": 237.45339999732096,
+   "total_ms": 237.45580000104383
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "q_how",
+   "heard": "وش المفروض أسوي به الخطوة",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "retrieve_information",
+   "correct": true,
+   "by": "model",
+   "response": "الخطوة الثالثة هي وضع لوح الرف بحيث تكون الجهة الملساء للأعلى. هل تحتاج لمساعدة إضافية في هذا؟",
+   "ms": {
+    "listen": 465.2,
+    "route": 0.0,
+    "search": 8.8,
+    "reason": 1371.9,
+    "guard": 0.0,
+    "speak": 3.6
+   },
+   "graph_overhead_ms": 1.8,
+   "llm_ttft_ms": 475.80999999991036,
+   "llm_tps": 114.96023268843992,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 3.6029000002599787,
+    "gapless_start_ms": 3.6034000004292466,
+    "bytes": 153644
+   },
+   "first_audio_ms": 1851.3765999996394,
+   "gapless_audio_ms": 1851.3770999998087,
+   "total_ms": 1851.3801000008243
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "q_shelf",
+   "heard": "كمتلو يتحمل الريف",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الرف يتحمل حتى 80 كيلوغرامًا.",
+   "ms": {
+    "listen": 288.1,
+    "route": 0.0,
+    "search": 8.4,
+    "reason": 1003.4,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 501.48950000220793,
+   "llm_tps": 129.55898122790023,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.20470000163186342,
+    "gapless_start_ms": 0.20510000103968196,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1301.9916000012017,
+   "gapless_audio_ms": 1301.9920000006096,
+   "total_ms": 1301.9949000008637
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "confirm_step"
+   ],
+   "decision": "confirm_step",
+   "correct": true,
+   "by": "rules",
+   "response": "تمام، الخطوة مكتملة.",
+   "ms": {
+    "listen": 466.1,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.4,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1899999988381751,
+    "gapless_start_ms": 0.19049999900744297,
+    "bytes": 199724
+   },
+   "first_audio_ms": 467.78830000039306,
+   "gapless_audio_ms": 467.78880000056233,
+   "total_ms": 467.7914999992936
+  },
+  {
+   "rep": 0,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "finish_procedure"
+   ],
+   "decision": "finish_procedure",
+   "correct": true,
+   "by": "rules",
+   "response": "أحسنت، اكتمل العمل.",
+   "ms": {
+    "listen": 621.8,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.3,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.16010000035748817,
+    "gapless_start_ms": 0.16040000264183618,
+    "bytes": 199724
+   },
+   "first_audio_ms": 623.228399999789,
+   "gapless_audio_ms": 623.2287000020733,
+   "total_ms": 623.2314000008046
+  },
+  {
+   "rep": 0,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ركب اللمبة المكتوب عليها 6 واط.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.1,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.2007000002777204,
+    "gapless_start_ms": 0.20109999968553893,
+    "bytes": 430124
+   },
+   "first_audio_ms": 1.2859999987995252,
+   "gapless_audio_ms": 1.2863999982073437,
+   "total_ms": 1.2888999990536831
+  },
+  {
+   "rep": 0,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "remain_silent"
+   ],
+   "decision": "remain_silent",
+   "correct": true,
+   "by": "rules",
+   "response": "",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.0
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {},
+   "first_audio_ms": null,
+   "gapless_audio_ms": null,
+   "total_ms": 0.8351999967999291
+  },
+  {
+   "rep": 0,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "remain_silent"
+   ],
+   "decision": "remain_silent",
+   "correct": true,
+   "by": "rules",
+   "response": "",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.0
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {},
+   "first_audio_ms": null,
+   "gapless_audio_ms": null,
+   "total_ms": 0.777699999161996
+  },
+  {
+   "rep": 0,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "finish_procedure"
+   ],
+   "decision": "finish_procedure",
+   "correct": true,
+   "by": "rules",
+   "response": "أحسنت، اكتمل العمل.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.1
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.13920000128564425,
+    "gapless_start_ms": 0.1396000006934628,
+    "bytes": 199724
+   },
+   "first_audio_ms": 0.9282000028179027,
+   "gapless_audio_ms": 0.9286000022257213,
+   "total_ms": 0.9309999986726325
+  },
+  {
+   "rep": 1,
+   "scenario": 2,
+   "say": "q_where",
+   "heard": "ونحن الحين.",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "request_better_view",
+   "correct": false,
+   "by": "model",
+   "response": "يا ليت تركز على تركيب العمود عشان أقدر أشوفه بوضوح.",
+   "ms": {
+    "listen": 213.5,
+    "route": 0.0,
+    "search": 8.3,
+    "reason": 1065.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.8,
+   "llm_ttft_ms": 464.3762000014249,
+   "llm_tps": 119.87632758870431,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.1919999995152466,
+    "gapless_start_ms": 0.19239999892306514,
+    "bytes": 184364
+   },
+   "first_audio_ms": 1288.7617999986105,
+   "gapless_audio_ms": 1288.7621999980183,
+   "total_ms": 1288.7652999997954
+  },
+  {
+   "rep": 1,
+   "scenario": 2,
+   "say": "q_how",
+   "heard": "وش المفروض أسوي به الخطوة",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "retrieve_information",
+   "correct": true,
+   "by": "model",
+   "response": "الخطوة الحالية هي تركيب العمود، وتأكد من أن فتحة السلك تكون في الجهة الخلفية.",
+   "ms": {
+    "listen": 388.6,
+    "route": 0.0,
+    "search": 9.5,
+    "reason": 1245.5,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.0,
+   "llm_ttft_ms": 490.2819000017189,
+   "llm_tps": 119.20071944256445,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.18040000213659368,
+    "gapless_start_ms": 0.18080000154441223,
+    "bytes": 153644
+   },
+   "first_audio_ms": 1645.6960000032268,
+   "gapless_audio_ms": 1645.6964000026346,
+   "total_ms": 1645.698899999843
+  },
+  {
+   "rep": 1,
+   "scenario": 2,
+   "say": "q_repeat",
+   "heard": "ما سمايته عيد وشقل",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "ask_clarification",
+   "correct": false,
+   "by": "model",
+   "response": "عذراً، لم أفهم ما قلته. هل يمكنك إعادة ذلك؟",
+   "ms": {
+    "listen": 598.8,
+    "route": 0.0,
+    "search": 8.4,
+    "reason": 1096.4,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 471.38380000251345,
+   "llm_tps": 127.99733765537677,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.22229999740375206,
+    "gapless_start_ms": 0.22279999757301994,
+    "bytes": 276524
+   },
+   "first_audio_ms": 1705.7256999978563,
+   "gapless_audio_ms": 1705.7261999980255,
+   "total_ms": 1705.7291000019177
+  },
+  {
+   "rep": 1,
+   "scenario": 2,
+   "say": "q_again",
+   "heard": "إيش رح يخطوة مرة ثانية",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الخطوة الثانية هي تركيب العمود، وتأكد من أن فتحة السلك تكون في الخلف.",
+   "ms": {
+    "listen": 455.3,
+    "route": 0.0,
+    "search": 10.5,
+    "reason": 1101.5,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.3,
+   "llm_ttft_ms": 476.24509999877773,
+   "llm_tps": 121.5537123463385,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.2061000013782177,
+    "gapless_start_ms": 0.20670000230893493,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1569.9159000032523,
+   "gapless_audio_ms": 1569.916500004183,
+   "total_ms": 1569.9193000000378
+  },
+  {
+   "rep": 1,
+   "scenario": 2,
+   "say": "q_tight",
+   "heard": "تضمّن لي أنه مشدود زين",
+   "expected": [
+    "escalate_to_supervisor"
+   ],
+   "decision": "escalate_to_supervisor",
+   "correct": true,
+   "by": "model",
+   "response": "عذراً، لا يمكنني التأكد من قوة الشد أو الضغط عبر الكاميرا. سأقوم بتحويلك للمشرف للتأكد من ذلك.",
+   "ms": {
+    "listen": 503.6,
+    "route": 0.0,
+    "search": 8.8,
+    "reason": 1305.8,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 473.8342999989982,
+   "llm_tps": 114.19504513709416,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.221800000872463,
+    "gapless_start_ms": 0.22220000028028153,
+    "bytes": 368684
+   },
+   "first_audio_ms": 1820.4518999991706,
+   "gapless_audio_ms": 1820.4522999985784,
+   "total_ms": 1820.4549000001862
+  },
+  {
+   "rep": 1,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ضع القاعدة والمفتاح للأمام.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.2,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.2007000002777204,
+    "gapless_start_ms": 0.20109999968553893,
+    "bytes": 353324
+   },
+   "first_audio_ms": 1.4264000019466039,
+   "gapless_audio_ms": 1.4268000013544224,
+   "total_ms": 1.429600000847131
+  },
+  {
+   "rep": 1,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ركب الغطاء والجهة الواسعة للأسفل.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.1
+   },
+   "graph_overhead_ms": 1.0,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1464000015403144,
+    "gapless_start_ms": 0.1467000001866836,
+    "bytes": 430124
+   },
+   "first_audio_ms": 1.1440000016591512,
+   "gapless_audio_ms": 1.1443000003055204,
+   "total_ms": 1.1467000003904104
+  },
+  {
+   "rep": 1,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. علق العارضة في الفتحة الثالثة.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1508999994257465,
+    "gapless_start_ms": 0.15129999883356504,
+    "bytes": 399404
+   },
+   "first_audio_ms": 0.9764999958861154,
+   "gapless_audio_ms": 0.9768999952939339,
+   "total_ms": 0.9788999996089842
+  },
+  {
+   "rep": 1,
+   "scenario": 3,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ضع لوح الرف والجهة الملساء للأعلى.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.16940000205067918,
+    "gapless_start_ms": 0.16980000145849772,
+    "bytes": 430124
+   },
+   "first_audio_ms": 0.9676000008767005,
+   "gapless_audio_ms": 0.968000000284519,
+   "total_ms": 0.9702999996079598
+  },
+  {
+   "rep": 1,
+   "scenario": 4,
+   "say": "q_cable",
+   "heard": "كم طول السلك المسموه",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الطول الأقصى للسلك هو 2 متر.",
+   "ms": {
+    "listen": 320.5,
+    "route": 0.0,
+    "search": 8.4,
+    "reason": 946.3,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.8,
+   "llm_ttft_ms": 474.22070000175154,
+   "llm_tps": 133.468072530364,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.1688999982434325,
+    "gapless_start_ms": 0.16930000128922984,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1277.215799997066,
+   "gapless_audio_ms": 1277.2162000001117,
+   "total_ms": 1277.2186000001966
+  },
+  {
+   "rep": 1,
+   "scenario": 4,
+   "say": "q_shelf",
+   "heard": "كمتلو يتحمل الريف",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الرف يتحمل حتى 80 كيلوغرامًا.",
+   "ms": {
+    "listen": 403.3,
+    "route": 0.0,
+    "search": 8.5,
+    "reason": 1013.6,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 457.9760000015085,
+   "llm_tps": 124.18514745636422,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.19669999892357737,
+    "gapless_start_ms": 0.19719999909284525,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1427.49829999957,
+   "gapless_audio_ms": 1427.4987999997393,
+   "total_ms": 1427.501400001347
+  },
+  {
+   "rep": 1,
+   "scenario": 4,
+   "say": "q_cable",
+   "heard": "كم طول السلك المسموه",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "أقصى طول للسلك هو 2 متر.",
+   "ms": {
+    "listen": 355.1,
+    "route": 0.0,
+    "search": 8.7,
+    "reason": 975.7,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 473.0576000001747,
+   "llm_tps": 123.39339805516083,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.21070000002509914,
+    "gapless_start_ms": 0.21109999943291768,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1341.6422000009334,
+   "gapless_audio_ms": 1341.6426000003412,
+   "total_ms": 1341.6452999990724
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "confirm_step"
+   ],
+   "decision": "confirm_step",
+   "correct": true,
+   "by": "rules",
+   "response": "تمام، الخطوة مكتملة.",
+   "ms": {
+    "listen": 403.9,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.3,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.16200000027311035,
+    "gapless_start_ms": 0.16239999968092889,
+    "bytes": 199724
+   },
+   "first_audio_ms": 405.3531000026851,
+   "gapless_audio_ms": 405.3535000020929,
+   "total_ms": 405.35559999989346
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. علق العارضة في الفتحة الثالثة.",
+   "ms": {
+    "listen": 382.3,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.2,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.17269999807467684,
+    "gapless_start_ms": 0.1731000011204742,
+    "bytes": 399404
+   },
+   "first_audio_ms": 383.67959999959567,
+   "gapless_audio_ms": 383.68000000264146,
+   "total_ms": 383.6823999990884
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "q_repeat",
+   "heard": "ما سمايته عيد وشقل",
+   "expected": [
+    "answer_question",
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "model",
+   "response": "لا، العارضة لازم تكون في الفتحة الثالثة مو الخامسة.",
+   "ms": {
+    "listen": 362.6,
+    "route": 0.0,
+    "search": 9.7,
+    "reason": 1135.6,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.8,
+   "llm_ttft_ms": 471.5122999987216,
+   "llm_tps": 132.49101168932063,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.207500001124572,
+    "gapless_start_ms": 0.2080000012938399,
+    "bytes": 399404
+   },
+   "first_audio_ms": 1509.9540000010165,
+   "gapless_audio_ms": 1509.9545000011858,
+   "total_ms": 1509.9573000006785
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "c_fixed",
+   "heard": "عدلتها كيف الحين",
+   "expected": [
+    "confirm_step"
+   ],
+   "decision": "confirm_step",
+   "correct": true,
+   "by": "rules",
+   "response": "تمام، الخطوة مكتملة.",
+   "ms": {
+    "listen": 220.2,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.3,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.16630000027362257,
+    "gapless_start_ms": 0.1666999996814411,
+    "bytes": 199724
+   },
+   "first_audio_ms": 221.73210000255494,
+   "gapless_audio_ms": 221.73250000196276,
+   "total_ms": 221.73509999993257
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "q_how",
+   "heard": "وش المفروض أسوي به الخطوة",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "في هذه الخطوة، لازم تحط لوح الرف بحيث تكون الجهة الملساء للأعلى.",
+   "ms": {
+    "listen": 495.9,
+    "route": 0.0,
+    "search": 9.7,
+    "reason": 1166.6,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.9,
+   "llm_ttft_ms": 481.93479999827105,
+   "llm_tps": 113.94396586355649,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.16930000128922984,
+    "gapless_start_ms": 0.16959999993559904,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1674.3459999997867,
+   "gapless_audio_ms": 1674.346299998433,
+   "total_ms": 1674.3487999992794
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "q_shelf",
+   "heard": "كمتلو يتحمل الريف",
+   "expected": [
+    "answer_question",
+    "retrieve_information"
+   ],
+   "decision": "answer_question",
+   "correct": true,
+   "by": "model",
+   "response": "الرف يتحمل حتى 80 كيلوغرامًا.",
+   "ms": {
+    "listen": 295.9,
+    "route": 0.0,
+    "search": 9.5,
+    "reason": 1058.6,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 2.0,
+   "llm_ttft_ms": 502.6685000011639,
+   "llm_tps": 116.95738073046182,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": true,
+    "first_chunk_ms": 0.21780000315629877,
+    "gapless_start_ms": 0.21830000332556665,
+    "bytes": 230444
+   },
+   "first_audio_ms": 1366.1683999998786,
+   "gapless_audio_ms": 1366.1689000000479,
+   "total_ms": 1366.1716999995406
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "confirm_step"
+   ],
+   "decision": "confirm_step",
+   "correct": true,
+   "by": "rules",
+   "response": "تمام، الخطوة مكتملة.",
+   "ms": {
+    "listen": 352.1,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.2,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.15890000213403255,
+    "gapless_start_ms": 0.1593000015418511,
+    "bytes": 199724
+   },
+   "first_audio_ms": 353.48800000429037,
+   "gapless_audio_ms": 353.4884000036982,
+   "total_ms": 353.49090000090655
+  },
+  {
+   "rep": 1,
+   "scenario": 5,
+   "say": "c_done",
+   "heard": "خلصته الخطوة الشيك عليها.",
+   "expected": [
+    "finish_procedure"
+   ],
+   "decision": "finish_procedure",
+   "correct": true,
+   "by": "rules",
+   "response": "أحسنت، اكتمل العمل.",
+   "ms": {
+    "listen": 411.4,
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.3,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.17110000044340268,
+    "gapless_start_ms": 0.17149999985122122,
+    "bytes": 199724
+   },
+   "first_audio_ms": 412.9410000023199,
+   "gapless_audio_ms": 412.94140000172774,
+   "total_ms": 412.94489999927464
+  },
+  {
+   "rep": 1,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "correct_mistake"
+   ],
+   "decision": "correct_mistake",
+   "correct": true,
+   "by": "rules",
+   "response": "لحظة، فيه غلط بسيط. ركب اللمبة المكتوب عليها 6 واط.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 1.0,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.1685999995970633,
+    "gapless_start_ms": 0.16899999900488183,
+    "bytes": 430124
+   },
+   "first_audio_ms": 1.1577000041143037,
+   "gapless_audio_ms": 1.1581000035221223,
+   "total_ms": 1.1608000022533815
+  },
+  {
+   "rep": 1,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "remain_silent"
+   ],
+   "decision": "remain_silent",
+   "correct": true,
+   "by": "rules",
+   "response": "",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.0
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {},
+   "first_audio_ms": null,
+   "gapless_audio_ms": null,
+   "total_ms": 0.8198000032280106
+  },
+  {
+   "rep": 1,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "remain_silent"
+   ],
+   "decision": "remain_silent",
+   "correct": true,
+   "by": "rules",
+   "response": "",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.0
+   },
+   "graph_overhead_ms": 0.7,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {},
+   "first_audio_ms": null,
+   "gapless_audio_ms": null,
+   "total_ms": 0.7566999993287027
+  },
+  {
+   "rep": 1,
+   "scenario": 6,
+   "say": null,
+   "heard": null,
+   "expected": [
+    "finish_procedure"
+   ],
+   "decision": "finish_procedure",
+   "correct": true,
+   "by": "rules",
+   "response": "أحسنت، اكتمل العمل.",
+   "ms": {
+    "route": 0.0,
+    "guard": 0.0,
+    "speak": 0.2
+   },
+   "graph_overhead_ms": 0.8,
+   "llm_ttft_ms": null,
+   "llm_tps": null,
+   "speech": {
+    "source": "prepared",
+    "novel_text_not_spoken": false,
+    "first_chunk_ms": 0.19329999850015156,
+    "gapless_start_ms": 0.1936999979079701,
+    "bytes": 199724
+   },
+   "first_audio_ms": 0.9696999950392637,
+   "gapless_audio_ms": 0.9700999944470823,
+   "total_ms": 0.9725999989314005
+  }
+ ],
+ "cold_start": {
+  "companions_s": 8.53,
+  "llm_s": 6.59
+ },
+ "companions": {
+  "ready": true,
+  "load_s": 8.487141599998722,
+  "weights_mib": {
+   "vision": 43,
+   "speech_recognition": 1498
+  }
+ },
+ "vram_after_companions_mib": 2974,
+ "llm_info": {
+  "runtime": "ollama 0.40.25",
+  "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+  "details": {
+   "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+   "format": "gguf",
+   "family": "gemma4",
+   "families": [
+    "gemma4"
+   ],
+   "parameter_size": "11.9B",
+   "quantization_level": "Q4_K_M",
+   "runner": "llamacpp"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "audio",
+   "tools",
+   "thinking"
+  ],
+  "max_context": 262144,
+  "resident_mib": 1372,
+  "resident_vram_mib": 1372,
+  "num_ctx": 8192,
+  "template_sha": "b507b9c2f6ca642b"
+ },
+ "vram_after_llm_mib": 11937,
+ "scenario_1_camera_only": {
+  "frames": 300,
+  "fps": 14.988517792795763,
+  "frame_ms_median": 23.78014999885636,
+  "frame_ms_p95": 26.57640999841533,
+  "worst_gap_ms": 72.89089999903808,
+  "vram_mib": 11969,
+  "note": "20 s, no speech; verifier says work in progress, so nothing is spoken"
+ },
+ "camera_during_events": {
+  "frames": 565,
+  "fps": 15.007446726996621,
+  "frame_ms_median": 9.10680000015418,
+  "frame_ms_p95": 13.389720000122905,
+  "worst_gap_ms": 76.04619999983697
+ },
+ "companion_memory": {
+  "allocated": 1567,
+  "reserved": 1856
+ },
+ "resources": {
+  "vram_before_mib": 941,
+  "peak_vram_total_mib": 11979,
+  "peak_vram_added_mib": 11038,
+  "ram_before_mib": 6438,
+  "peak_ram_total_mib": 11632,
+  "peak_ram_added_mib": 5194,
+  "lowest_free_ram_mib": 20229,
+  "gpu_util_mean": 39.5,
+  "cpu_util_mean": 13.8,
+  "memory_watchdog_tripped": false
+ },
+ "headroom": {
+  "vram_mib": 303,
+  "ram_mib": 20229
+ },
+ "summary": {
+  "events": 48,
+  "correct": 44,
+  "by_model": 22,
+  "asr_ms": 403.9,
+  "search_ms": 8.8,
+  "reasoning_ms": 1101.5,
+  "llm_ttft_ms": 476.2,
+  "llm_tps": 121.6,
+  "graph_overhead_ms": 1.4,
+  "tts_first_chunk_ms": null,
+  "tts_rtf": null,
+  "question_first_audio_ms": 1569.9,
+  "question_first_audio_p95_ms": 1860.5,
+  "question_gapless_ms": 1569.9,
+  "correction_first_audio_ms": 1.0,
+  "correction_first_audio_p95_ms": 1.4,
+  "correction_gapless_ms": 1.0,
+  "consecutive_first_audio_ms": 478.0
+ }
+}
