@@ -7,7 +7,7 @@ Which local language model should be the brain of BASIR's LangGraph agent? The m
 | Experiment | Status |
 |---|---|
 | Original 120 held-out scenarios: decisions, JSON, workflow, language, grounding, native tools, memory, context | done for all 8 models |
-| Extended evidence reasoning, 149 held-out scenarios | running on the shortlist |
+| Extended evidence reasoning, 149 held-out scenarios | done for the 3 shortlisted models |
 | Extended conversations, 64 held-out | running on the shortlist |
 | Corrected speed test | valid for Qwen3 8B, partly for Qwen3.5 9B, pending for the rest |
 | Hybrid routing and speaking policy | pending |
@@ -30,6 +30,20 @@ Which local language model should be the brain of BASIR's LangGraph agent? The m
 | Llama 3.2 3B | 3 | 1 | 0 | 1.2% | 0 |
 
 The last three often break the required format. With the format enforced on a retry, ALLaM reaches 57, Mistral 58 and Llama 3.2 31, all still below the rule baseline.
+
+## Extended evidence reasoning
+
+149 new held-out scenarios with incomplete, conflicting or misleading evidence. The prompt was tuned on separate development cases and frozen before these runs. This is text describing what a camera would report, not a test of computer vision.
+
+| Correct of 149 | Slim JSON | Full JSON | Native tool calls | Wrong approvals, slim (of 129) | After the guard |
+|---|---|---|---|---|---|
+| **Qwen4 35B-A3B** | **143** | 140 | 70 | 1 | 1 |
+| Gemma 4 12B | 133 | 132 | 81 | 6 | 5 |
+| Qwen3.5 9B | 89 | 94 | 37 | 37 | 21 |
+
+- The guard does not catch every wrong approval. Some scenarios give it a wrong vision result on purpose, and it trusts that result.
+- Session memory matters most. With camera evidence alone, Qwen4 falls to 119 of 149; most of the loss is in steps done out of order.
+- The scenarios are built from templates and were written by the same author as the rules, so they show relative strength more than real-world accuracy.
 
 - [Benchmark report](reports/benchmark_report.md): method, findings and limits
 - [Model comparison](reports/model_comparison.md): every table
