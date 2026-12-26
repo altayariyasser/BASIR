@@ -5,5 +5,10 @@
  "B_live": {"title": "B. Gemma 4 12B with live Fasee7", "model": "gemma4-12b", "asr": "qasr", "asr_device": "GPU", "tts": "live", "hybrid": false},
  "B_phrases": {"title": "B. Gemma 4 12B, prepared phrases", "model": "gemma4-12b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": false},
  "C_live": {"title": "C. Qwen3.5 9B with live Fasee7", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "GPU", "tts": "live", "hybrid": false},
- "C_phrases": {"title": "C. Qwen3.5 9B, prepared phrases", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": false}
+ "C_phrases": {"title": "C. Qwen3.5 9B, prepared phrases", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": false},
+ "D_qwen4_phrases": {"title": "D. Rules first, Qwen4 when needed, prepared phrases", "model": "qwen4-35b-a3b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": true},
+ "D_gemma_phrases": {"title": "D. Rules first, Gemma 4 12B when needed, prepared phrases", "model": "gemma4-12b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": true},
+ "D_gemma_live_cpu_asr": {"title": "D. Rules first, Gemma 4 12B when needed, live Fasee7, ASR on the processor", "model": "gemma4-12b", "asr": "qasr", "asr_device": "CPU", "tts": "live", "hybrid": true},
+ "D_qwen35_live": {"title": "D. Rules first, Qwen3.5 9B when needed, live Fasee7", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "GPU", "tts": "live", "hybrid": true},
+ "D_qwen35_live_cpu_asr": {"title": "D. Rules first, Qwen3.5 9B when needed, live Fasee7, ASR on the processor", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "CPU", "tts": "live", "hybrid": true}
 }

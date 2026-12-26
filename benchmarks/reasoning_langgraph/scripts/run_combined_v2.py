@@ -66,7 +66,7 @@ def main(name, prof):
                 return dict(d=dict(d or {}, call=r))
             def guard(s):
                 k = s['rule'] or s['d'].get('decision') or 'invalid'; ok = policy.verified(flat(s)); k = 'request_better_view' if (k in policy.APPROVE and not ok) or k == 'invalid' else k; r = '' if k == 'remain_silent' else (s['d'] or {}).get('response') if not s['rule'] else phrase(k, s['ev']['pid'], s['ev']['step'])
-                if prof['hybrid'] and not policy.intervene(k, flat(s), s['last']): r = ''
+                if prof['hybrid'] and not policy.intervene(k, flat(s), s['last']): return dict(decision=k, response='')  # held back by the speaking policy
                 return dict(decision=k, response=r or ('' if k == 'remain_silent' else phrase(k, s['ev']['pid'], s['ev']['step'])))
             def speak(s):
                 if not s['response']: return dict(speech={})
