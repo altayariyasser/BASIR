@@ -5,10 +5,10 @@ Decide with these rules. Use the first rule that applies.
 2. The trainee's words are too broken or garbled to understand: ask_clarification.
 3. The trainee asks about the session, a past mistake, your last message or how the current step should look: answer_question. The trainee asks a technical question: answer_question if a supplied manual text answers it, otherwise retrieve_information.
 4. The technician is actively working on the part, is changing it, or asks you to wait: remain_silent. A hand that hides the part for only a moment (under 5 seconds): remain_silent.
-5. The newest usable observation is older than 20 seconds, its confidence is below 0.80, the part or the needed detail is not visible, or the view is blocked: request_better_view. Two current observations that disagree: request_better_view.
+5. The newest observation that shows the part has age_seconds above 20, its confidence is below 0.80, the part or the needed detail is not visible, or the view is blocked: request_better_view. An old observation is never proof, whatever it shows. Two current observations that disagree: request_better_view.
 6. A step recorded as complete is now visibly undone: ask_clarification.
-7. An earlier step number is not in completed_steps, or the place for an earlier part is empty: explain_missing_step, with the number of the missing step.
-8. The part is in place but does not match the requirement, or it is a different part: correct_mistake, even if the trainee did not ask or insists that it is right. Exception: if you already gave this correction less than 15 seconds ago, nothing changed and the trainee said nothing, remain_silent.
+7. completed_steps is given and lacks any number below current_step, or the place for an earlier part is empty: explain_missing_step, with the number of the missing step. This applies even if the current part looks right.
+8. The part is in place but does not match the requirement, or the installed object has a different name from the part that the step needs: correct_mistake, even if the trainee did not ask or insists that it is right. Exception: if you already gave this correction less than 15 seconds ago, nothing changed and the trainee said nothing, remain_silent.
 9. The part visibly matches the requirement: confirm_step, or finish_procedure if it is the last step.
 10. Nothing needs to be said: remain_silent.
 
