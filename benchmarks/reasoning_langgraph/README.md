@@ -42,7 +42,7 @@ The last three often break the required format. With the format enforced on a re
 | Qwen3.5 9B | 89 | 94 | 37 | 37 | 21 |
 
 - The guard does not catch every wrong approval. Some scenarios give it a wrong vision result on purpose, and it trusts that result.
-- Session memory matters most. With camera evidence alone, Qwen4 falls to 119 of 149; most of the loss is in steps done out of order.
+- Session memory and the manual both matter. With camera evidence alone, Qwen4 falls to 119 of 149: 18 of its 30 failures are steps done out of order or missing prerequisites, and 7 need a requirement found only in the manual.
 - The scenarios are built from templates and were written by the same author as the rules, so they show relative strength more than real-world accuracy.
 
 - [Benchmark report](reports/benchmark_report.md): method, findings and limits
