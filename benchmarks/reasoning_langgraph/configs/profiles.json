@@ -1,0 +1,9 @@
+{
+ "A_live": {"title": "A. Qwen4 with live Fasee7", "model": "qwen4-35b-a3b", "asr": "qasr", "asr_device": "GPU", "tts": "live", "hybrid": false},
+ "A_phrases": {"title": "A. Qwen4, Fasee7 phrases prepared in advance", "model": "qwen4-35b-a3b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": false},
+ "A_phrases_cpu_asr": {"title": "A. Qwen4, prepared phrases, ASR on the processor", "model": "qwen4-35b-a3b", "asr": "qasr", "asr_device": "CPU", "tts": "cached", "hybrid": false},
+ "B_live": {"title": "B. Gemma 4 12B with live Fasee7", "model": "gemma4-12b", "asr": "qasr", "asr_device": "GPU", "tts": "live", "hybrid": false},
+ "B_phrases": {"title": "B. Gemma 4 12B, prepared phrases", "model": "gemma4-12b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": false},
+ "C_live": {"title": "C. Qwen3.5 9B with live Fasee7", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "GPU", "tts": "live", "hybrid": false},
+ "C_phrases": {"title": "C. Qwen3.5 9B, prepared phrases", "model": "qwen3.5-9b", "asr": "qasr", "asr_device": "GPU", "tts": "cached", "hybrid": false}
+}

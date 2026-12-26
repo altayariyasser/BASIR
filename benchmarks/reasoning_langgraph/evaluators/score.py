@@ -41,6 +41,7 @@ def score(key, split='test'):
     if g:
         out['raw'] = decisions(data, {r['id']: first(r)['first'] for r in g}); F = [first(r) for r in g]
         out['json'] = dict(first_strict=rate(f['first_strict'] for f in F), first_valid=rate(f['first_valid'] for f in F), valid_after_repair=rate(r['decision'] is not None for r in g), retry_rate=rate(not r['first_valid'] for r in g))
+        out['after_format_repair'] = decisions(data, {r['id']: (r['decision'] if not r.get('isolated') or not r['isolated']['first_valid'] else r['isolated']['first']) for r in g})['accuracy']  # separates wrong format from wrong reasoning
         T = []
         for r in g:
             x = data[r['id']]; d = r['decision']; tool = d and d['selected_tool']; text = r['final'] or ''; inf = info_ok(x, text)

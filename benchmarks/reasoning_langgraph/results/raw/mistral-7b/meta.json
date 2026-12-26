@@ -1,0 +1,75 @@
+{
+ "model": "mistral-7b",
+ "config": {
+  "label": "Mistral 7B",
+  "runtime": "ollama",
+  "name": "mistral:latest",
+  "license": "Apache-2.0"
+ },
+ "load_s": 4.297455799999625,
+ "info": {
+  "runtime": "ollama 0.40.25",
+  "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "llama",
+   "families": [
+    "llama"
+   ],
+   "parameter_size": "7.2B",
+   "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+   "completion",
+   "tools"
+  ],
+  "max_context": 32768,
+  "resident_mib": 5353,
+  "resident_vram_mib": 5353,
+  "num_ctx": 8192,
+  "template_sha": "1ff5b64b61b9a631"
+ },
+ "phases": {
+  "graph": 225.8,
+  "native": 171.0,
+  "memory": 11.5,
+  "context": 22.2
+ },
+ "reload_s": 1.5991923000001407,
+ "info_after": {
+  "runtime": "ollama 0.40.25",
+  "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "llama",
+   "families": [
+    "llama"
+   ],
+   "parameter_size": "7.2B",
+   "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+   "completion",
+   "tools"
+  ],
+  "max_context": 32768,
+  "resident_mib": 5353,
+  "resident_vram_mib": 5353,
+  "num_ctx": 8192,
+  "template_sha": "1ff5b64b61b9a631"
+ },
+ "resources": {
+  "vram_before_mib": 1156,
+  "peak_vram_total_mib": 6710,
+  "peak_vram_added_mib": 5554,
+  "ram_before_mib": 11035,
+  "peak_ram_total_mib": 11845,
+  "peak_ram_added_mib": 810,
+  "lowest_free_ram_mib": 20016,
+  "gpu_util_mean": 93.2,
+  "cpu_util_mean": 15.6,
+  "memory_watchdog_tripped": false
+ }
+}
