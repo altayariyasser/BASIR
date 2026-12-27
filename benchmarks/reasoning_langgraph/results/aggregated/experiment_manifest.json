@@ -1,5 +1,5 @@
 {
- "base_commit": "d916bd4969c92f252566bb3618a995dfd2bc8649",
+ "base_commit": "457c8adec061bef7b46ac0c4facb1679df8d87c4",
  "original_test_sha256": "bc3f5c7cc4003be0e7ac909a8daeff75a938533126d6b550312614d6daad51ac",
  "experiments": [
   {
@@ -1093,6 +1093,162 @@
    "status": "COMPLETED_VALID",
    "rerun": "no",
    "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
+   "experiment": "Combined system: B_live",
+   "file": "results/combined/B_live.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"B. Gemma 4 12B with live Fasee7\", \"model\": \"gemma4-12b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"live\", \"hybrid\": false, \"name\": \"B_live\"}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
+   "experiment": "Combined system: B_phrases",
+   "file": "results/combined/B_phrases.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"B. Gemma 4 12B, prepared phrases\", \"model\": \"gemma4-12b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"cached\", \"hybrid\": false, \"name\": \"B_phrases\"}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "Combined system: C_live",
+   "file": "results/combined/C_live.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"C. Qwen3.5 9B with live Fasee7\", \"model\": \"qwen3.5-9b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"live\", \"hybrid\": false, \"name\": \"C_live\"}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "Combined system: C_phrases",
+   "file": "results/combined/C_phrases.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"C. Qwen3.5 9B, prepared phrases\", \"model\": \"qwen3.5-9b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"cached\", \"hybrid\": false, \"name\": \"C_phrases\"}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
+   "experiment": "Combined system: D_gemma_live_cpu_asr",
+   "file": "results/combined/D_gemma_live_cpu_asr.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"D. Rules first, Gemma 4 12B when needed, live Fasee7, ASR on the processor\", \"model\": \"gemma4-12b\", \"asr\": \"qasr\", \"asr_device\": \"CPU\", \"tts\": \"live\"",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "gemma4-12b",
+   "experiment": "Combined system: D_gemma_phrases",
+   "file": "results/combined/D_gemma_phrases.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"D. Rules first, Gemma 4 12B when needed, prepared phrases\", \"model\": \"gemma4-12b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"cached\", \"hybrid\": tru",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "Combined system: D_qwen35_live",
+   "file": "results/combined/D_qwen35_live.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"D. Rules first, Qwen3.5 9B when needed, live Fasee7\", \"model\": \"qwen3.5-9b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"live\", \"hybrid\": true, \"name",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen3.5-9b",
+   "experiment": "Combined system: D_qwen35_live_cpu_asr",
+   "file": "results/combined/D_qwen35_live_cpu_asr.json",
+   "expected": 48,
+   "actual": 48,
+   "configuration": "{\"title\": \"D. Rules first, Qwen3.5 9B when needed, live Fasee7, ASR on the processor\", \"model\": \"qwen3.5-9b\", \"asr\": \"qasr\", \"asr_device\": \"CPU\", \"tts\": \"live\",",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "fasee7",
+   "experiment": "Combined system: fasee7_alone",
+   "file": "results/combined/fasee7_alone.json",
+   "expected": 60,
+   "actual": 60,
+   "configuration": "{}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "COMPLETED_VALID",
+   "rerun": "no",
+   "reason": ""
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "experiment": "Combined system: A_live",
+   "file": "results/combined/A_live.json",
+   "expected": 48,
+   "actual": 0,
+   "configuration": "{\"title\": \"A. Qwen4 with live Fasee7\", \"model\": \"qwen4-35b-a3b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"live\", \"hybrid\": false}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "NOT_STARTED",
+   "rerun": "yes",
+   "reason": "on hold: the PC ran low on memory while the model was loading"
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "experiment": "Combined system: A_phrases",
+   "file": "results/combined/A_phrases.json",
+   "expected": 48,
+   "actual": 0,
+   "configuration": "{\"title\": \"A. Qwen4, Fasee7 phrases prepared in advance\", \"model\": \"qwen4-35b-a3b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"cached\", \"hybrid\": false}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "NOT_STARTED",
+   "rerun": "yes",
+   "reason": "on hold: the PC ran low on memory while the model was loading"
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "experiment": "Combined system: A_phrases_cpu_asr",
+   "file": "results/combined/A_phrases_cpu_asr.json",
+   "expected": 48,
+   "actual": 0,
+   "configuration": "{\"title\": \"A. Qwen4, prepared phrases, ASR on the processor\", \"model\": \"qwen4-35b-a3b\", \"asr\": \"qasr\", \"asr_device\": \"CPU\", \"tts\": \"cached\", \"hybrid\": false}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "NOT_STARTED",
+   "rerun": "yes",
+   "reason": "on hold: the PC ran low on memory while the model was loading"
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "experiment": "Combined system: D_qwen4_phrases",
+   "file": "results/combined/D_qwen4_phrases.json",
+   "expected": 48,
+   "actual": 0,
+   "configuration": "{\"title\": \"D. Rules first, Qwen4 when needed, prepared phrases\", \"model\": \"qwen4-35b-a3b\", \"asr\": \"qasr\", \"asr_device\": \"GPU\", \"tts\": \"cached\", \"hybrid\": true}",
+   "dataset_sha256": "prerecorded and simulated events",
+   "status": "NOT_STARTED",
+   "rerun": "yes",
+   "reason": "on hold: the PC ran low on memory while the model was loading"
   }
  ]
 }

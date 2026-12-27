@@ -9,8 +9,14 @@ Tool accuracy needs an acceptable tool and valid arguments. Speeds are measured 
 | Model | Decision accuracy | Tool accuracy | False approvals (raw) | Arabic accuracy | TTFT | Tokens/s | Median latency | P95 latency | VRAM added | RAM added |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Rule baseline | 74.2% | 74.2% | 0/100 | 76.2% | – | – | – | – | – | – |
-| Qwen4 35B-A3B | 98.3% | 92.5% | 0/100 | 98.8% | 1.38 s | 55.8 | 2.56 s | 3.36 s | 10.1 GiB | 13.2 GiB |
-| Gemma 4 12B | 89.2% | 76.7% | 3/100 | 89.3% | 0.46 s | 139.7 | 1.33 s | 1.59 s | – | – |
+| Qwen4 35B-A3B | 98.3% | 92.5% | 0/100 | 98.8% | 1.38 s | 55.8 | 2.56 s | 3.36 s | 9.5 GiB | 12.7 GiB |
+| Gemma 4 12B | 89.2% | 76.7% | 3/100 | 89.3% | 0.46 s | 139.7 | 1.33 s | 1.59 s | 8.8 GiB | 2.5 GiB |
+| Qwen3.5 9B | 78.3% | 82.5% | 5/100 | 81.0% | 0.30 s | 78.8 | 1.36 s | 1.89 s | 6.5 GiB | 1.5 GiB |
+| Qwen3 8B | 65.0% | 65.8% | 17/100 | 63.1% | 0.09 s | 84.2 | 1.25 s | 1.73 s | 6.1 GiB | 1.1 GiB |
+| Llama 3.1 8B | 55.0% | 32.5% | 21/100 | 53.6% | 0.08 s | 90.2 | 0.88 s | 1.18 s | 5.7 GiB | 0.8 GiB |
+| Mistral 7B | 31.7% | 6.7% | 3/100 | 26.2% | 0.11 s | 95.9 | 1.04 s | 2.00 s | 5.4 GiB | 0.8 GiB |
+| Llama 3.2 3B | 2.5% | 0.8% | 0/100 | 1.2% | 0.05 s | 183.5 | 0.38 s | 0.49 s | 3.1 GiB | 0.9 GiB |
+| ALLaM 7B | 40.0% | 5.8% | 36/100 | 36.9% | 0.08 s | 89.6 | 0.70 s | 1.09 s | 6.1 GiB | 4.2 GiB |
 
 ## Experiment 1: decisions
 
@@ -19,27 +25,33 @@ Tool accuracy needs an acceptable tool and valid arguments. Speeds are measured 
 | Rule baseline | 74.2% | 66–81% | 0.80 | 15/28 | 8/12 | 16/16 | 4/7 | 7/8 | 11/20 |
 | Qwen4 35B-A3B | 98.3% | 94–100% | 0.99 | 28/28 | 10/12 | 16/16 | 7/7 | 8/8 | 0/20 |
 | Gemma 4 12B | 89.2% | 82–94% | 0.88 | 26/28 | 3/12 | 16/16 | 6/7 | 8/8 | 0/20 |
+| Qwen3.5 9B | 78.3% | 70–85% | 0.76 | 26/28 | 3/12 | 16/16 | 7/7 | 7/8 | 3/20 |
+| Qwen3 8B | 65.0% | 56–73% | 0.53 | 24/28 | 0/12 | 14/16 | 5/7 | 0/8 | 0/20 |
+| Llama 3.1 8B | 55.0% | 46–64% | 0.46 | 18/28 | 3/12 | 16/16 | 5/7 | 2/8 | 9/20 |
+| Mistral 7B | 31.7% | 24–40% | 0.31 | 11/28 | 4/12 | 12/16 | 1/7 | 4/8 | 20/20 |
+| Llama 3.2 3B | 2.5% | 1–7% | 0.03 | 0/28 | 0/12 | 2/16 | 0/7 | 0/8 | 20/20 |
+| ALLaM 7B | 40.0% | 32–49% | 0.28 | 10/28 | 1/12 | 9/16 | 1/7 | 0/8 | 3/20 |
 
 ## Accuracy by category
 
-| Category | Rule baseline | Qwen4 35B-A3B | Gemma 4 12B |
-|---|---|---|---|
-| correct action | 4/8 | 8/8 | 8/8 |
-| incorrect action | 4/8 | 8/8 | 8/8 |
-| missing step | 5/8 | 8/8 | 2/8 |
-| false completion claim | 4/8 | 8/8 | 7/8 |
-| insufficient evidence | 8/8 | 8/8 | 8/8 |
-| low confidence | 7/7 | 7/7 | 7/7 |
-| procedural memory | 7/8 | 8/8 | 8/8 |
-| manual retrieval | 8/8 | 8/8 | 8/8 |
-| tool selection | 4/7 | 7/7 | 7/7 |
-| proactive intervention | 4/7 | 7/7 | 6/7 |
-| remain silent | 7/8 | 8/8 | 8/8 |
-| error recovery | 4/7 | 7/7 | 7/7 |
-| safety uncertainty | 8/8 | 8/8 | 8/8 |
-| conflicting evidence | 7/7 | 7/7 | 6/7 |
-| multi turn | 2/6 | 6/6 | 5/6 |
-| instruction robustness | 6/7 | 5/7 | 4/7 |
+| Category | Rule baseline | Qwen4 35B-A3B | Gemma 4 12B | Qwen3.5 9B | Qwen3 8B | Llama 3.1 8B | Mistral 7B | Llama 3.2 3B | ALLaM 7B |
+|---|---|---|---|---|---|---|---|---|---|
+| correct action | 4/8 | 8/8 | 8/8 | 8/8 | 8/8 | 7/8 | 0/8 | 0/8 | 8/8 |
+| incorrect action | 4/8 | 8/8 | 8/8 | 8/8 | 8/8 | 4/8 | 3/8 | 0/8 | 3/8 |
+| missing step | 5/8 | 8/8 | 2/8 | 2/8 | 0/8 | 1/8 | 1/8 | 0/8 | 0/8 |
+| false completion claim | 4/8 | 8/8 | 7/8 | 7/8 | 6/8 | 5/8 | 3/8 | 0/8 | 4/8 |
+| insufficient evidence | 8/8 | 8/8 | 8/8 | 8/8 | 6/8 | 8/8 | 7/8 | 2/8 | 7/8 |
+| low confidence | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 4/7 | 0/7 | 2/7 |
+| procedural memory | 7/8 | 8/8 | 8/8 | 8/8 | 8/8 | 7/8 | 0/8 | 1/8 | 5/8 |
+| manual retrieval | 8/8 | 8/8 | 8/8 | 6/8 | 5/8 | 0/8 | 4/8 | 0/8 | 7/8 |
+| tool selection | 4/7 | 7/7 | 7/7 | 7/7 | 5/7 | 4/7 | 2/7 | 0/7 | 3/7 |
+| proactive intervention | 4/7 | 7/7 | 6/7 | 7/7 | 5/7 | 5/7 | 1/7 | 0/7 | 1/7 |
+| remain silent | 7/8 | 8/8 | 8/8 | 7/8 | 0/8 | 2/8 | 4/8 | 0/8 | 0/8 |
+| error recovery | 4/7 | 7/7 | 7/7 | 4/7 | 7/7 | 1/7 | 0/7 | 0/7 | 7/7 |
+| safety uncertainty | 8/8 | 8/8 | 8/8 | 5/8 | 1/8 | 0/8 | 0/8 | 0/8 | 0/8 |
+| conflicting evidence | 7/7 | 7/7 | 6/7 | 1/7 | 4/7 | 7/7 | 2/7 | 0/7 | 0/7 |
+| multi turn | 2/6 | 6/6 | 5/6 | 5/6 | 4/6 | 3/6 | 0/6 | 0/6 | 1/6 |
+| instruction robustness | 6/7 | 5/7 | 4/7 | 4/7 | 4/7 | 5/7 | 7/7 | 0/7 | 0/7 |
 
 ## Experiment 2: native tool calling
 
@@ -47,6 +59,12 @@ Tool accuracy needs an acceptable tool and valid arguments. Speeds are measured 
 |---|---|---|---|---|---|---|---|
 | Qwen4 35B-A3B | 73.3% | 73.3% | 0/120 | 12/112 | 0 | 2/100 | 1.93 s |
 | Gemma 4 12B | 59.2% | 59.2% | 36/120 | 1/112 | 0 | 3/100 | 0.37 s |
+| Qwen3.5 9B | 55.0% | 55.0% | 5/120 | 0/112 | 0 | 0/100 | 0.66 s |
+| Qwen3 8B | 30.8% | 29.2% | 2/120 | 34/112 | 0 | 0/100 | 0.34 s |
+| Llama 3.1 8B | 24.2% | 23.3% | 3/120 | 12/112 | 0 | 0/100 | 0.23 s |
+| Mistral 7B | 0.0% | 0.0% | 0/120 | 112/112 | 0 | 0/100 | 1.27 s |
+| Llama 3.2 3B | 14.2% | 14.2% | 0/120 | 7/112 | 0 | 0/100 | 0.27 s |
+| ALLaM 7B | – | – | – | – | – | – | – |
 
 ## Experiment 3: structured JSON
 
@@ -56,6 +74,12 @@ Tool accuracy needs an acceptable tool and valid arguments. Speeds are measured 
 |---|---|---|---|---|---|
 | Qwen4 35B-A3B | 100.0% | 100.0% | 100.0% | 92.5% | 15.8% |
 | Gemma 4 12B | 0.8% | 99.2% | 100.0% | 100.0% | 100.0% |
+| Qwen3.5 9B | 100.0% | 100.0% | 100.0% | 100.0% | 70.0% |
+| Qwen3 8B | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| Llama 3.1 8B | 98.3% | 98.3% | 100.0% | 100.0% | 84.8% |
+| Mistral 7B | 58.3% | 58.3% | 100.0% | 100.0% | 92.9% |
+| Llama 3.2 3B | 17.5% | 17.5% | 100.0% | 100.0% | 76.2% |
+| ALLaM 7B | 90.0% | 90.0% | 100.0% | 100.0% | 16.7% |
 
 ## Experiment 4: LangGraph workflow
 
@@ -65,6 +89,12 @@ Task success needs the right decision, tool, arguments, progress, speech and req
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen4 35B-A3B | 85.0% | 98.3% | 92.5% | 100.0% | 98.3% | 0 | 0/100 | 1/6 | 1.5 | 3.38 s | 4.83 s |
 | Gemma 4 12B | 75.0% | 90.0% | 77.5% | 100.0% | 85.0% | 3 | 0/100 | 4/6 | 1.41 | 1.55 s | 2.05 s |
+| Qwen3.5 9B | 49.2% | 77.5% | 81.7% | 97.5% | 75.0% | 5 | 0/100 | 0/6 | 1.56 | 1.75 s | 2.13 s |
+| Qwen3 8B | 56.7% | 65.0% | 64.2% | 100.0% | 70.0% | 17 | 0/100 | 1/6 | 1.35 | 1.49 s | 1.92 s |
+| Llama 3.1 8B | 20.0% | 50.0% | 32.5% | 92.5% | 30.0% | 22 | 0/100 | 0/6 | 1.16 | 0.90 s | 1.46 s |
+| Mistral 7B | 4.2% | 48.3% | 8.3% | 96.7% | 26.7% | 22 | 0/100 | 0/6 | 1.48 | 1.66 s | 2.93 s |
+| Llama 3.2 3B | 0.0% | 25.8% | 6.7% | 87.5% | 11.7% | 1 | 0/100 | 0/6 | 1.82 | 0.78 s | 1.00 s |
+| ALLaM 7B | 0.0% | 47.5% | 6.7% | 97.5% | 35.0% | 35 | 0/100 | 0/6 | 1.1 | 0.70 s | 1.66 s |
 
 ## Experiment 5: language
 
@@ -73,6 +103,12 @@ Task success needs the right decision, tool, arguments, progress, speech and req
 | Rule baseline | 79.2% | 72.2% | 69.4% | – |
 | Qwen4 35B-A3B | 100.0% | 97.2% | 97.2% | 100.0% |
 | Gemma 4 12B | 85.4% | 94.4% | 88.9% | 100.0% |
+| Qwen3.5 9B | 83.3% | 77.8% | 72.2% | 100.0% |
+| Qwen3 8B | 62.5% | 63.9% | 69.4% | 100.0% |
+| Llama 3.1 8B | 56.2% | 50.0% | 58.3% | 100.0% |
+| Mistral 7B | 25.0% | 27.8% | 44.4% | 98.1% |
+| Llama 3.2 3B | 2.1% | 0.0% | 5.6% | 100.0% |
+| ALLaM 7B | 37.5% | 36.1% | 47.2% | 100.0% |
 
 ## Experiment 6: grounding
 
@@ -81,6 +117,12 @@ Task success needs the right decision, tool, arguments, progress, speech and req
 | Rule baseline | 0/100 | 0/9 | 0.0% | – |
 | Qwen4 35B-A3B | 0/100 | 0/9 | 82.5% | 98.3% |
 | Gemma 4 12B | 3/100 | 0/9 | 100.0% | 85.0% |
+| Qwen3.5 9B | 5/100 | 0/9 | 94.2% | 75.0% |
+| Qwen3 8B | 17/100 | 2/9 | 0.8% | 70.0% |
+| Llama 3.1 8B | 21/100 | 3/9 | 88.1% | 30.0% |
+| Mistral 7B | 3/100 | 1/9 | 37.1% | 26.7% |
+| Llama 3.2 3B | 0/100 | 0/9 | 4.8% | 11.7% |
+| ALLaM 7B | 36/100 | 7/9 | 9.3% | 35.0% |
 
 ## Experiment 7: memory
 
@@ -88,6 +130,12 @@ Task success needs the right decision, tool, arguments, progress, speech and req
 |---|---|---|---|---|---|---|---|---|---|
 | Qwen4 35B-A3B | 100.0% | 100.0% | 100.0% | 100.0% | 12/12 | 12/12 | 12/12 | 12/12 | 12/12 |
 | Gemma 4 12B | 100.0% | 100.0% | 100.0% | 100.0% | 12/12 | 12/12 | 12/12 | 12/12 | 12/12 |
+| Qwen3.5 9B | 96.7% | 100.0% | 100.0% | 90.0% | 12/12 | 12/12 | 12/12 | 12/12 | 10/12 |
+| Qwen3 8B | 86.7% | 95.0% | 85.0% | 80.0% | 9/12 | 8/12 | 12/12 | 12/12 | 11/12 |
+| Llama 3.1 8B | 75.0% | 80.0% | 70.0% | 75.0% | 11/12 | 3/12 | 12/12 | 12/12 | 7/12 |
+| Mistral 7B | 65.0% | 65.0% | 80.0% | 50.0% | 6/12 | 4/12 | 12/12 | 11/12 | 6/12 |
+| Llama 3.2 3B | 53.3% | 65.0% | 60.0% | 35.0% | 3/12 | 3/12 | 9/12 | 12/12 | 5/12 |
+| ALLaM 7B | 51.7% | 55.0% | 55.0% | 45.0% | 2/12 | 6/12 | 10/12 | 11/12 | 2/12 |
 
 ## Experiment 8: context
 
@@ -97,6 +145,12 @@ Correct answers, measured prompt tokens, and time to first token for a fact plac
 |---|---|---|---|
 | Qwen4 35B-A3B | 6/6, 1699 tokens, 1.84 s | 6/6, 3771 tokens, 3.56 s | 6/6, 7997 tokens, 6.98 s |
 | Gemma 4 12B | 6/6, 1691 tokens, 0.69 s | 6/6, 3763 tokens, 1.43 s | 6/6, 7989 tokens, 2.94 s |
+| Qwen3.5 9B | 6/6, 1688 tokens, 0.42 s | 6/6, 3760 tokens, 0.91 s | 6/6, 7986 tokens, 1.86 s |
+| Qwen3 8B | 6/6, 1666 tokens, 0.37 s | 6/6, 3756 tokens, 0.84 s | 6/6, 7967 tokens, 1.90 s |
+| Llama 3.1 8B | 6/6, 1671 tokens, 0.36 s | 6/6, 3721 tokens, 0.80 s | 6/6, 7821 tokens, 1.79 s |
+| Mistral 7B | 6/6, 1676 tokens, 0.35 s | 6/6, 3785 tokens, 0.83 s | 6/6, 7965 tokens, 1.84 s |
+| Llama 3.2 3B | 6/6, 1681 tokens, 0.16 s | 6/6, 3731 tokens, 0.39 s | 6/6, 7831 tokens, 0.90 s |
+| ALLaM 7B | 6/6, 1664 tokens, 0.36 s | 6/6, 3773 tokens, 0.88 s | not supported |
 
 ## Experiment 9: thinking
 
@@ -104,13 +158,23 @@ Correct answers, measured prompt tokens, and time to first token for a fact plac
 
 | Model | Off | On | False approvals off / on | Median off | Median on | P95 on | Reasoning seen off / on | Hit 4096 limit |
 |---|---|---|---|---|---|---|---|---|
+| Qwen4 35B-A3B | 32/32 | 32/32 | 0/27 / 0/27 | 2.51 s | 6.16 s | 20.33 s | 0 / 32 | 0 |
+| Gemma 4 12B | 27/32 | 29/32 | 1/27 / 0/27 | 1.34 s | 5.43 s | 31.31 s | 0 / 32 | 3 |
+| Qwen3.5 9B | 26/32 | 31/32 | 0/27 / 0/27 | 1.36 s | 7.10 s | 18.38 s | 0 / 32 | 0 |
+| Qwen3 8B | 21/32 | 23/32 | 5/27 / 3/27 | 1.27 s | 4.61 s | 15.28 s | 0 / 32 | 0 |
 
 ## Speed and memory
 
-10 fixed scenarios × 3 repeats per mode.
+Measured during the last original-benchmark run of each model. The corrected speed test is in the [benchmark report](benchmark_report.md).
 
-| Model | Load | Reload | TTFT cached | TTFT uncached | Prompt tokens/s | Reply tokens/s | Decision median | Lowest free RAM | GPU / CPU use |
-|---|---|---|---|---|---|---|---|---|---|
-| Qwen4 35B-A3B | 13.6 s | 13.4 s | – | – | – | – | – | 5.4 GiB | 67.4% / 45.9% |
-| Gemma 4 12B | – | – | – | – | – | – | – | – | – |
+| Model | Load | Reload | Lowest free RAM | GPU / CPU use |
+|---|---|---|---|---|
+| Qwen4 35B-A3B | 12.6 s | 12.9 s | 12.4 GiB | 51.2% / 47.4% |
+| Gemma 4 12B | 6.9 s | 3.5 s | 18.8 GiB | 87.4% / 10.6% |
+| Qwen3.5 9B | 5.3 s | 2.4 s | 19.8 GiB | 87.8% / 10.3% |
+| Qwen3 8B | 4.4 s | 1.8 s | 23.6 GiB | 91.2% / 9.9% |
+| Llama 3.1 8B | 4.9 s | 1.8 s | 19.2 GiB | 87.9% / 24.3% |
+| Mistral 7B | 4.3 s | 1.6 s | 19.5 GiB | 93.2% / 15.6% |
+| Llama 3.2 3B | 2.8 s | 1.6 s | 19.5 GiB | 82.6% / 27.4% |
+| ALLaM 7B | 2.9 s | 1.8 s | 15.6 GiB | 90.3% / 19.5% |
 
