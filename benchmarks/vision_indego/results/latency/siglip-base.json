@@ -1,0 +1,15 @@
+{
+ "encoder": "siglip-base",
+ "frames": 300,
+ "total_p50_ms": 4.99,
+ "total_p95_ms": 8.36,
+ "action_head_p50_ms": 0.29,
+ "decode_ms_per_video_frame": 0.69,
+ "peak_vram_allocated_mib": 205,
+ "vram_reserved_mib": 226,
+ "process_ram_mib": 2025,
+ "batch_frames_per_s": {
+  "siglip-base_test": 719,
+  "siglip-base_train_validation": 820
+ }
+}

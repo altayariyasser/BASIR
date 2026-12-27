@@ -1,0 +1,1384 @@
+{
+ "summary": {
+  "overall": {
+   "before the step": {
+    "not_complete": 35,
+    "complete": 9,
+    "unclear": 5
+   },
+   "just after the step": {
+    "complete": 19,
+    "not_complete": 30,
+    "unclear": 1
+   },
+   "after a flagged attempt": {
+    "not_complete": 6,
+    "complete": 12
+   }
+  },
+  "per_task": {
+   "pc_assembly": {
+    "before the step": {
+     "not_complete": 8,
+     "complete": 2
+    },
+    "just after the step": {
+     "complete": 5,
+     "not_complete": 5
+    },
+    "after a flagged attempt": {
+     "not_complete": 2,
+     "complete": 3
+    }
+   },
+   "workstation": {
+    "before the step": {
+     "complete": 3,
+     "not_complete": 6,
+     "unclear": 1
+    },
+    "just after the step": {
+     "complete": 4,
+     "not_complete": 6
+    },
+    "after a flagged attempt": {
+     "complete": 2
+    }
+   },
+   "battery": {
+    "before the step": {
+     "not_complete": 7,
+     "unclear": 3
+    },
+    "just after the step": {
+     "not_complete": 9,
+     "unclear": 1
+    },
+    "after a flagged attempt": {
+     "complete": 1,
+     "not_complete": 1
+    }
+   },
+   "packaging": {
+    "before the step": {
+     "not_complete": 9,
+     "complete": 1
+    },
+    "just after the step": {
+     "not_complete": 5,
+     "complete": 5
+    },
+    "after a flagged attempt": {
+     "not_complete": 1,
+     "complete": 2
+    }
+   },
+   "camera_mount": {
+    "before the step": {
+     "complete": 3,
+     "not_complete": 5,
+     "unclear": 1
+    },
+    "just after the step": {
+     "complete": 5,
+     "not_complete": 5
+    },
+    "after a flagged attempt": {
+     "complete": 4,
+     "not_complete": 2
+    }
+   }
+  },
+  "median_ms": 534.9792000015441,
+  "errors": 0
+ },
+ "rows": [
+  {
+   "kind": "before the step",
+   "clip_id": "d6ff5382cbf3ea",
+   "task": "pc_assembly",
+   "step": 2,
+   "ms": 761.706299999787,
+   "quote": "memory module and motherboard slots",
+   "state": "not_complete",
+   "reason": "The memory module is not yet inserted into the slot.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "d6ff5382cbf3ea",
+   "task": "pc_assembly",
+   "step": 2,
+   "ms": 543.3311000015237,
+   "quote": "memory module is installed in the motherboard slot",
+   "state": "complete",
+   "reason": "The memory module is clearly seated in the motherboard slot.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "d6ff5382cbf3ea",
+   "task": "pc_assembly",
+   "step": 3,
+   "ms": 645.4751999990549,
+   "quote": "hard drive and cables inside the computer case",
+   "state": "complete",
+   "reason": "The hard drive is installed and connected with cables.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "d6ff5382cbf3ea",
+   "task": "pc_assembly",
+   "step": 3,
+   "ms": 566.6038000017579,
+   "quote": "hard disk is inside the computer case",
+   "state": "complete",
+   "reason": "The hard disk is installed within the chassis.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "b677d847943f80",
+   "task": "pc_assembly",
+   "step": 5,
+   "ms": 506.0623999997915,
+   "quote": "internal computer components and cables",
+   "state": "not_complete",
+   "reason": "The external power cable is not connected to the PC.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "b677d847943f80",
+   "task": "pc_assembly",
+   "step": 5,
+   "ms": 521.079500002088,
+   "quote": "internal components and motherboard visible",
+   "state": "not_complete",
+   "reason": "The external power cable is not connected to the PC.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "486e9f9953e746",
+   "task": "pc_assembly",
+   "step": 0,
+   "ms": 514.5148999981757,
+   "quote": "computer case is closed",
+   "state": "not_complete",
+   "reason": "The computer case is still fully assembled and closed.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "486e9f9953e746",
+   "task": "pc_assembly",
+   "step": 0,
+   "ms": 598.1920000012906,
+   "quote": "The computer case is open, revealing internal components.",
+   "state": "complete",
+   "reason": "The side panel is removed and internal parts are visible.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "22d71b4f677f04",
+   "task": "pc_assembly",
+   "step": 7,
+   "ms": 462.70929999809596,
+   "quote": "open computer case with internal components visible",
+   "state": "not_complete",
+   "reason": "The computer case is clearly open.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "22d71b4f677f04",
+   "task": "pc_assembly",
+   "step": 7,
+   "ms": 473.77769999729935,
+   "quote": "The computer case is open with internal components visible.",
+   "state": "not_complete",
+   "reason": "The side panel of the computer case is still open.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "b677d847943f80",
+   "task": "pc_assembly",
+   "step": 0,
+   "ms": 489.35229999915464,
+   "quote": "computer case is closed",
+   "state": "not_complete",
+   "reason": "The computer case is still fully assembled and closed.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "b677d847943f80",
+   "task": "pc_assembly",
+   "step": 0,
+   "ms": 564.826499998162,
+   "quote": "The computer case is open, revealing internal components.",
+   "state": "complete",
+   "reason": "The side panel is removed and internal parts are visible.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "83f821c0105e2e",
+   "task": "pc_assembly",
+   "step": 0,
+   "ms": 490.995500000281,
+   "quote": "computer case is closed",
+   "state": "not_complete",
+   "reason": "The computer case is still fully assembled and closed.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "83f821c0105e2e",
+   "task": "pc_assembly",
+   "step": 0,
+   "ms": 541.975399999501,
+   "quote": "The computer case is open, revealing internal components.",
+   "state": "complete",
+   "reason": "The side panel is removed and internal parts are visible.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "d6ff5382cbf3ea",
+   "task": "pc_assembly",
+   "step": 5,
+   "ms": 527.3983999977645,
+   "quote": "No power cable connected to the back of the PC.",
+   "state": "not_complete",
+   "reason": "The power cable is missing from the back of the computer.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "d6ff5382cbf3ea",
+   "task": "pc_assembly",
+   "step": 5,
+   "ms": 441.3191999992705,
+   "quote": "internal components and cables visible",
+   "state": "not_complete",
+   "reason": "The power cable is not connected to the power supply.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "4f3f355036f93f",
+   "task": "pc_assembly",
+   "step": 2,
+   "ms": 612.8955999993195,
+   "quote": "memory module and slot are visible in the open case",
+   "state": "not_complete",
+   "reason": "The memory module is still outside of the slot.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "4f3f355036f93f",
+   "task": "pc_assembly",
+   "step": 2,
+   "ms": 579.9261000029219,
+   "quote": "a hand holding a memory module over an open computer case",
+   "state": "not_complete",
+   "reason": "The memory module is being held and not yet inserted.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "4f3f355036f93f",
+   "task": "pc_assembly",
+   "step": 3,
+   "ms": 543.6461999997846,
+   "quote": "hard drive and cables inside the case",
+   "state": "complete",
+   "reason": "The hard drive is installed and connected to the motherboard.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "4f3f355036f93f",
+   "task": "pc_assembly",
+   "step": 3,
+   "ms": 657.7228000023752,
+   "quote": "hard disk and cables inside the computer case",
+   "state": "not_complete",
+   "reason": "The hard disk is visible but not yet fully installed or secured.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "22d71b4f677f04",
+   "task": "pc_assembly",
+   "step": 5,
+   "ms": 482.20690000016475,
+   "quote": "internal components and cables visible",
+   "state": "not_complete",
+   "reason": "The external power cable is not connected to the PC.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "22d71b4f677f04",
+   "task": "pc_assembly",
+   "step": 4,
+   "ms": 540.199399998528,
+   "quote": "multiple fans installed in the chassis",
+   "state": "complete",
+   "reason": "The fans are mounted and connected within the case.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "486e9f9953e746",
+   "task": "pc_assembly",
+   "step": 2,
+   "ms": 585.4920000019774,
+   "quote": "a hand is holding a memory module near the motherboard",
+   "state": "not_complete",
+   "reason": "The memory module is being held and not yet inserted.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "486e9f9953e746",
+   "task": "pc_assembly",
+   "step": 1,
+   "ms": 537.1717999987595,
+   "quote": "mainboard with various components and cables",
+   "state": "complete",
+   "reason": "The coin battery is installed on the mainboard.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "486e9f9953e746",
+   "task": "pc_assembly",
+   "step": 3,
+   "ms": 495.51509999946575,
+   "quote": "hard disk is inside the computer case",
+   "state": "complete",
+   "reason": "The hard drive is mounted and connected inside the chassis.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "3cbdcffd551d87",
+   "task": "workstation",
+   "step": 6,
+   "ms": 470.0166000002355,
+   "quote": "a mouse is plugged into a USB port",
+   "state": "complete",
+   "reason": "The mouse is visibly connected to the computer.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "3cbdcffd551d87",
+   "task": "workstation",
+   "step": 6,
+   "ms": 480.53860000072746,
+   "quote": "a mouse cable is plugged into a USB port",
+   "state": "complete",
+   "reason": "The mouse cable is clearly connected to the port.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "2a3bfd19086d3c",
+   "task": "workstation",
+   "step": 0,
+   "ms": 472.0195000008971,
+   "quote": "computer and power cables on the desk",
+   "state": "not_complete",
+   "reason": "The power cable is not connected to the computer.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "2a3bfd19086d3c",
+   "task": "workstation",
+   "step": 0,
+   "ms": 515.0294999984908,
+   "quote": "a black power cable is plugged into a white surface",
+   "state": "not_complete",
+   "reason": "The cable is not connected to a computer power supply.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "0fcbd1406299e1",
+   "task": "workstation",
+   "step": 1,
+   "ms": 511.3396999986435,
+   "quote": "A power cable is plugged into a wall socket.",
+   "state": "complete",
+   "reason": "The power cable is clearly plugged into the wall outlet.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "0fcbd1406299e1",
+   "task": "workstation",
+   "step": 1,
+   "ms": 480.67169999922044,
+   "quote": "power cables and computer tower",
+   "state": "not_complete",
+   "reason": "The power cable is not plugged into a wall socket.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "cc01c7e4570659",
+   "task": "workstation",
+   "step": 4,
+   "ms": 493.64150000110385,
+   "quote": "A computer monitor and tower are on a desk.",
+   "state": "unclear",
+   "reason": "It is not possible to tell if the power is switched on.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "cc01c7e4570659",
+   "task": "workstation",
+   "step": 4,
+   "ms": 491.80619999970077,
+   "quote": "A monitor is being held by hands",
+   "state": "not_complete",
+   "reason": "The monitor is not plugged in or powered on.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "134612ed1ccb73",
+   "task": "workstation",
+   "step": 6,
+   "ms": 565.7283000000461,
+   "quote": "a hand holding a USB mouse near a port",
+   "state": "not_complete",
+   "reason": "The mouse is being held and not yet plugged in.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "134612ed1ccb73",
+   "task": "workstation",
+   "step": 6,
+   "ms": 504.5452000013029,
+   "quote": "a mouse is plugged into a USB port",
+   "state": "complete",
+   "reason": "The mouse is clearly connected to the computer's USB port.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "cc01c7e4570659",
+   "task": "workstation",
+   "step": 3,
+   "ms": 533.182899998792,
+   "quote": "monitor and power strip with cables",
+   "state": "complete",
+   "reason": "The monitor is connected to a power strip.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "cc01c7e4570659",
+   "task": "workstation",
+   "step": 3,
+   "ms": 619.2063999988022,
+   "quote": "power cable plugged into the back of the monitor",
+   "state": "complete",
+   "reason": "The power cable is clearly connected to the display unit.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "2ad9c7e7d355f7",
+   "task": "workstation",
+   "step": 3,
+   "ms": 599.1930000018328,
+   "quote": "A black computer tower and a monitor are visible.",
+   "state": "not_complete",
+   "reason": "The power cable for the display is not clearly connected.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "2ad9c7e7d355f7",
+   "task": "workstation",
+   "step": 3,
+   "ms": 542.8795000007085,
+   "quote": "A power cable is plugged into the back of the monitor.",
+   "state": "complete",
+   "reason": "The power cable is clearly connected to the display.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "3cbdcffd551d87",
+   "task": "workstation",
+   "step": 5,
+   "ms": 625.4031999997096,
+   "quote": "A USB cable is being plugged into the back of the PC.",
+   "state": "not_complete",
+   "reason": "The person is currently in the process of connecting the cable.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "3cbdcffd551d87",
+   "task": "workstation",
+   "step": 5,
+   "ms": 596.262499999284,
+   "quote": "a black keyboard on the desk",
+   "state": "not_complete",
+   "reason": "The keyboard is on the desk but not connected to the computer.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "134612ed1ccb73",
+   "task": "workstation",
+   "step": 5,
+   "ms": 611.3506000001507,
+   "quote": "A hand is touching a black cable near a keyboard.",
+   "state": "not_complete",
+   "reason": "The keyboard is not yet connected to the computer.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "134612ed1ccb73",
+   "task": "workstation",
+   "step": 5,
+   "ms": 635.5130999982066,
+   "quote": "a hand is plugging a USB cable into the back of a PC",
+   "state": "not_complete",
+   "reason": "The cable is currently being plugged in and not fully connected.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "998c7e56d9c5e3",
+   "task": "workstation",
+   "step": 6,
+   "ms": 655.8092000013858,
+   "quote": "a hand is plugging a USB mouse into a port",
+   "state": "not_complete",
+   "reason": "The mouse is currently being plugged in and not fully connected.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "998c7e56d9c5e3",
+   "task": "workstation",
+   "step": 6,
+   "ms": 614.9011000015889,
+   "quote": "A hand is holding a USB connector near the computer ports.",
+   "state": "not_complete",
+   "reason": "The mouse is not yet plugged into the computer.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "331f470eb72122",
+   "task": "workstation",
+   "step": 1,
+   "ms": 514.1934000021138,
+   "quote": "power strip plugged into wall outlet",
+   "state": "complete",
+   "reason": "The power strip is connected to the wall outlet.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "72971be2ae8738",
+   "task": "workstation",
+   "step": 3,
+   "ms": 554.4110000009823,
+   "quote": "A power cable is plugged into the back of the monitor.",
+   "state": "complete",
+   "reason": "The power cord is clearly connected to the display unit.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "eb7f7bb677e743",
+   "task": "battery",
+   "step": 2,
+   "ms": 474.65330000341055,
+   "quote": "person holding a battery",
+   "state": "not_complete",
+   "reason": "The battery is being held and not yet inserted.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "eb7f7bb677e743",
+   "task": "battery",
+   "step": 2,
+   "ms": 555.8464999994612,
+   "quote": "person holding a battery and a small tool",
+   "state": "not_complete",
+   "reason": "The person is holding the battery but has not inserted it yet.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "aa526e961d8421",
+   "task": "battery",
+   "step": 3,
+   "ms": 503.99949999700766,
+   "quote": "person holding a battery with a cover",
+   "state": "not_complete",
+   "reason": "The battery cover is being held, not closed on the device.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "aa526e961d8421",
+   "task": "battery",
+   "step": 3,
+   "ms": 525.2435000002151,
+   "quote": "hands holding a small white battery cover",
+   "state": "not_complete",
+   "reason": "The person is holding the cover, not closing it on the battery.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "81609a08008963",
+   "task": "battery",
+   "step": 3,
+   "ms": 564.9427999996988,
+   "quote": "a person holding a battery and a small component",
+   "state": "not_complete",
+   "reason": "The battery cover is not yet closed on the device.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "81609a08008963",
+   "task": "battery",
+   "step": 3,
+   "ms": 501.42699999923934,
+   "quote": "a white remote control held in hand",
+   "state": "not_complete",
+   "reason": "The battery cover is not visible or closed.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "9f82ff5307ce50",
+   "task": "battery",
+   "step": 3,
+   "ms": 544.5651000009093,
+   "quote": "person holding a battery with a yellow label",
+   "state": "not_complete",
+   "reason": "The battery is being held and not installed in a device.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "9f82ff5307ce50",
+   "task": "battery",
+   "step": 3,
+   "ms": 550.5177000013646,
+   "quote": "person holding a battery with a cover",
+   "state": "not_complete",
+   "reason": "The battery is being held and not installed in a device.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "9f82ff5307ce50",
+   "task": "battery",
+   "step": 2,
+   "ms": 517.5793999987945,
+   "quote": "a person holding a battery with a yellow casing",
+   "state": "not_complete",
+   "reason": "The battery is being held and not yet inserted.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "9f82ff5307ce50",
+   "task": "battery",
+   "step": 2,
+   "ms": 481.4260000021022,
+   "quote": "person holding a battery",
+   "state": "not_complete",
+   "reason": "The battery is being held and not yet inserted.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "eb7f7bb677e743",
+   "task": "battery",
+   "step": 1,
+   "ms": 570.1988000000711,
+   "quote": "a person holding a small silver battery",
+   "state": "not_complete",
+   "reason": "The person is holding a battery but has not removed all old ones.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "eb7f7bb677e743",
+   "task": "battery",
+   "step": 1,
+   "ms": 659.6036000009917,
+   "quote": "a hand holding a battery and a battery on the table",
+   "state": "not_complete",
+   "reason": "The person is still holding a battery and one remains on the table.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "9f82ff5307ce50",
+   "task": "battery",
+   "step": 1,
+   "ms": 467.7936999978556,
+   "quote": "none",
+   "state": "unclear",
+   "reason": "No batteries or battery compartment are visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "9f82ff5307ce50",
+   "task": "battery",
+   "step": 1,
+   "ms": 534.9792000015441,
+   "quote": "a person holding a battery and a small component",
+   "state": "not_complete",
+   "reason": "The person is still holding the battery and parts.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "ef20ce6db8c8ff",
+   "task": "battery",
+   "step": 1,
+   "ms": 418.0225000018254,
+   "quote": "none",
+   "state": "unclear",
+   "reason": "No batteries are visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "ef20ce6db8c8ff",
+   "task": "battery",
+   "step": 1,
+   "ms": 411.0201000003144,
+   "quote": "none",
+   "state": "unclear",
+   "reason": "No batteries are visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "ef20ce6db8c8ff",
+   "task": "battery",
+   "step": 3,
+   "ms": 546.9554999981483,
+   "quote": "a person holding a battery and a small component",
+   "state": "not_complete",
+   "reason": "The battery is being held and the cover is open.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "ef20ce6db8c8ff",
+   "task": "battery",
+   "step": 3,
+   "ms": 543.0878999977722,
+   "quote": "a battery pack with a cover",
+   "state": "not_complete",
+   "reason": "The battery cover is currently open and being handled.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "6eae8c08616be9",
+   "task": "battery",
+   "step": 1,
+   "ms": 466.61719999974594,
+   "quote": "none",
+   "state": "unclear",
+   "reason": "No batteries or battery compartment are visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "6eae8c08616be9",
+   "task": "battery",
+   "step": 1,
+   "ms": 546.1537000010139,
+   "quote": "a person holding a battery and a small white object",
+   "state": "not_complete",
+   "reason": "The person is holding a battery but has not removed it yet.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "6eae8c08616be9",
+   "task": "battery",
+   "step": 2,
+   "ms": 533.4739999998419,
+   "quote": "a hand holding a remote with batteries inside",
+   "state": "complete",
+   "reason": "The batteries are inserted into the remote control.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "aa526e961d8421",
+   "task": "battery",
+   "step": 2,
+   "ms": 629.2890000004263,
+   "quote": "person holding a battery with a yellow label",
+   "state": "not_complete",
+   "reason": "The battery is being held and not yet inserted into a device.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "393a7b2b00ed8c",
+   "task": "packaging",
+   "step": 2,
+   "ms": 482.33629999958794,
+   "quote": "open box with cardboard flaps",
+   "state": "not_complete",
+   "reason": "The box is open and the flaps are not sealed.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "393a7b2b00ed8c",
+   "task": "packaging",
+   "step": 2,
+   "ms": 480.076600000757,
+   "quote": "open cardboard box",
+   "state": "not_complete",
+   "reason": "The box is open and being handled by hands.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "6ca767c6e29af3",
+   "task": "packaging",
+   "step": 2,
+   "ms": 536.364900002809,
+   "quote": "open box with pink interior",
+   "state": "not_complete",
+   "reason": "The box is open and being handled, not sealed.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "6ca767c6e29af3",
+   "task": "packaging",
+   "step": 2,
+   "ms": 509.60850000046776,
+   "quote": "a cardboard box with tape on the top flap",
+   "state": "complete",
+   "reason": "The box is clearly sealed with adhesive tape.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "6d9395a4047079",
+   "task": "packaging",
+   "step": 0,
+   "ms": 555.1253000012366,
+   "quote": "a pink cloth and a cardboard box",
+   "state": "not_complete",
+   "reason": "The item is not wrapped in the pink cloth yet.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "6d9395a4047079",
+   "task": "packaging",
+   "step": 0,
+   "ms": 492.9411999983131,
+   "quote": "a small item wrapped in pink material",
+   "state": "complete",
+   "reason": "The item is fully wrapped in pink material.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "393a7b2b00ed8c",
+   "task": "packaging",
+   "step": 0,
+   "ms": 471.15730000223266,
+   "quote": "a hand holding a small item near a red tool",
+   "state": "not_complete",
+   "reason": "The item is not wrapped yet.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "393a7b2b00ed8c",
+   "task": "packaging",
+   "step": 0,
+   "ms": 470.428600001469,
+   "quote": "hands holding a pink wrapped item",
+   "state": "complete",
+   "reason": "The item is fully wrapped in pink material.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "ab1a36cba6b1df",
+   "task": "packaging",
+   "step": 0,
+   "ms": 531.9729999973788,
+   "quote": "a hand holding a small item near a cardboard box",
+   "state": "not_complete",
+   "reason": "The item is being held and not yet wrapped.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "ab1a36cba6b1df",
+   "task": "packaging",
+   "step": 0,
+   "ms": 662.3630000030971,
+   "quote": "A pink textured wrap is being held around a large object.",
+   "state": "not_complete",
+   "reason": "The person is currently in the process of wrapping the item.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "6ca767c6e29af3",
+   "task": "packaging",
+   "step": 0,
+   "ms": 567.4259000006714,
+   "quote": "a small white object wrapped in pink bubble wrap",
+   "state": "complete",
+   "reason": "The item is fully enclosed in the bubble wrap.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "6ca767c6e29af3",
+   "task": "packaging",
+   "step": 0,
+   "ms": 589.245099999971,
+   "quote": "a pink cloth being held over a box",
+   "state": "not_complete",
+   "reason": "The item is currently being wrapped, not finished.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "9d3eb2ed5abc3c",
+   "task": "packaging",
+   "step": 2,
+   "ms": 491.056099999696,
+   "quote": "open cardboard box with interior visible",
+   "state": "not_complete",
+   "reason": "The box is open and not sealed.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "9d3eb2ed5abc3c",
+   "task": "packaging",
+   "step": 2,
+   "ms": 540.4201000019384,
+   "quote": "a cardboard box with tape on the top",
+   "state": "complete",
+   "reason": "The box is clearly sealed with adhesive tape.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "339e92850c6f64",
+   "task": "packaging",
+   "step": 0,
+   "ms": 580.4013999986637,
+   "quote": "A hand is holding a small item inside a cardboard box.",
+   "state": "not_complete",
+   "reason": "The item is being handled but not yet wrapped.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "339e92850c6f64",
+   "task": "packaging",
+   "step": 0,
+   "ms": 613.5761999976239,
+   "quote": "A pink cloth is being held over an object.",
+   "state": "not_complete",
+   "reason": "The person is currently in the process of wrapping the item.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "6a29decc5eaffa",
+   "task": "packaging",
+   "step": 0,
+   "ms": 605.6368999998085,
+   "quote": "a small box being held by hands",
+   "state": "not_complete",
+   "reason": "The item is being held but not yet wrapped.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "6a29decc5eaffa",
+   "task": "packaging",
+   "step": 0,
+   "ms": 612.4503999999433,
+   "quote": "A pink wrap is being held over a box.",
+   "state": "not_complete",
+   "reason": "The person is currently in the process of wrapping the item.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "6ca767c6e29af3",
+   "task": "packaging",
+   "step": 1,
+   "ms": 611.8945000016538,
+   "quote": "hands holding a pink mesh bag over a wooden table",
+   "state": "not_complete",
+   "reason": "The items are being held and not yet inside the box.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "6ca767c6e29af3",
+   "task": "packaging",
+   "step": 1,
+   "ms": 514.6734000009019,
+   "quote": "a pink item inside a cardboard box",
+   "state": "complete",
+   "reason": "The item is clearly placed inside the box.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "339e92850c6f64",
+   "task": "packaging",
+   "step": 2,
+   "ms": 519.7305999972741,
+   "quote": "an open cardboard box on a table",
+   "state": "not_complete",
+   "reason": "The box is clearly open and not sealed.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "6d9395a4047079",
+   "task": "packaging",
+   "step": 1,
+   "ms": 603.6731999993208,
+   "quote": "a small box with items inside is placed in a larger box",
+   "state": "complete",
+   "reason": "The items are clearly placed inside the larger box.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "9d3eb2ed5abc3c",
+   "task": "packaging",
+   "step": 1,
+   "ms": 588.1160999997519,
+   "quote": "A small electronic device and a pink item inside a cardboard box.",
+   "state": "complete",
+   "reason": "The items are placed inside the box as required.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "2a6d118cf9055c",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 542.714100000012,
+   "quote": "camera lens and housing visible",
+   "state": "complete",
+   "reason": "The camera is clearly mounted and visible in the frame.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "2a6d118cf9055c",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 514.4937000004575,
+   "quote": "camera mounted on a metal arm",
+   "state": "complete",
+   "reason": "The camera is securely attached to the mounting arm.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "8bc6a98e35249f",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 423.8460999986273,
+   "quote": "camera mounted on a metal frame",
+   "state": "complete",
+   "reason": "The camera is visibly attached to the frame structure.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "8bc6a98e35249f",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 518.5644000011962,
+   "quote": "a camera is mounted on a metal frame",
+   "state": "complete",
+   "reason": "The camera is securely attached to the frame.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "8bc6a98e35249f",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 543.2814000014332,
+   "quote": "a vertical metal bar is lying on the table",
+   "state": "not_complete",
+   "reason": "The bar is lying on the table and not attached.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "8bc6a98e35249f",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 517.6376000017626,
+   "quote": "vertical bar and base plate",
+   "state": "complete",
+   "reason": "The vertical bar is attached to the base plate.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "2a6d118cf9055c",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 514.2003000000841,
+   "quote": "a vertical metal bar being held by a hand",
+   "state": "not_complete",
+   "reason": "The bar is being held and not yet attached.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "01562787d26da1",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 413.0183000015677,
+   "quote": "none",
+   "state": "unclear",
+   "reason": "The holder bar is not visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "01562787d26da1",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 419.65409999829717,
+   "quote": "none",
+   "state": "not_complete",
+   "reason": "The holder bar is not visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "8bc6a98e35249f",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 583.7107000006654,
+   "quote": "a metal bar and bracket assembly",
+   "state": "not_complete",
+   "reason": "The holder bar is being held but not yet attached.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "8bc6a98e35249f",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 516.725099998439,
+   "quote": "The holder bar is attached to the vertical post.",
+   "state": "complete",
+   "reason": "The holder bar is fully assembled and attached to the stand.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "3e694376dd11ec",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 517.2749000012118,
+   "quote": "a horizontal bar and a vertical bar on a table",
+   "state": "not_complete",
+   "reason": "The vertical bar is lying on the table, not attached.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "3e694376dd11ec",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 609.2931000021053,
+   "quote": "a vertical bar is being held and positioned",
+   "state": "not_complete",
+   "reason": "The worker is currently holding the bar, not yet attached.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "a9c55b3a9ebe3a",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 580.9914999990724,
+   "quote": "a metal bar and bracket on the floor",
+   "state": "not_complete",
+   "reason": "The holder bar is lying on the floor, not attached.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "a9c55b3a9ebe3a",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 416.42870000214316,
+   "quote": "none",
+   "state": "not_complete",
+   "reason": "The holder bar is not visible in the image.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "fe350436944bdc",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 627.1737999995821,
+   "quote": "a horizontal bar lying on the floor",
+   "state": "not_complete",
+   "reason": "The bar is lying on the floor and not attached to the wall.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "fe350436944bdc",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 481.8899000019883,
+   "quote": "a horizontal bar is attached to the table",
+   "state": "not_complete",
+   "reason": "The vertical bar is not yet attached to the structure.",
+   "error": null
+  },
+  {
+   "kind": "before the step",
+   "clip_id": "2a6d118cf9055c",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 563.0768000009994,
+   "quote": "a metal bar is attached to the wall",
+   "state": "complete",
+   "reason": "The holder bar is securely mounted to the wall surface.",
+   "error": null
+  },
+  {
+   "kind": "just after the step",
+   "clip_id": "2a6d118cf9055c",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 547.2335000013118,
+   "quote": "A horizontal bar is attached to a vertical profile.",
+   "state": "complete",
+   "reason": "The holder bar is fully attached to the vertical profile.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "01562787d26da1",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 512.8165000023728,
+   "quote": "camera mounted on a metal rail",
+   "state": "complete",
+   "reason": "The camera is securely attached to the rail system.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "3e694376dd11ec",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 731.2917999988713,
+   "quote": "A metal bar is being held and positioned against a base.",
+   "state": "not_complete",
+   "reason": "The person is currently positioning the bar, not finished attaching it.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "3e694376dd11ec",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 495.3405999985989,
+   "quote": "camera mounted on a metal bracket",
+   "state": "complete",
+   "reason": "The camera is securely attached to the mounting bracket.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "a9c55b3a9ebe3a",
+   "task": "camera_mount",
+   "step": 0,
+   "ms": 512.5393999987864,
+   "quote": "a white vertical bar is lying on the floor",
+   "state": "not_complete",
+   "reason": "The bar is on the floor and not attached to the frame.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "a9c55b3a9ebe3a",
+   "task": "camera_mount",
+   "step": 2,
+   "ms": 516.3925000015297,
+   "quote": "a camera is mounted on a metal bracket",
+   "state": "complete",
+   "reason": "The camera is securely attached to the mounting bracket.",
+   "error": null
+  },
+  {
+   "kind": "after a flagged attempt",
+   "clip_id": "fe350436944bdc",
+   "task": "camera_mount",
+   "step": 1,
+   "ms": 541.0248000007414,
+   "quote": "A metal bar is attached to a base plate.",
+   "state": "complete",
+   "reason": "The holder bar is securely fastened to the base.",
+   "error": null
+  }
+ ]
+}

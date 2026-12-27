@@ -1,0 +1,26 @@
+{
+ "flagged_steps": 299,
+ "without_any_action_interval": 180,
+ "by_task": {
+  "pc_assembly": [
+   42,
+   72
+  ],
+  "workstation": [
+   87,
+   95
+  ],
+  "battery": [
+   30,
+   54
+  ],
+  "packaging": [
+   7,
+   32
+  ],
+  "camera_mount": [
+   14,
+   46
+  ]
+ }
+}

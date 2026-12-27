@@ -1,0 +1,15 @@
+{
+ "encoder": "dinov2-base",
+ "frames": 300,
+ "total_p50_ms": 4.63,
+ "total_p95_ms": 4.97,
+ "action_head_p50_ms": 0.29,
+ "decode_ms_per_video_frame": 0.69,
+ "peak_vram_allocated_mib": 191,
+ "vram_reserved_mib": 208,
+ "process_ram_mib": 1651,
+ "batch_frames_per_s": {
+  "dinov2-base_test": 662,
+  "dinov2-base_train_validation": 695
+ }
+}

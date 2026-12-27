@@ -140,7 +140,8 @@ def test():
         seeds = [report(l, {})[0]['macro_f1'] for l in L]; A[f'gru/{enc}'], p = report([torch.stack([l[i].softmax(1) for l in L]).mean(0).log() for i in range(len(X))], dict(validation=Z['actions']['chosen'][f'gru/{enc}']['validation_macro_f1'], macro_f1_each_seed=seeds, note='mean of three seeds'))
     maj = dict(macro_f1=macro(y, np.full_like(y, top)), accuracy=float((y == top).mean()))
     def clipwise(z, tag, ids):
-        b = torch.load(OUT / f'mistakes_{tag}.pt'); yb = np.array([int(META[i]['has_mistake']) for i in ids]); R = {}
+        b = torch.load(OUT / f'mistakes_{tag}.pt', weights_only=False)  # our own file
+        yb = np.array([int(META[i]['has_mistake']) for i in ids]); R = {}
         for k in ['majority', *z['pipelines']]:
             s = np.full(len(ids), float(z['majority'])) if k == 'majority' else score_clips(k, b, ids); p = s > (.5 if k == 'majority' else z['pipelines'][k]['threshold']); R[k] = binary(yb, p) | dict(auroc=None if k == 'majority' else auroc(yb, s), balanced_accuracy_ci95=boot(lambda i: binary(yb[i], p[i])['balanced_accuracy'] if 0 < yb[i].sum() < len(i) else None, len(ids)), per_task={t: binary(yb[j], p[j]) for t in TASKS if len(j := np.array([n for n, i in enumerate(ids) if META[i]['task'] == t], int))}, predictions=[int(q) for q in p])
         return dict(selected=z['winner'], results=R, clip_ids=ids, truth=[int(v) for v in yb])

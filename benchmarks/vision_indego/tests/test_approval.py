@@ -12,6 +12,7 @@ class Gate(unittest.TestCase):
     def test_model_repeating_the_verifier_is_not_evidence(s): s.no('evidence_not_independent', OK, read(saw_verifier=True), True); s.no('evidence_not_independent', OK, read(source='verifier'), True); r = read(); del r['saw_verifier']; s.no('evidence_not_independent', OK, r, True)
     def test_quote_must_come_from_the_current_view(s): s.no('no_visible_evidence_quoted', OK, read(quote='the verifier says correct'), True); s.no('no_visible_evidence_quoted', OK, read(quote=''), True)
     def test_unclear_missing_or_failed_reading(s): s.no('completion_not_visible', OK, read('unclear'), True); s.no('no_independent_evidence', OK, None, True); s.no('no_independent_evidence', OK, read(error='timeout'), True); s.no('completion_not_visible', OK, read('done'), True)
+    def test_words_against_completion_keep_the_step_pending(s): s.no('conflicting_evidence', OK, read(against='side camera: lens facing the wall'), True); s.assertTrue(decide(OK, read(against=''), True)[0])
     def test_model_alone_is_not_enough(s):
         for v in ('incorrect', 'uncertain', 'in_progress', 'not_checked'): s.no('verifier_not_positive', dict(OK, status=v), read(), True)
         s.no('verifier_not_positive', None, read(), True); s.no('verifier_view_not_reliable', dict(OK, confidence=.79), read(), True); s.no('verifier_view_not_reliable', dict(OK, stable_seconds=1), read(), True)

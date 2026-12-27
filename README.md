@@ -1,5 +1,7 @@
 # BASIR · بصير
 
+> **Vision benchmark on 250 real recordings, 27 December 2026:** [results and recommendation](benchmarks/vision_indego/README.md). Action recognition works in part. Detecting mistakes from video does not work yet.
+
 **A bilingual voice coach for hands-on assembly.** A trainee works with both hands while BASIR watches through a camera, listens in Arabic or English, explains known mistakes and checks the fix before moving on.
 
 A trainee can ask “خلصت؟” (“am I done?”), but saying so never completes a step. Only clear, consistent visual evidence does.

@@ -1,0 +1,6476 @@
+{
+ "frozen_selection_sha256": {
+  "actions.json": "3c4fc592d32e678eff2aa440a227968a91eba833f58396fceb582226f51345d8",
+  "missing_step.json": "05e0de453b20b08f46f115b67297880f69826a137c16b5d0173d6e375b8ca2d8",
+  "mistakes.json": "b97a11265307f76ae1844264f167ccac75da98eb696e124ce0d6a8b02a20db50",
+  "unseen_task.json": "c1eb4eb2d8362a075914b043ceb2f7b994feceab0964aa8c31b766f9e936c0bc"
+ },
+ "models_sha256": {
+  "action_gru_dinov2-base.pt": "5e8f1f86e173052d2bc35d40ae6575278c2f2c9be0b6ccbd293a8d094ad422be",
+  "action_gru_dinov2-small.pt": "bb5172bf4be70a4aad52aaceeb630f924adaf934991370bbf5ba3383fcb0cf8c",
+  "action_gru_siglip-base.pt": "797314f0299502038230be877cc688dcb61a704c418df448ec82b205bc5239fa",
+  "action_linear_dinov2-base.pt": "151aaff3e029e882b336f1786f0b8cba34b1f9f276aa1f15cbbc685ef0de7dbe",
+  "action_linear_dinov2-small.pt": "d9e7f389a65490b8ba7acf45fcaed625f7d8ed5a42700e4adfedb74159083d80",
+  "action_linear_siglip-base.pt": "fb5f8e1b6c6fae4e557290a47335ce5e4b6514b407b9eb4b7eea5cb5154fce36",
+  "action_smoothed_dinov2-base.pt": "c8a043b61d574328311bcefc8dc3fbac431700225e9620849fa2d4547b303c53",
+  "action_smoothed_dinov2-small.pt": "05b88410328295e99b1661b5a821e5243613cd337c53e8543595ed89df0a5fd2",
+  "action_smoothed_siglip-base.pt": "1c90cc0645092ff41d39ac6009ddaf20fe03aeda4c6ff407946d658f2463807e",
+  "mistakes_standard.pt": "2e86d729a2df3f077c61946e5f04e1eaa02aa2183689a3db800c04a3e2424583",
+  "mistakes_unseen_battery.pt": "93bb2c1f9924ac5fd04c7e1b76d54cbd944aa2a9178a11e17b034017902b2015",
+  "mistakes_unseen_camera_mount.pt": "8642069f2b4674b64d2ecdce949e41926e9310faa857548493f61ec4f525d1cc",
+  "mistakes_unseen_packaging.pt": "300ba7d270f43262401b994fe9ac062c5eb5d0ee8900e612f72bf7e88e5898a7",
+  "mistakes_unseen_pc_assembly.pt": "0d220946eb0ebc824f65886dfd5718048371dab5e1d4330be3906d8b723b57aa",
+  "mistakes_unseen_workstation.pt": "00a336acc192c284a9976787510edb8b3a6bb1385dacb4dedf8ddf8de99a7d67"
+ },
+ "actions": {
+  "selected": "gru/dinov2-base",
+  "majority": {
+   "macro_f1": 0.00974568291231062,
+   "accuracy": 0.16456788545129122
+  },
+  "results": {
+   "linear/dinov2-base": {
+    "macro_f1": 0.35188400281352517,
+    "ci95": [
+     0.32344310809880633,
+     0.3751645809865533
+    ],
+    "accuracy": 0.4967399642035285,
+    "macro_f1_task_known": 0.41722497616806453,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.3633676533329793,
+      "macro_f1_task_known": 0.4067634550682268
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.18574945381388566,
+      "macro_f1_task_known": 0.3109807676739499
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.1583869560867572,
+      "macro_f1_task_known": 0.22939715139100497
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.7897886522413679,
+      "macro_f1_task_known": 0.8404935766018671
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.5717577084816103,
+      "macro_f1_task_known": 0.5705851462769012
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.267,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.231,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.308,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.437,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.484,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.169,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.412,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.534,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.428,
+      3153
+     ],
+     "workstation: attach power": [
+      0.091,
+      312
+     ],
+     "workstation: plug in power": [
+      0.476,
+      327
+     ],
+     "workstation: attach display": [
+      0.404,
+      635
+     ],
+     "workstation: plug in display": [
+      0.01,
+      329
+     ],
+     "workstation: turn on power": [
+      0.072,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.071,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.088,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.274,
+      264
+     ],
+     "battery: test": [
+      0.09,
+      498
+     ],
+     "battery: remove batteries": [
+      0.062,
+      977
+     ],
+     "battery: insert batteries": [
+      0.128,
+      479
+     ],
+     "battery: close": [
+      0.234,
+      289
+     ],
+     "battery: test new": [
+      0.278,
+      519
+     ],
+     "packaging: wrap item": [
+      0.656,
+      536
+     ],
+     "packaging: pack items": [
+      0.798,
+      939
+     ],
+     "packaging: seal box": [
+      0.915,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.728,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.632,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.617,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.309,
+      399
+     ]
+    },
+    "validation": 0.4402892075018372
+   },
+   "smoothed/dinov2-base": {
+    "macro_f1": 0.3688804956060451,
+    "ci95": [
+     0.3369610786658105,
+     0.3949734295915209
+    ],
+    "accuracy": 0.5168435182817693,
+    "macro_f1_task_known": 0.4291554516326914,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.3866670250208793,
+      "macro_f1_task_known": 0.42861939643962904
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.20805938737609955,
+      "macro_f1_task_known": 0.3250186832153934
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.14941575291459055,
+      "macro_f1_task_known": 0.21235705218288445
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.8106132457196921,
+      "macro_f1_task_known": 0.851476182209827
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.5935343866616427,
+      "macro_f1_task_known": 0.5928925640310841
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.328,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.234,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.306,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.457,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.528,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.18,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.431,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.563,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.453,
+      3153
+     ],
+     "workstation: attach power": [
+      0.063,
+      312
+     ],
+     "workstation: plug in power": [
+      0.518,
+      327
+     ],
+     "workstation: attach display": [
+      0.411,
+      635
+     ],
+     "workstation: plug in display": [
+      0.005,
+      329
+     ],
+     "workstation: turn on power": [
+      0.15,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.074,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.115,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.327,
+      264
+     ],
+     "battery: test": [
+      0.103,
+      498
+     ],
+     "battery: remove batteries": [
+      0.026,
+      977
+     ],
+     "battery: insert batteries": [
+      0.083,
+      479
+     ],
+     "battery: close": [
+      0.238,
+      289
+     ],
+     "battery: test new": [
+      0.297,
+      519
+     ],
+     "packaging: wrap item": [
+      0.711,
+      536
+     ],
+     "packaging: pack items": [
+      0.809,
+      939
+     ],
+     "packaging: seal box": [
+      0.913,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.743,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.657,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.644,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.329,
+      399
+     ]
+    },
+    "validation": 0.46524041470584815
+   },
+   "gru/dinov2-base": {
+    "macro_f1": 0.4779994146100475,
+    "ci95": [
+     0.4226297691950101,
+     0.5222154238665825
+    ],
+    "accuracy": 0.6064625415494759,
+    "macro_f1_task_known": 0.513515369932384,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.5346378757915229,
+      "macro_f1_task_known": 0.5566114981383468
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.35788420642062724,
+      "macro_f1_task_known": 0.40911953942458695
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.2773192437015085,
+      "macro_f1_task_known": 0.32463077028845955
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.7415175461140345,
+      "macro_f1_task_known": 0.8073548215141134
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.6440049083382513,
+      "macro_f1_task_known": 0.6410669033531697
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.789,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.224,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.446,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.516,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.528,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.174,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.485,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.887,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.764,
+      3153
+     ],
+     "workstation: attach power": [
+      0.198,
+      312
+     ],
+     "workstation: plug in power": [
+      0.561,
+      327
+     ],
+     "workstation: attach display": [
+      0.499,
+      635
+     ],
+     "workstation: plug in display": [
+      0.017,
+      329
+     ],
+     "workstation: turn on power": [
+      0.552,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.132,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.243,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.661,
+      264
+     ],
+     "battery: test": [
+      0.289,
+      498
+     ],
+     "battery: remove batteries": [
+      0.365,
+      977
+     ],
+     "battery: insert batteries": [
+      0.355,
+      479
+     ],
+     "battery: close": [
+      0.135,
+      289
+     ],
+     "battery: test new": [
+      0.243,
+      519
+     ],
+     "packaging: wrap item": [
+      0.51,
+      536
+     ],
+     "packaging: pack items": [
+      0.806,
+      939
+     ],
+     "packaging: seal box": [
+      0.909,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.728,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.57,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.661,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.617,
+      399
+     ]
+    },
+    "validation": 0.5736068111394855,
+    "macro_f1_each_seed": [
+     0.47971831654194363,
+     0.4469163319168227,
+     0.45161227264538795
+    ],
+    "note": "mean of three seeds"
+   },
+   "linear/siglip-base": {
+    "macro_f1": 0.3492768967554535,
+    "ci95": [
+     0.3204222045995753,
+     0.3703231393840176
+    ],
+    "accuracy": 0.4644911787266684,
+    "macro_f1_task_known": 0.4309436308538248,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.3880659178213099,
+      "macro_f1_task_known": 0.4526134407171943
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.19159443917522528,
+      "macro_f1_task_known": 0.32934849430010343
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.17609483226689424,
+      "macro_f1_task_known": 0.271120320525546
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.7421176016443463,
+      "macro_f1_task_known": 0.7944341731167643
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.499213566461762,
+      "macro_f1_task_known": 0.5125380629818299
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.366,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.149,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.508,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.574,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.436,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.182,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.406,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.391,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.48,
+      3153
+     ],
+     "workstation: attach power": [
+      0.078,
+      312
+     ],
+     "workstation: plug in power": [
+      0.468,
+      327
+     ],
+     "workstation: attach display": [
+      0.393,
+      635
+     ],
+     "workstation: plug in display": [
+      0.061,
+      329
+     ],
+     "workstation: turn on power": [
+      0.074,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.115,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.1,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.244,
+      264
+     ],
+     "battery: test": [
+      0.05,
+      498
+     ],
+     "battery: remove batteries": [
+      0.063,
+      977
+     ],
+     "battery: insert batteries": [
+      0.206,
+      479
+     ],
+     "battery: close": [
+      0.215,
+      289
+     ],
+     "battery: test new": [
+      0.346,
+      519
+     ],
+     "packaging: wrap item": [
+      0.748,
+      536
+     ],
+     "packaging: pack items": [
+      0.708,
+      939
+     ],
+     "packaging: seal box": [
+      0.771,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.509,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.511,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.613,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.363,
+      399
+     ]
+    },
+    "validation": 0.4587342078030745
+   },
+   "smoothed/siglip-base": {
+    "macro_f1": 0.3770989564013575,
+    "ci95": [
+     0.3424372433359998,
+     0.40193281981465223
+    ],
+    "accuracy": 0.5178982357453337,
+    "macro_f1_task_known": 0.4449018029311883,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.44688593235077456,
+      "macro_f1_task_known": 0.48743585835315567
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.17756351768431208,
+      "macro_f1_task_known": 0.3042066814268005
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.12874778952515883,
+      "macro_f1_task_known": 0.21058259845329724
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.821629288587398,
+      "macro_f1_task_known": 0.8517744395212187
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.5961903474049779,
+      "macro_f1_task_known": 0.6183349493953785
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.449,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.16,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.551,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.626,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.499,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.166,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.504,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.51,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.556,
+      3153
+     ],
+     "workstation: attach power": [
+      0.01,
+      312
+     ],
+     "workstation: plug in power": [
+      0.486,
+      327
+     ],
+     "workstation: attach display": [
+      0.391,
+      635
+     ],
+     "workstation: plug in display": [
+      0.0,
+      329
+     ],
+     "workstation: turn on power": [
+      0.083,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.086,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.153,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.211,
+      264
+     ],
+     "battery: test": [
+      0.0,
+      498
+     ],
+     "battery: remove batteries": [
+      0.013,
+      977
+     ],
+     "battery: insert batteries": [
+      0.12,
+      479
+     ],
+     "battery: close": [
+      0.158,
+      289
+     ],
+     "battery: test new": [
+      0.353,
+      519
+     ],
+     "packaging: wrap item": [
+      0.838,
+      536
+     ],
+     "packaging: pack items": [
+      0.796,
+      939
+     ],
+     "packaging: seal box": [
+      0.831,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.634,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.579,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.7,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.472,
+      399
+     ]
+    },
+    "validation": 0.49463603582322646
+   },
+   "gru/siglip-base": {
+    "macro_f1": 0.4932107560198798,
+    "ci95": [
+     0.4378497576702551,
+     0.5324289076339569
+    ],
+    "accuracy": 0.6166261825620046,
+    "macro_f1_task_known": 0.5311778271450162,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.5648403039334104,
+      "macro_f1_task_known": 0.6005994938294056
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.3100729730875238,
+      "macro_f1_task_known": 0.3731998639799381
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.393835851689898,
+      "macro_f1_task_known": 0.4368727631470307
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.7889464102724003,
+      "macro_f1_task_known": 0.8093935982295513
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.6007367288022344,
+      "macro_f1_task_known": 0.6001545051193766
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.853,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.201,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.589,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.612,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.46,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.19,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.671,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.695,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.812,
+      3153
+     ],
+     "workstation: attach power": [
+      0.126,
+      312
+     ],
+     "workstation: plug in power": [
+      0.529,
+      327
+     ],
+     "workstation: attach display": [
+      0.561,
+      635
+     ],
+     "workstation: plug in display": [
+      0.011,
+      329
+     ],
+     "workstation: turn on power": [
+      0.282,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.38,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.073,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.518,
+      264
+     ],
+     "battery: test": [
+      0.502,
+      498
+     ],
+     "battery: remove batteries": [
+      0.489,
+      977
+     ],
+     "battery: insert batteries": [
+      0.368,
+      479
+     ],
+     "battery: close": [
+      0.123,
+      289
+     ],
+     "battery: test new": [
+      0.487,
+      519
+     ],
+     "packaging: wrap item": [
+      0.677,
+      536
+     ],
+     "packaging: pack items": [
+      0.798,
+      939
+     ],
+     "packaging: seal box": [
+      0.892,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.682,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.454,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.675,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.591,
+      399
+     ]
+    },
+    "validation": 0.5481049568395091,
+    "macro_f1_each_seed": [
+     0.4738526794525802,
+     0.481223745891445,
+     0.47565397607087395
+    ],
+    "note": "mean of three seeds"
+   },
+   "linear/dinov2-small": {
+    "macro_f1": 0.3247857250399876,
+    "ci95": [
+     0.2915395167670979,
+     0.35216700195948997
+    ],
+    "accuracy": 0.43882638711327027,
+    "macro_f1_task_known": 0.4012809734783595,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.38351032549124414,
+      "macro_f1_task_known": 0.42231820917889035
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.17488731857007958,
+      "macro_f1_task_known": 0.32383840161927396
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.1265794467901699,
+      "macro_f1_task_known": 0.20612292795100756
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.7045356178129006,
+      "macro_f1_task_known": 0.7918127265097893
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.45539761519706395,
+      "macro_f1_task_known": 0.45988107900595376
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.239,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.227,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.445,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.489,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.587,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.082,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.389,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.442,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.551,
+      3153
+     ],
+     "workstation: attach power": [
+      0.021,
+      312
+     ],
+     "workstation: plug in power": [
+      0.533,
+      327
+     ],
+     "workstation: attach display": [
+      0.284,
+      635
+     ],
+     "workstation: plug in display": [
+      0.078,
+      329
+     ],
+     "workstation: turn on power": [
+      0.04,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.076,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.097,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.27,
+      264
+     ],
+     "battery: test": [
+      0.01,
+      498
+     ],
+     "battery: remove batteries": [
+      0.146,
+      977
+     ],
+     "battery: insert batteries": [
+      0.058,
+      479
+     ],
+     "battery: close": [
+      0.187,
+      289
+     ],
+     "battery: test new": [
+      0.232,
+      519
+     ],
+     "packaging: wrap item": [
+      0.554,
+      536
+     ],
+     "packaging: pack items": [
+      0.751,
+      939
+     ],
+     "packaging: seal box": [
+      0.809,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.5,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.332,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.595,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.394,
+      399
+     ]
+    },
+    "validation": 0.4484218610775099
+   },
+   "smoothed/dinov2-small": {
+    "macro_f1": 0.3446132432075867,
+    "ci95": [
+     0.31058010901155175,
+     0.37373459976030377
+    ],
+    "accuracy": 0.46525824597289694,
+    "macro_f1_task_known": 0.41172880580845783,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.41818828509565376,
+      "macro_f1_task_known": 0.4491862358577414
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.18371441699313376,
+      "macro_f1_task_known": 0.3233478892690851
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.1359824636563116,
+      "macro_f1_task_known": 0.19660663888133684
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.7270106889654698,
+      "macro_f1_task_known": 0.8126130488604512
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.4748574415090231,
+      "macro_f1_task_known": 0.4724509476462221
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.316,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.251,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.477,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.511,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.614,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.082,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.444,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.473,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.595,
+      3153
+     ],
+     "workstation: attach power": [
+      0.008,
+      312
+     ],
+     "workstation: plug in power": [
+      0.572,
+      327
+     ],
+     "workstation: attach display": [
+      0.267,
+      635
+     ],
+     "workstation: plug in display": [
+      0.069,
+      329
+     ],
+     "workstation: turn on power": [
+      0.069,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.065,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.106,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.315,
+      264
+     ],
+     "battery: test": [
+      0.014,
+      498
+     ],
+     "battery: remove batteries": [
+      0.15,
+      977
+     ],
+     "battery: insert batteries": [
+      0.067,
+      479
+     ],
+     "battery: close": [
+      0.203,
+      289
+     ],
+     "battery: test new": [
+      0.245,
+      519
+     ],
+     "packaging: wrap item": [
+      0.596,
+      536
+     ],
+     "packaging: pack items": [
+      0.769,
+      939
+     ],
+     "packaging: seal box": [
+      0.815,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.525,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.328,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.611,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.435,
+      399
+     ]
+    },
+    "validation": 0.46709973881502204
+   },
+   "gru/dinov2-small": {
+    "macro_f1": 0.37010021135424154,
+    "ci95": [
+     0.32521222677486866,
+     0.40413451800768696
+    ],
+    "accuracy": 0.504570442342112,
+    "macro_f1_task_known": 0.4270731434289767,
+    "per_task": {
+     "pc_assembly": {
+      "timestamps": 11190,
+      "macro_f1": 0.46926674953669234,
+      "macro_f1_task_known": 0.498622713517034
+     },
+     "workstation": {
+      "timestamps": 2355,
+      "macro_f1": 0.297536622449431,
+      "macro_f1_task_known": 0.3553841353435023
+     },
+     "battery": {
+      "timestamps": 2762,
+      "macro_f1": 0.08566336633663367,
+      "macro_f1_task_known": 0.1956345168106958
+     },
+     "packaging": {
+      "timestamps": 2876,
+      "macro_f1": 0.6655101859361792,
+      "macro_f1_task_known": 0.7945390286629085
+     },
+     "camera_mount": {
+      "timestamps": 12105,
+      "macro_f1": 0.42609125358890443,
+      "macro_f1_task_known": 0.4231634962491985
+     }
+    },
+    "per_class": {
+     "pc_assembly: open pc": [
+      0.515,
+      634
+     ],
+     "pc_assembly: add battery": [
+      0.096,
+      473
+     ],
+     "pc_assembly: add ram": [
+      0.493,
+      1982
+     ],
+     "pc_assembly: attach hard disk": [
+      0.439,
+      1109
+     ],
+     "pc_assembly: attach fan": [
+      0.617,
+      869
+     ],
+     "pc_assembly: attach power": [
+      0.089,
+      951
+     ],
+     "pc_assembly: clean": [
+      0.368,
+      573
+     ],
+     "pc_assembly: close pc": [
+      0.794,
+      1446
+     ],
+     "pc_assembly: test": [
+      0.812,
+      3153
+     ],
+     "workstation: attach power": [
+      0.027,
+      312
+     ],
+     "workstation: plug in power": [
+      0.577,
+      327
+     ],
+     "workstation: attach display": [
+      0.407,
+      635
+     ],
+     "workstation: plug in display": [
+      0.006,
+      329
+     ],
+     "workstation: turn on power": [
+      0.4,
+      73
+     ],
+     "workstation: attach keyboard": [
+      0.138,
+      184
+     ],
+     "workstation: attach mouse": [
+      0.244,
+      231
+     ],
+     "workstation: turn on pc": [
+      0.581,
+      264
+     ],
+     "battery: test": [
+      0.26,
+      498
+     ],
+     "battery: remove batteries": [
+      0.0,
+      977
+     ],
+     "battery: insert batteries": [
+      0.0,
+      479
+     ],
+     "battery: close": [
+      0.0,
+      289
+     ],
+     "battery: test new": [
+      0.168,
+      519
+     ],
+     "packaging: wrap item": [
+      0.554,
+      536
+     ],
+     "packaging: pack items": [
+      0.727,
+      939
+     ],
+     "packaging: seal box": [
+      0.715,
+      1401
+     ],
+     "camera_mount: attach vertical bar": [
+      0.571,
+      5149
+     ],
+     "camera_mount: attach holder bar": [
+      0.226,
+      2849
+     ],
+     "camera_mount: attach camera": [
+      0.555,
+      3708
+     ],
+     "camera_mount: inspect": [
+      0.352,
+      399
+     ]
+    },
+    "validation": 0.5320692261437839,
+    "macro_f1_each_seed": [
+     0.3208966541480385,
+     0.3539791478608506,
+     0.3789735848558098
+    ],
+    "note": "mean of three seeds"
+   }
+  }
+ },
+ "mistakes": {
+  "selected": "pooled/siglip-base",
+  "results": {
+   "majority": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6708860759493671,
+    "recall": 1.0,
+    "f1": 0.803030303030303,
+    "balanced_accuracy": 0.5,
+    "missed_mistakes": 0,
+    "false_alarms": 26,
+    "correct_recordings": 26,
+    "true_positives": 53,
+    "auroc": null,
+    "balanced_accuracy_ci95": [
+     0.5,
+     0.5
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1": 0.88,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 3,
+      "correct_recordings": 3,
+      "true_positives": 11
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.7333333333333333,
+      "recall": 1.0,
+      "f1": 0.8461538461538461,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 11
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5789473684210527,
+      "recall": 1.0,
+      "f1": 0.7333333333333333,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 8,
+      "correct_recordings": 8,
+      "true_positives": 11
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 6,
+      "correct_recordings": 6,
+      "true_positives": 8
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.7058823529411765,
+      "recall": 1.0,
+      "f1": 0.8275862068965517,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 5,
+      "correct_recordings": 5,
+      "true_positives": 12
+     }
+    },
+    "predictions": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "duration": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.9473684210526315,
+    "recall": 0.33962264150943394,
+    "f1": 0.5,
+    "balanced_accuracy": 0.6505805515239478,
+    "missed_mistakes": 35,
+    "false_alarms": 1,
+    "correct_recordings": 26,
+    "true_positives": 18,
+    "auroc": 0.7380261248185777,
+    "balanced_accuracy_ci95": [
+     0.5790555555555555,
+     0.7282835144927536
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.36363636363636365,
+      "f1": 0.5333333333333333,
+      "balanced_accuracy": 0.6818181818181819,
+      "missed_mistakes": 7,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 4
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.2727272727272727,
+      "f1": 0.42857142857142855,
+      "balanced_accuracy": 0.6363636363636364,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 3
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.2727272727272727,
+      "f1": 0.42857142857142855,
+      "balanced_accuracy": 0.6363636363636364,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 8,
+      "true_positives": 3
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5,
+      "recall": 0.125,
+      "f1": 0.2,
+      "balanced_accuracy": 0.4791666666666667,
+      "missed_mistakes": 7,
+      "false_alarms": 1,
+      "correct_recordings": 6,
+      "true_positives": 1
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 1.0,
+      "recall": 0.5833333333333334,
+      "f1": 0.7368421052631579,
+      "balanced_accuracy": 0.7916666666666667,
+      "missed_mistakes": 5,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 7
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "pooled/dinov2-base": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.631578947368421,
+    "recall": 0.4528301886792453,
+    "f1": 0.5274725274725275,
+    "balanced_accuracy": 0.45718432510885343,
+    "missed_mistakes": 29,
+    "false_alarms": 14,
+    "correct_recordings": 26,
+    "true_positives": 24,
+    "auroc": 0.4339622641509434,
+    "balanced_accuracy_ci95": [
+     0.34178391926033436,
+     0.5730173241725768
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.18181818181818182,
+      "f1": 0.3076923076923077,
+      "balanced_accuracy": 0.5909090909090909,
+      "missed_mistakes": 9,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 2
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5555555555555556,
+      "recall": 0.45454545454545453,
+      "f1": 0.5,
+      "balanced_accuracy": 0.22727272727272727,
+      "missed_mistakes": 6,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 5
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6363636363636364,
+      "recall": 0.6363636363636364,
+      "f1": 0.6363636363636364,
+      "balanced_accuracy": 0.5681818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 4,
+      "correct_recordings": 8,
+      "true_positives": 7
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.6153846153846154,
+      "recall": 1.0,
+      "f1": 0.7619047619047619,
+      "balanced_accuracy": 0.5833333333333334,
+      "missed_mistakes": 0,
+      "false_alarms": 5,
+      "correct_recordings": 6,
+      "true_positives": 8
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.6666666666666666,
+      "recall": 0.16666666666666666,
+      "f1": 0.26666666666666666,
+      "balanced_accuracy": 0.48333333333333334,
+      "missed_mistakes": 10,
+      "false_alarms": 1,
+      "correct_recordings": 5,
+      "true_positives": 2
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "first2s/dinov2-base": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6666666666666666,
+    "recall": 0.7169811320754716,
+    "f1": 0.6909090909090909,
+    "balanced_accuracy": 0.49310595065312046,
+    "missed_mistakes": 15,
+    "false_alarms": 19,
+    "correct_recordings": 26,
+    "true_positives": 38,
+    "auroc": 0.46879535558780844,
+    "balanced_accuracy_ci95": [
+     0.3885514347740523,
+     0.6067811096624656
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.8,
+      "recall": 0.7272727272727273,
+      "f1": 0.7619047619047619,
+      "balanced_accuracy": 0.5303030303030303,
+      "missed_mistakes": 3,
+      "false_alarms": 2,
+      "correct_recordings": 3,
+      "true_positives": 8
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.6666666666666666,
+      "recall": 0.7272727272727273,
+      "f1": 0.6956521739130435,
+      "balanced_accuracy": 0.36363636363636365,
+      "missed_mistakes": 3,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 8
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6428571428571429,
+      "recall": 0.8181818181818182,
+      "f1": 0.72,
+      "balanced_accuracy": 0.5965909090909092,
+      "missed_mistakes": 2,
+      "false_alarms": 5,
+      "correct_recordings": 8,
+      "true_positives": 9
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7,
+      "balanced_accuracy": 0.5208333333333334,
+      "missed_mistakes": 1,
+      "false_alarms": 5,
+      "correct_recordings": 6,
+      "true_positives": 7
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1": 0.5714285714285714,
+      "balanced_accuracy": 0.45,
+      "missed_mistakes": 6,
+      "false_alarms": 3,
+      "correct_recordings": 5,
+      "true_positives": 6
+     }
+    },
+    "predictions": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "gru/dinov2-base": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.5806451612903226,
+    "recall": 0.33962264150943394,
+    "f1": 0.42857142857142855,
+    "balanced_accuracy": 0.41981132075471694,
+    "missed_mistakes": 35,
+    "false_alarms": 13,
+    "correct_recordings": 26,
+    "true_positives": 18,
+    "auroc": 0.4448476052249637,
+    "balanced_accuracy_ci95": [
+     0.30678977272727276,
+     0.5371266299623298
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5,
+      "recall": 0.36363636363636365,
+      "f1": 0.42105263157894735,
+      "balanced_accuracy": 0.18181818181818182,
+      "missed_mistakes": 7,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 4
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6363636363636364,
+      "recall": 0.6363636363636364,
+      "f1": 0.6363636363636364,
+      "balanced_accuracy": 0.5681818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 4,
+      "correct_recordings": 8,
+      "true_positives": 7
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7,
+      "balanced_accuracy": 0.5208333333333334,
+      "missed_mistakes": 1,
+      "false_alarms": 5,
+      "correct_recordings": 6,
+      "true_positives": 7
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 12,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 0
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pooled/siglip-base": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.7037037037037037,
+    "recall": 0.3584905660377358,
+    "f1": 0.475,
+    "balanced_accuracy": 0.525399129172714,
+    "missed_mistakes": 34,
+    "false_alarms": 8,
+    "correct_recordings": 26,
+    "true_positives": 19,
+    "auroc": 0.5014513788098693,
+    "balanced_accuracy_ci95": [
+     0.42034274284426415,
+     0.6295436487718361
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.6666666666666666,
+      "recall": 0.36363636363636365,
+      "f1": 0.47058823529411764,
+      "balanced_accuracy": 0.4318181818181818,
+      "missed_mistakes": 7,
+      "false_alarms": 2,
+      "correct_recordings": 4,
+      "true_positives": 4
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6363636363636364,
+      "recall": 0.6363636363636364,
+      "f1": 0.6363636363636364,
+      "balanced_accuracy": 0.5681818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 4,
+      "correct_recordings": 8,
+      "true_positives": 7
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222222222222222,
+      "balanced_accuracy": 0.5625,
+      "missed_mistakes": 7,
+      "false_alarms": 0,
+      "correct_recordings": 6,
+      "true_positives": 1
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.7777777777777778,
+      "recall": 0.5833333333333334,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.5916666666666667,
+      "missed_mistakes": 5,
+      "false_alarms": 2,
+      "correct_recordings": 5,
+      "true_positives": 7
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "first2s/siglip-base": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6666666666666666,
+    "recall": 0.9811320754716981,
+    "f1": 0.7938931297709924,
+    "balanced_accuracy": 0.49056603773584906,
+    "missed_mistakes": 1,
+    "false_alarms": 26,
+    "correct_recordings": 26,
+    "true_positives": 52,
+    "auroc": 0.45210449927431057,
+    "balanced_accuracy_ci95": [
+     0.47058823529411764,
+     0.5
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1": 0.88,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 3,
+      "correct_recordings": 3,
+      "true_positives": 11
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.7142857142857143,
+      "recall": 0.9090909090909091,
+      "f1": 0.8,
+      "balanced_accuracy": 0.45454545454545453,
+      "missed_mistakes": 1,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 10
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5789473684210527,
+      "recall": 1.0,
+      "f1": 0.7333333333333333,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 8,
+      "correct_recordings": 8,
+      "true_positives": 11
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 6,
+      "correct_recordings": 6,
+      "true_positives": 8
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.7058823529411765,
+      "recall": 1.0,
+      "f1": 0.8275862068965517,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 5,
+      "correct_recordings": 5,
+      "true_positives": 12
+     }
+    },
+    "predictions": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "gru/siglip-base": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.7096774193548387,
+    "recall": 0.41509433962264153,
+    "f1": 0.5238095238095238,
+    "balanced_accuracy": 0.5344702467343977,
+    "missed_mistakes": 31,
+    "false_alarms": 9,
+    "correct_recordings": 26,
+    "true_positives": 22,
+    "auroc": 0.5094339622641509,
+    "balanced_accuracy_ci95": [
+     0.4296081277213353,
+     0.6477599266202206
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5555555555555556,
+      "recall": 0.45454545454545453,
+      "f1": 0.5,
+      "balanced_accuracy": 0.22727272727272727,
+      "missed_mistakes": 6,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 5
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.7,
+      "recall": 0.6363636363636364,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.6306818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 3,
+      "correct_recordings": 8,
+      "true_positives": 7
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.7777777777777778,
+      "recall": 0.875,
+      "f1": 0.8235294117647058,
+      "balanced_accuracy": 0.7708333333333333,
+      "missed_mistakes": 1,
+      "false_alarms": 2,
+      "correct_recordings": 6,
+      "true_positives": 7
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "balanced_accuracy": 0.625,
+      "missed_mistakes": 9,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 3
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pooled/dinov2-small": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6190476190476191,
+    "recall": 0.49056603773584906,
+    "f1": 0.5473684210526316,
+    "balanced_accuracy": 0.4375907111756169,
+    "missed_mistakes": 27,
+    "false_alarms": 16,
+    "correct_recordings": 26,
+    "true_positives": 26,
+    "auroc": 0.4296081277213352,
+    "balanced_accuracy_ci95": [
+     0.3251805555555556,
+     0.5559472934472933
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.18181818181818182,
+      "f1": 0.3076923076923077,
+      "balanced_accuracy": 0.5909090909090909,
+      "missed_mistakes": 9,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 2
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5555555555555556,
+      "recall": 0.45454545454545453,
+      "f1": 0.5,
+      "balanced_accuracy": 0.22727272727272727,
+      "missed_mistakes": 6,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 5
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6428571428571429,
+      "recall": 0.8181818181818182,
+      "f1": 0.72,
+      "balanced_accuracy": 0.5965909090909092,
+      "missed_mistakes": 2,
+      "false_alarms": 5,
+      "correct_recordings": 8,
+      "true_positives": 9
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 6,
+      "correct_recordings": 6,
+      "true_positives": 8
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.6666666666666666,
+      "recall": 0.16666666666666666,
+      "f1": 0.26666666666666666,
+      "balanced_accuracy": 0.48333333333333334,
+      "missed_mistakes": 10,
+      "false_alarms": 1,
+      "correct_recordings": 5,
+      "true_positives": 2
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "first2s/dinov2-small": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6727272727272727,
+    "recall": 0.6981132075471698,
+    "f1": 0.6851851851851852,
+    "balanced_accuracy": 0.5029027576197387,
+    "missed_mistakes": 16,
+    "false_alarms": 18,
+    "correct_recordings": 26,
+    "true_positives": 37,
+    "auroc": 0.47677793904209004,
+    "balanced_accuracy_ci95": [
+     0.39503175408094277,
+     0.6157454077060931
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.8,
+      "recall": 0.7272727272727273,
+      "f1": 0.7619047619047619,
+      "balanced_accuracy": 0.5303030303030303,
+      "missed_mistakes": 3,
+      "false_alarms": 2,
+      "correct_recordings": 3,
+      "true_positives": 8
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.6923076923076923,
+      "recall": 0.8181818181818182,
+      "f1": 0.75,
+      "balanced_accuracy": 0.4090909090909091,
+      "missed_mistakes": 2,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 9
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6666666666666666,
+      "recall": 0.7272727272727273,
+      "f1": 0.6956521739130435,
+      "balanced_accuracy": 0.6136363636363636,
+      "missed_mistakes": 3,
+      "false_alarms": 4,
+      "correct_recordings": 8,
+      "true_positives": 8
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.6363636363636364,
+      "recall": 0.875,
+      "f1": 0.7368421052631579,
+      "balanced_accuracy": 0.6041666666666666,
+      "missed_mistakes": 1,
+      "false_alarms": 4,
+      "correct_recordings": 6,
+      "true_positives": 7
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.5555555555555556,
+      "recall": 0.4166666666666667,
+      "f1": 0.47619047619047616,
+      "balanced_accuracy": 0.30833333333333335,
+      "missed_mistakes": 7,
+      "false_alarms": 4,
+      "correct_recordings": 5,
+      "true_positives": 5
+     }
+    },
+    "predictions": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "gru/dinov2-small": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6111111111111112,
+    "recall": 0.20754716981132076,
+    "f1": 0.30985915492957744,
+    "balanced_accuracy": 0.4691582002902758,
+    "missed_mistakes": 42,
+    "false_alarms": 7,
+    "correct_recordings": 26,
+    "true_positives": 11,
+    "auroc": 0.49274310595065307,
+    "balanced_accuracy_ci95": [
+     0.37041076511249665,
+     0.5738675534371289
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5,
+      "recall": 0.36363636363636365,
+      "f1": 0.42105263157894735,
+      "balanced_accuracy": 0.18181818181818182,
+      "missed_mistakes": 7,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 4
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.7,
+      "recall": 0.6363636363636364,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.6306818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 3,
+      "correct_recordings": 8,
+      "true_positives": 7
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 6,
+      "true_positives": 0
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 12,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 0
+     }
+    },
+    "predictions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "missing_step": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.7619047619047619,
+    "recall": 0.6037735849056604,
+    "f1": 0.6736842105263158,
+    "balanced_accuracy": 0.6095791001451378,
+    "missed_mistakes": 21,
+    "false_alarms": 10,
+    "correct_recordings": 26,
+    "true_positives": 32,
+    "auroc": null,
+    "balanced_accuracy_ci95": [
+     0.49681787188559634,
+     0.7252282706093188
+    ],
+    "per_task": {
+     "pc_assembly": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.8181818181818182,
+      "f1": 0.9,
+      "balanced_accuracy": 0.9090909090909092,
+      "missed_mistakes": 2,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 9
+     },
+     "workstation": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1": 0.88,
+      "balanced_accuracy": 0.625,
+      "missed_mistakes": 0,
+      "false_alarms": 3,
+      "correct_recordings": 4,
+      "true_positives": 11
+     },
+     "battery": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5333333333333333,
+      "recall": 0.7272727272727273,
+      "f1": 0.6153846153846154,
+      "balanced_accuracy": 0.42613636363636365,
+      "missed_mistakes": 3,
+      "false_alarms": 7,
+      "correct_recordings": 8,
+      "true_positives": 8
+     },
+     "packaging": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 6,
+      "true_positives": 0
+     },
+     "camera_mount": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "balanced_accuracy": 0.6666666666666666,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 4
+     }
+    },
+    "predictions": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "clip_ids": [
+   "ba531832f24325",
+   "9e8e16085b11f8",
+   "fad3c6e593a77f",
+   "1157f78be856dc",
+   "87713227b9745b",
+   "659ebd3bf70fb9",
+   "9c8ab5568cc6bb",
+   "e1c4e6268f95f6",
+   "fb2eb910b9de81",
+   "56030adf44b7cf",
+   "d7b65b11fbc6d4",
+   "5e30757f805978",
+   "3db98cfb3ef81b",
+   "81891a58367d65",
+   "44b3bbc7dd11cb",
+   "2530a6b1c7fdb7",
+   "86b9ecee135713",
+   "9fa16fb33c4701",
+   "012079a58be443",
+   "699a4b986c7cfc",
+   "981189552ebf00",
+   "51ee88f023c729",
+   "68b508907d815b",
+   "f2d9261db6e686",
+   "c63008c56004af",
+   "4af78b3238ff20",
+   "45d5509a634fc4",
+   "b6864f25303ab1",
+   "1f892248179426",
+   "c796568fe0d12f",
+   "9bbd54fe55d2cb",
+   "d1ec3320397b21",
+   "f226480ea13477",
+   "e50870b35f3fbf",
+   "909167520128f2",
+   "d4d2c38c14a6c0",
+   "7c7daffa952e08",
+   "6de90a06336c70",
+   "f84b23fec90a81",
+   "fa656fab6436a9",
+   "cce8de5135f216",
+   "ca23d1381be674",
+   "c2a4b92920236c",
+   "94d1d0cf81a97a",
+   "46388f50c7e7fa",
+   "7f110ce53d12d3",
+   "327468a74e8dda",
+   "ed54013d0cab46",
+   "bc66a2640b7531",
+   "7053ebc43bc429",
+   "b67e459bc653ba",
+   "df853600bf94f3",
+   "46409e2d4b4dc4",
+   "79c9f2c617c124",
+   "8f8c6a53b0a9d0",
+   "7136a675b6c4b1",
+   "c133f415c1e4a4",
+   "0e3d0251f05027",
+   "101b24c00f5c1a",
+   "6e9914a77bf8b5",
+   "e801507da672bb",
+   "b4d9604a802d6c",
+   "c9c60b20543722",
+   "4e7f4064907db0",
+   "92e0c4015a92fb",
+   "e2050da00955f3",
+   "763ae769d01e66",
+   "0386893c54e37a",
+   "e90eb39ac853da",
+   "511c477621f9ef",
+   "7cff2fe23c48fd",
+   "d20d26a4b57bf7",
+   "268b54dd9bd4d7",
+   "811735bbddeca7",
+   "4928cb86a6f923",
+   "50dba9b6cbe30a",
+   "a6e64984732590",
+   "2507fb22b53464",
+   "280a6c5d37dbf8"
+  ],
+  "truth": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "skipped_steps": {
+   "note": "steps without any reference interval, in recordings that have step targets",
+   "n": 451,
+   "mistakes": 68,
+   "precision": 0.28205128205128205,
+   "recall": 0.3235294117647059,
+   "f1": 0.3013698630136986,
+   "balanced_accuracy": 0.5886576562739979,
+   "missed_mistakes": 46,
+   "false_alarms": 56,
+   "correct_recordings": 383,
+   "true_positives": 22
+  }
+ },
+ "unseen_task": {
+  "folds": {
+   "pc_assembly": {
+    "selected": "pooled/siglip-base",
+    "results": {
+     "majority": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1": 0.88,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 3,
+      "correct_recordings": 3,
+      "true_positives": 11,
+      "auroc": null,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": 0.7857142857142857,
+        "recall": 1.0,
+        "f1": 0.88,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 3,
+        "correct_recordings": 3,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "duration": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0,
+      "auroc": 1.0,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 3,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pooled/dinov2-base": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0,
+      "auroc": 0.6363636363636364,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 3,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/dinov2-base": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.8888888888888888,
+      "recall": 0.7272727272727273,
+      "f1": 0.8,
+      "balanced_accuracy": 0.696969696969697,
+      "missed_mistakes": 3,
+      "false_alarms": 1,
+      "correct_recordings": 3,
+      "true_positives": 8,
+      "auroc": 0.7272727272727273,
+      "balanced_accuracy_ci95": [
+       0.34615384615384615,
+       0.9545454545454546
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": 0.8888888888888888,
+        "recall": 0.7272727272727273,
+        "f1": 0.8,
+        "balanced_accuracy": 0.696969696969697,
+        "missed_mistakes": 3,
+        "false_alarms": 1,
+        "correct_recordings": 3,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-base": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0,
+      "auroc": 0.15151515151515155,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 3,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pooled/siglip-base": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0,
+      "auroc": 0.7575757575757575,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 3,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/siglip-base": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1": 0.88,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 3,
+      "correct_recordings": 3,
+      "true_positives": 11,
+      "auroc": 0.5757575757575758,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": 0.7857142857142857,
+        "recall": 1.0,
+        "f1": 0.88,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 3,
+        "correct_recordings": 3,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/siglip-base": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 1.0,
+      "recall": 0.09090909090909091,
+      "f1": 0.16666666666666666,
+      "balanced_accuracy": 0.5454545454545454,
+      "missed_mistakes": 10,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 1,
+      "auroc": 0.3939393939393939,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.6363636363636364
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": 1.0,
+        "recall": 0.09090909090909091,
+        "f1": 0.16666666666666666,
+        "balanced_accuracy": 0.5454545454545454,
+        "missed_mistakes": 10,
+        "false_alarms": 0,
+        "correct_recordings": 3,
+        "true_positives": 1
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     "pooled/dinov2-small": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.8333333333333334,
+      "recall": 0.9090909090909091,
+      "f1": 0.8695652173913043,
+      "balanced_accuracy": 0.6212121212121212,
+      "missed_mistakes": 1,
+      "false_alarms": 2,
+      "correct_recordings": 3,
+      "true_positives": 10,
+      "auroc": 0.8787878787878788,
+      "balanced_accuracy_ci95": [
+       0.38461538461538464,
+       0.9980769230769204
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": 0.8333333333333334,
+        "recall": 0.9090909090909091,
+        "f1": 0.8695652173913043,
+        "balanced_accuracy": 0.6212121212121212,
+        "missed_mistakes": 1,
+        "false_alarms": 2,
+        "correct_recordings": 3,
+        "true_positives": 10
+       }
+      },
+      "predictions": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "first2s/dinov2-small": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": 0.7272727272727273,
+      "recall": 0.7272727272727273,
+      "f1": 0.7272727272727273,
+      "balanced_accuracy": 0.36363636363636365,
+      "missed_mistakes": 3,
+      "false_alarms": 3,
+      "correct_recordings": 3,
+      "true_positives": 8,
+      "auroc": 0.3939393939393939,
+      "balanced_accuracy_ci95": [
+       0.22727272727272727,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": 0.7272727272727273,
+        "recall": 0.7272727272727273,
+        "f1": 0.7272727272727273,
+        "balanced_accuracy": 0.36363636363636365,
+        "missed_mistakes": 3,
+        "false_alarms": 3,
+        "correct_recordings": 3,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-small": {
+      "n": 14,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 3,
+      "true_positives": 0,
+      "auroc": 0.4848484848484848,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "pc_assembly": {
+        "n": 14,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 3,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "clip_ids": [
+     "ba531832f24325",
+     "9e8e16085b11f8",
+     "fad3c6e593a77f",
+     "1157f78be856dc",
+     "87713227b9745b",
+     "659ebd3bf70fb9",
+     "9c8ab5568cc6bb",
+     "e1c4e6268f95f6",
+     "fb2eb910b9de81",
+     "56030adf44b7cf",
+     "d7b65b11fbc6d4",
+     "5e30757f805978",
+     "3db98cfb3ef81b",
+     "81891a58367d65"
+    ],
+    "truth": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "workstation": {
+    "selected": "gru/dinov2-small",
+    "results": {
+     "majority": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.7333333333333333,
+      "recall": 1.0,
+      "f1": 0.8461538461538461,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 11,
+      "auroc": null,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": 0.7333333333333333,
+        "recall": 1.0,
+        "f1": 0.8461538461538461,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 4,
+        "correct_recordings": 4,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "duration": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.7333333333333333,
+      "recall": 1.0,
+      "f1": 0.8461538461538461,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 11,
+      "auroc": 0.8863636363636364,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": 0.7333333333333333,
+        "recall": 1.0,
+        "f1": 0.8461538461538461,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 4,
+        "correct_recordings": 4,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "pooled/dinov2-base": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 0,
+      "auroc": 0.25,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 4,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/dinov2-base": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.6923076923076923,
+      "recall": 0.8181818181818182,
+      "f1": 0.75,
+      "balanced_accuracy": 0.4090909090909091,
+      "missed_mistakes": 2,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 9,
+      "auroc": 0.22727272727272727,
+      "balanced_accuracy_ci95": [
+       0.283531746031746,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": 0.6923076923076923,
+        "recall": 0.8181818181818182,
+        "f1": 0.75,
+        "balanced_accuracy": 0.4090909090909091,
+        "missed_mistakes": 2,
+        "false_alarms": 4,
+        "correct_recordings": 4,
+        "true_positives": 9
+       }
+      },
+      "predictions": [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-base": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 0,
+      "auroc": 0.1590909090909091,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 4,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pooled/siglip-base": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 0,
+      "auroc": 0.25,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 4,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/siglip-base": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5714285714285714,
+      "recall": 0.36363636363636365,
+      "f1": 0.4444444444444444,
+      "balanced_accuracy": 0.3068181818181818,
+      "missed_mistakes": 7,
+      "false_alarms": 3,
+      "correct_recordings": 4,
+      "true_positives": 4,
+      "auroc": 0.2727272727272727,
+      "balanced_accuracy_ci95": [
+       0.08333333333333333,
+       0.625
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": 0.5714285714285714,
+        "recall": 0.36363636363636365,
+        "f1": 0.4444444444444444,
+        "balanced_accuracy": 0.3068181818181818,
+        "missed_mistakes": 7,
+        "false_alarms": 3,
+        "correct_recordings": 4,
+        "true_positives": 4
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     "gru/siglip-base": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 0,
+      "auroc": 0.18181818181818182,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 4,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pooled/dinov2-small": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 0,
+      "auroc": 0.09090909090909091,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 4,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/dinov2-small": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": 0.5555555555555556,
+      "recall": 0.45454545454545453,
+      "f1": 0.5,
+      "balanced_accuracy": 0.22727272727272727,
+      "missed_mistakes": 6,
+      "false_alarms": 4,
+      "correct_recordings": 4,
+      "true_positives": 5,
+      "auroc": 0.29545454545454547,
+      "balanced_accuracy_ci95": [
+       0.07692307692307693,
+       0.36363636363636365
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": 0.5555555555555556,
+        "recall": 0.45454545454545453,
+        "f1": 0.5,
+        "balanced_accuracy": 0.22727272727272727,
+        "missed_mistakes": 6,
+        "false_alarms": 4,
+        "correct_recordings": 4,
+        "true_positives": 5
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-small": {
+      "n": 15,
+      "mistakes": 11,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 11,
+      "false_alarms": 0,
+      "correct_recordings": 4,
+      "true_positives": 0,
+      "auroc": 0.22727272727272727,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "workstation": {
+        "n": 15,
+        "mistakes": 11,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 11,
+        "false_alarms": 0,
+        "correct_recordings": 4,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "clip_ids": [
+     "44b3bbc7dd11cb",
+     "2530a6b1c7fdb7",
+     "86b9ecee135713",
+     "9fa16fb33c4701",
+     "012079a58be443",
+     "699a4b986c7cfc",
+     "981189552ebf00",
+     "51ee88f023c729",
+     "68b508907d815b",
+     "f2d9261db6e686",
+     "c63008c56004af",
+     "4af78b3238ff20",
+     "45d5509a634fc4",
+     "b6864f25303ab1",
+     "1f892248179426"
+    ],
+    "truth": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "battery": {
+    "selected": "pooled/siglip-base",
+    "results": {
+     "majority": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5789473684210527,
+      "recall": 1.0,
+      "f1": 0.7333333333333333,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 8,
+      "correct_recordings": 8,
+      "true_positives": 11,
+      "auroc": null,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.5789473684210527,
+        "recall": 1.0,
+        "f1": 0.7333333333333333,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 8,
+        "correct_recordings": 8,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "duration": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6111111111111112,
+      "recall": 1.0,
+      "f1": 0.7586206896551724,
+      "balanced_accuracy": 0.5625,
+      "missed_mistakes": 0,
+      "false_alarms": 7,
+      "correct_recordings": 8,
+      "true_positives": 11,
+      "auroc": 0.7727272727272727,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.7
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.6111111111111112,
+        "recall": 1.0,
+        "f1": 0.7586206896551724,
+        "balanced_accuracy": 0.5625,
+        "missed_mistakes": 0,
+        "false_alarms": 7,
+        "correct_recordings": 8,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "pooled/dinov2-base": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5789473684210527,
+      "recall": 1.0,
+      "f1": 0.7333333333333333,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 8,
+      "correct_recordings": 8,
+      "true_positives": 11,
+      "auroc": 0.5909090909090909,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.5789473684210527,
+        "recall": 1.0,
+        "f1": 0.7333333333333333,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 8,
+        "correct_recordings": 8,
+        "true_positives": 11
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "first2s/dinov2-base": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6428571428571429,
+      "recall": 0.8181818181818182,
+      "f1": 0.72,
+      "balanced_accuracy": 0.5965909090909092,
+      "missed_mistakes": 2,
+      "false_alarms": 5,
+      "correct_recordings": 8,
+      "true_positives": 9,
+      "auroc": 0.5681818181818182,
+      "balanced_accuracy_ci95": [
+       0.3928113553113553,
+       0.8154761904761905
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.6428571428571429,
+        "recall": 0.8181818181818182,
+        "f1": 0.72,
+        "balanced_accuracy": 0.5965909090909092,
+        "missed_mistakes": 2,
+        "false_alarms": 5,
+        "correct_recordings": 8,
+        "true_positives": 9
+       }
+      },
+      "predictions": [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-base": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.75,
+      "recall": 0.5454545454545454,
+      "f1": 0.631578947368421,
+      "balanced_accuracy": 0.6477272727272727,
+      "missed_mistakes": 5,
+      "false_alarms": 2,
+      "correct_recordings": 8,
+      "true_positives": 6,
+      "auroc": 0.6250000000000001,
+      "balanced_accuracy_ci95": [
+       0.4277777777777778,
+       0.8501785714285712
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.75,
+        "recall": 0.5454545454545454,
+        "f1": 0.631578947368421,
+        "balanced_accuracy": 0.6477272727272727,
+        "missed_mistakes": 5,
+        "false_alarms": 2,
+        "correct_recordings": 8,
+        "true_positives": 6
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     "pooled/siglip-base": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6363636363636364,
+      "recall": 0.6363636363636364,
+      "f1": 0.6363636363636364,
+      "balanced_accuracy": 0.5681818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 4,
+      "correct_recordings": 8,
+      "true_positives": 7,
+      "auroc": 0.5909090909090909,
+      "balanced_accuracy_ci95": [
+       0.3330965909090909,
+       0.7948717948717949
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.6363636363636364,
+        "recall": 0.6363636363636364,
+        "f1": 0.6363636363636364,
+        "balanced_accuracy": 0.5681818181818181,
+        "missed_mistakes": 4,
+        "false_alarms": 4,
+        "correct_recordings": 8,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "first2s/siglip-base": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5625,
+      "recall": 0.8181818181818182,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.4715909090909091,
+      "missed_mistakes": 2,
+      "false_alarms": 7,
+      "correct_recordings": 8,
+      "true_positives": 9,
+      "auroc": 0.625,
+      "balanced_accuracy_ci95": [
+       0.3125,
+       0.65
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.5625,
+        "recall": 0.8181818181818182,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.4715909090909091,
+        "missed_mistakes": 2,
+        "false_alarms": 7,
+        "correct_recordings": 8,
+        "true_positives": 9
+       }
+      },
+      "predictions": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/siglip-base": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.7,
+      "recall": 0.6363636363636364,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.6306818181818181,
+      "missed_mistakes": 4,
+      "false_alarms": 3,
+      "correct_recordings": 8,
+      "true_positives": 7,
+      "auroc": 0.5568181818181819,
+      "balanced_accuracy_ci95": [
+       0.39285714285714285,
+       0.8465909090909092
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.7,
+        "recall": 0.6363636363636364,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.6306818181818181,
+        "missed_mistakes": 4,
+        "false_alarms": 3,
+        "correct_recordings": 8,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "pooled/dinov2-small": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5555555555555556,
+      "recall": 0.9090909090909091,
+      "f1": 0.6896551724137931,
+      "balanced_accuracy": 0.45454545454545453,
+      "missed_mistakes": 1,
+      "false_alarms": 8,
+      "correct_recordings": 8,
+      "true_positives": 10,
+      "auroc": 0.6818181818181818,
+      "balanced_accuracy_ci95": [
+       0.35714285714285715,
+       0.5
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.5555555555555556,
+        "recall": 0.9090909090909091,
+        "f1": 0.6896551724137931,
+        "balanced_accuracy": 0.45454545454545453,
+        "missed_mistakes": 1,
+        "false_alarms": 8,
+        "correct_recordings": 8,
+        "true_positives": 10
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "first2s/dinov2-small": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.6153846153846154,
+      "recall": 0.7272727272727273,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.5511363636363636,
+      "missed_mistakes": 3,
+      "false_alarms": 5,
+      "correct_recordings": 8,
+      "true_positives": 8,
+      "auroc": 0.5568181818181818,
+      "balanced_accuracy_ci95": [
+       0.30945616883116883,
+       0.7564102564102564
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.6153846153846154,
+        "recall": 0.7272727272727273,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.5511363636363636,
+        "missed_mistakes": 3,
+        "false_alarms": 5,
+        "correct_recordings": 8,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-small": {
+      "n": 19,
+      "mistakes": 11,
+      "precision": 0.5714285714285714,
+      "recall": 0.7272727272727273,
+      "f1": 0.64,
+      "balanced_accuracy": 0.48863636363636365,
+      "missed_mistakes": 3,
+      "false_alarms": 6,
+      "correct_recordings": 8,
+      "true_positives": 8,
+      "auroc": 0.5227272727272727,
+      "balanced_accuracy_ci95": [
+       0.2857142857142857,
+       0.7115384615384616
+      ],
+      "per_task": {
+       "battery": {
+        "n": 19,
+        "mistakes": 11,
+        "precision": 0.5714285714285714,
+        "recall": 0.7272727272727273,
+        "f1": 0.64,
+        "balanced_accuracy": 0.48863636363636365,
+        "missed_mistakes": 3,
+        "false_alarms": 6,
+        "correct_recordings": 8,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    "clip_ids": [
+     "c796568fe0d12f",
+     "9bbd54fe55d2cb",
+     "d1ec3320397b21",
+     "f226480ea13477",
+     "e50870b35f3fbf",
+     "909167520128f2",
+     "d4d2c38c14a6c0",
+     "7c7daffa952e08",
+     "6de90a06336c70",
+     "f84b23fec90a81",
+     "fa656fab6436a9",
+     "cce8de5135f216",
+     "ca23d1381be674",
+     "c2a4b92920236c",
+     "94d1d0cf81a97a",
+     "46388f50c7e7fa",
+     "7f110ce53d12d3",
+     "327468a74e8dda",
+     "ed54013d0cab46"
+    ],
+    "truth": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "packaging": {
+    "selected": "pooled/siglip-base",
+    "results": {
+     "majority": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 6,
+      "correct_recordings": 6,
+      "true_positives": 8,
+      "auroc": null,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "f1": 0.7272727272727273,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 6,
+        "correct_recordings": 6,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "duration": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1": 0.625,
+      "balanced_accuracy": 0.5625,
+      "missed_mistakes": 3,
+      "false_alarms": 3,
+      "correct_recordings": 6,
+      "true_positives": 5,
+      "auroc": 0.5833333333333334,
+      "balanced_accuracy_ci95": [
+       0.26666666666666666,
+       0.8126420454545453
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.625,
+        "recall": 0.625,
+        "f1": 0.625,
+        "balanced_accuracy": 0.5625,
+        "missed_mistakes": 3,
+        "false_alarms": 3,
+        "correct_recordings": 6,
+        "true_positives": 5
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     "pooled/dinov2-base": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1": 0.625,
+      "balanced_accuracy": 0.5625,
+      "missed_mistakes": 3,
+      "false_alarms": 3,
+      "correct_recordings": 6,
+      "true_positives": 5,
+      "auroc": 0.6458333333333334,
+      "balanced_accuracy_ci95": [
+       0.2727272727272727,
+       0.8336111111111107
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.625,
+        "recall": 0.625,
+        "f1": 0.625,
+        "balanced_accuracy": 0.5625,
+        "missed_mistakes": 3,
+        "false_alarms": 3,
+        "correct_recordings": 6,
+        "true_positives": 5
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     "first2s/dinov2-base": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7,
+      "balanced_accuracy": 0.5208333333333334,
+      "missed_mistakes": 1,
+      "false_alarms": 5,
+      "correct_recordings": 6,
+      "true_positives": 7,
+      "auroc": 0.5416666666666666,
+      "balanced_accuracy_ci95": [
+       0.3333333333333333,
+       0.7142857142857142
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.5833333333333334,
+        "recall": 0.875,
+        "f1": 0.7,
+        "balanced_accuracy": 0.5208333333333334,
+        "missed_mistakes": 1,
+        "false_alarms": 5,
+        "correct_recordings": 6,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-base": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "balanced_accuracy": 0.6666666666666666,
+      "missed_mistakes": 0,
+      "false_alarms": 4,
+      "correct_recordings": 6,
+      "true_positives": 8,
+      "auroc": 0.9166666666666667,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.875
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "balanced_accuracy": 0.6666666666666666,
+        "missed_mistakes": 0,
+        "false_alarms": 4,
+        "correct_recordings": 6,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "pooled/siglip-base": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 6,
+      "true_positives": 0,
+      "auroc": 0.7708333333333333,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 8,
+        "false_alarms": 0,
+        "correct_recordings": 6,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/siglip-base": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.5833333333333334,
+      "recall": 0.875,
+      "f1": 0.7,
+      "balanced_accuracy": 0.5208333333333334,
+      "missed_mistakes": 1,
+      "false_alarms": 5,
+      "correct_recordings": 6,
+      "true_positives": 7,
+      "auroc": 0.47916666666666663,
+      "balanced_accuracy_ci95": [
+       0.3333333333333333,
+       0.7142857142857142
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.5833333333333334,
+        "recall": 0.875,
+        "f1": 0.7,
+        "balanced_accuracy": 0.5208333333333334,
+        "missed_mistakes": 1,
+        "false_alarms": 5,
+        "correct_recordings": 6,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/siglip-base": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.7272727272727273,
+      "recall": 1.0,
+      "f1": 0.8421052631578947,
+      "balanced_accuracy": 0.75,
+      "missed_mistakes": 0,
+      "false_alarms": 3,
+      "correct_recordings": 6,
+      "true_positives": 8,
+      "auroc": 0.7083333333333334,
+      "balanced_accuracy_ci95": [
+       0.5,
+       1.0
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.7272727272727273,
+        "recall": 1.0,
+        "f1": 0.8421052631578947,
+        "balanced_accuracy": 0.75,
+        "missed_mistakes": 0,
+        "false_alarms": 3,
+        "correct_recordings": 6,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "pooled/dinov2-small": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 6,
+      "true_positives": 0,
+      "auroc": 0.5833333333333334,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 8,
+        "false_alarms": 0,
+        "correct_recordings": 6,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/dinov2-small": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": 0.6363636363636364,
+      "recall": 0.875,
+      "f1": 0.7368421052631579,
+      "balanced_accuracy": 0.6041666666666666,
+      "missed_mistakes": 1,
+      "false_alarms": 4,
+      "correct_recordings": 6,
+      "true_positives": 7,
+      "auroc": 0.5833333333333333,
+      "balanced_accuracy_ci95": [
+       0.38861111111111113,
+       0.8444444444444444
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": 0.6363636363636364,
+        "recall": 0.875,
+        "f1": 0.7368421052631579,
+        "balanced_accuracy": 0.6041666666666666,
+        "missed_mistakes": 1,
+        "false_alarms": 4,
+        "correct_recordings": 6,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-small": {
+      "n": 14,
+      "mistakes": 8,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 6,
+      "true_positives": 0,
+      "auroc": 0.8333333333333334,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "packaging": {
+        "n": 14,
+        "mistakes": 8,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 8,
+        "false_alarms": 0,
+        "correct_recordings": 6,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "clip_ids": [
+     "bc66a2640b7531",
+     "7053ebc43bc429",
+     "b67e459bc653ba",
+     "df853600bf94f3",
+     "46409e2d4b4dc4",
+     "79c9f2c617c124",
+     "8f8c6a53b0a9d0",
+     "7136a675b6c4b1",
+     "c133f415c1e4a4",
+     "0e3d0251f05027",
+     "101b24c00f5c1a",
+     "6e9914a77bf8b5",
+     "e801507da672bb",
+     "b4d9604a802d6c"
+    ],
+    "truth": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "camera_mount": {
+    "selected": "pooled/siglip-base",
+    "results": {
+     "majority": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.7058823529411765,
+      "recall": 1.0,
+      "f1": 0.8275862068965517,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 5,
+      "correct_recordings": 5,
+      "true_positives": 12,
+      "auroc": null,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.7058823529411765,
+        "recall": 1.0,
+        "f1": 0.8275862068965517,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 5,
+        "correct_recordings": 5,
+        "true_positives": 12
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "duration": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 12,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 0,
+      "auroc": 0.7666666666666667,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 12,
+        "false_alarms": 0,
+        "correct_recordings": 5,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pooled/dinov2-base": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 12,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 0,
+      "auroc": 0.39999999999999997,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 12,
+        "false_alarms": 0,
+        "correct_recordings": 5,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "first2s/dinov2-base": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.5714285714285714,
+      "recall": 0.3333333333333333,
+      "f1": 0.42105263157894735,
+      "balanced_accuracy": 0.3666666666666667,
+      "missed_mistakes": 8,
+      "false_alarms": 3,
+      "correct_recordings": 5,
+      "true_positives": 4,
+      "auroc": 0.2833333333333333,
+      "balanced_accuracy_ci95": [
+       0.11538461538461539,
+       0.6666666666666666
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.5714285714285714,
+        "recall": 0.3333333333333333,
+        "f1": 0.42105263157894735,
+        "balanced_accuracy": 0.3666666666666667,
+        "missed_mistakes": 8,
+        "false_alarms": 3,
+        "correct_recordings": 5,
+        "true_positives": 4
+       }
+      },
+      "predictions": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     "gru/dinov2-base": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 12,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 0,
+      "auroc": 0.44999999999999996,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 12,
+        "false_alarms": 0,
+        "correct_recordings": 5,
+        "true_positives": 0
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pooled/siglip-base": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.7777777777777778,
+      "recall": 0.5833333333333334,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.5916666666666667,
+      "missed_mistakes": 5,
+      "false_alarms": 2,
+      "correct_recordings": 5,
+      "true_positives": 7,
+      "auroc": 0.5333333333333334,
+      "balanced_accuracy_ci95": [
+       0.3,
+       0.8333333333333333
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.7777777777777778,
+        "recall": 0.5833333333333334,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.5916666666666667,
+        "missed_mistakes": 5,
+        "false_alarms": 2,
+        "correct_recordings": 5,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     "first2s/siglip-base": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.6363636363636364,
+      "recall": 0.5833333333333334,
+      "f1": 0.6086956521739131,
+      "balanced_accuracy": 0.3916666666666667,
+      "missed_mistakes": 5,
+      "false_alarms": 4,
+      "correct_recordings": 5,
+      "true_positives": 7,
+      "auroc": 0.26666666666666666,
+      "balanced_accuracy_ci95": [
+       0.1875,
+       0.65
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.6363636363636364,
+        "recall": 0.5833333333333334,
+        "f1": 0.6086956521739131,
+        "balanced_accuracy": 0.3916666666666667,
+        "missed_mistakes": 5,
+        "false_alarms": 4,
+        "correct_recordings": 5,
+        "true_positives": 7
+       }
+      },
+      "predictions": [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/siglip-base": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "balanced_accuracy": 0.6666666666666666,
+      "missed_mistakes": 8,
+      "false_alarms": 0,
+      "correct_recordings": 5,
+      "true_positives": 4,
+      "auroc": 0.55,
+      "balanced_accuracy_ci95": [
+       0.5384615384615384,
+       0.8
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "balanced_accuracy": 0.6666666666666666,
+        "missed_mistakes": 8,
+        "false_alarms": 0,
+        "correct_recordings": 5,
+        "true_positives": 4
+       }
+      },
+      "predictions": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     "pooled/dinov2-small": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.7058823529411765,
+      "recall": 1.0,
+      "f1": 0.8275862068965517,
+      "balanced_accuracy": 0.5,
+      "missed_mistakes": 0,
+      "false_alarms": 5,
+      "correct_recordings": 5,
+      "true_positives": 12,
+      "auroc": 0.3833333333333333,
+      "balanced_accuracy_ci95": [
+       0.5,
+       0.5
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.7058823529411765,
+        "recall": 1.0,
+        "f1": 0.8275862068965517,
+        "balanced_accuracy": 0.5,
+        "missed_mistakes": 0,
+        "false_alarms": 5,
+        "correct_recordings": 5,
+        "true_positives": 12
+       }
+      },
+      "predictions": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "first2s/dinov2-small": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.43333333333333335,
+      "missed_mistakes": 4,
+      "false_alarms": 4,
+      "correct_recordings": 5,
+      "true_positives": 8,
+      "auroc": 0.29999999999999993,
+      "balanced_accuracy_ci95": [
+       0.23076923076923078,
+       0.6904761904761905
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "balanced_accuracy": 0.43333333333333335,
+        "missed_mistakes": 4,
+        "false_alarms": 4,
+        "correct_recordings": 5,
+        "true_positives": 8
+       }
+      },
+      "predictions": [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     "gru/dinov2-small": {
+      "n": 17,
+      "mistakes": 12,
+      "precision": 0.75,
+      "recall": 0.25,
+      "f1": 0.375,
+      "balanced_accuracy": 0.525,
+      "missed_mistakes": 9,
+      "false_alarms": 1,
+      "correct_recordings": 5,
+      "true_positives": 3,
+      "auroc": 0.44999999999999996,
+      "balanced_accuracy_ci95": [
+       0.2833333333333333,
+       0.7222222222222222
+      ],
+      "per_task": {
+       "camera_mount": {
+        "n": 17,
+        "mistakes": 12,
+        "precision": 0.75,
+        "recall": 0.25,
+        "f1": 0.375,
+        "balanced_accuracy": 0.525,
+        "missed_mistakes": 9,
+        "false_alarms": 1,
+        "correct_recordings": 5,
+        "true_positives": 3
+       }
+      },
+      "predictions": [
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "clip_ids": [
+     "c9c60b20543722",
+     "4e7f4064907db0",
+     "92e0c4015a92fb",
+     "e2050da00955f3",
+     "763ae769d01e66",
+     "0386893c54e37a",
+     "e90eb39ac853da",
+     "511c477621f9ef",
+     "7cff2fe23c48fd",
+     "d20d26a4b57bf7",
+     "268b54dd9bd4d7",
+     "811735bbddeca7",
+     "4928cb86a6f923",
+     "50dba9b6cbe30a",
+     "a6e64984732590",
+     "2507fb22b53464",
+     "280a6c5d37dbf8"
+    ],
+    "truth": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "all_folds": {
+   "majority": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6708860759493671,
+    "recall": 1.0,
+    "f1": 0.803030303030303,
+    "balanced_accuracy": 0.5,
+    "missed_mistakes": 0,
+    "false_alarms": 26,
+    "correct_recordings": 26,
+    "true_positives": 53
+   },
+   "duration": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.6585365853658537,
+    "recall": 0.5094339622641509,
+    "f1": 0.574468085106383,
+    "balanced_accuracy": 0.48548621190130625,
+    "missed_mistakes": 26,
+    "false_alarms": 14,
+    "correct_recordings": 26,
+    "true_positives": 27
+   },
+   "selected": {
+    "n": 79,
+    "mistakes": 53,
+    "precision": 0.7,
+    "recall": 0.2641509433962264,
+    "f1": 0.3835616438356164,
+    "balanced_accuracy": 0.5166908563134979,
+    "missed_mistakes": 39,
+    "false_alarms": 6,
+    "correct_recordings": 26,
+    "true_positives": 14
+   }
+  }
+ }
+}

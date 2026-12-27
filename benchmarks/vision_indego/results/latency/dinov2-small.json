@@ -1,0 +1,15 @@
+{
+ "encoder": "dinov2-small",
+ "frames": 300,
+ "total_p50_ms": 4.84,
+ "total_p95_ms": 5.29,
+ "action_head_p50_ms": 0.29,
+ "decode_ms_per_video_frame": 0.69,
+ "peak_vram_allocated_mib": 63,
+ "vram_reserved_mib": 80,
+ "process_ram_mib": 1528,
+ "batch_frames_per_s": {
+  "dinov2-small_test": 1053,
+  "dinov2-small_train_validation": 1243
+ }
+}
