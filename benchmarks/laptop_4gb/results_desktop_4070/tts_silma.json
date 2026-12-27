@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "experiment": "tts",
+    "texts": {
+      "ar": [
+        "العجلة مقلوبة. اقلبها ثم ثبتها.",
+        "قرب الكاميرا لأرى المحور بوضوح.",
+        "ثبت المشبك الأزرق على العجلة اليمنى.",
+        "هذا المسمار في المكان الخطأ. انقله إلى الفتحة الثانية.",
+        "يدك تغطي القطعة. أبعدها قليلا حتى أتحقق.",
+        "ممتاز، الخطوة صحيحة. ننتقل إلى الخطوة التالية."
+      ],
+      "en": [
+        "The wheel is backward. Turn it around and secure it.",
+        "Move the camera closer so I can see the axle clearly.",
+        "Attach the blue clip to the right wheel.",
+        "This screw is in the wrong place. Move it to the second hole.",
+        "Your hand is covering the part. Move it aside so I can check.",
+        "Great, that step is correct. Moving on to the next step."
+      ]
+    },
+    "ref_text": "ويدقق النظر في القرآن الكريم وسائر الكتب السماوية ويتبع مسالك الرسل العظام عليهم الصلاة والسلام.",
+    "note": "Matching texts and repetition protocol as tts/experiment.py (Piper), but Piper runs on CPU.",
+    "env": {
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "numpy": "1.26.4",
+      "git_commit": "ab1f643286bcf6f93488a9f43fc74531866734f5",
+      "timestamp": "2026-12-26T01:20:47",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.57.6",
+      "sklearn": "1.10.0",
+      "onnxruntime": "1.22.1",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 4070",
+      "vram_total_mib": 12281,
+      "driver": "610.88"
+    }
+  },
+  "rows": [
+    {
+      "model_key": "silma",
+      "model_id": "silma-ai/silma-tts",
+      "revision": "226dd7a65cadf51f9a6dbe3953fc89003b3844d5",
+      "license": "Apache-2.0 weights / MIT code",
+      "lang": "ar",
+      "engine": "silma-tts 1.0.5",
+      "precision": "float16 (DiT) + vocos",
+      "device": "cuda",
+      "texts": 6,
+      "reps": 3,
+      "n": 18,
+      "median_ms": 412.79190000022936,
+      "p95_ms": 468.613809999988,
+      "first_audio_median_ms": 412.79190000022936,
+      "first_audio_note": "not streaming: equals full generation time",
+      "audio_s": 79.26,
+      "RTF": 0.09486901798259957,
+      "nfe_step": 16,
+      "seed": 42,
+      "sample_rate": 24000,
+      "load_s": 1.27,
+      "reference_audio": "silma-ref-voice-commercial.wav (Arabic speaker; English is cross-lingual)",
+      "deviations": "NeMo normalization stubbed (no pynini on Windows); normalize_numbers=False; reference limit raised from 8.05 s to 8.5 s",
+      "pronunciation_rating": "PENDING (no listeners)",
+      "intelligibility_rating": "PENDING (no listeners)",
+      "peak_alloc_MiB": 444.01953125
+    },
+    {
+      "model_key": "silma",
+      "model_id": "silma-ai/silma-tts",
+      "revision": "226dd7a65cadf51f9a6dbe3953fc89003b3844d5",
+      "license": "Apache-2.0 weights / MIT code",
+      "lang": "en",
+      "engine": "silma-tts 1.0.5",
+      "precision": "float16 (DiT) + vocos",
+      "device": "cuda",
+      "texts": 6,
+      "reps": 3,
+      "n": 18,
+      "median_ms": 372.53729999974894,
+      "p95_ms": 400.78626499998785,
+      "first_audio_median_ms": 372.53729999974894,
+      "first_audio_note": "not streaming: equals full generation time",
+      "audio_s": 64.15,
+      "RTF": 0.10452051663789845,
+      "nfe_step": 16,
+      "seed": 42,
+      "sample_rate": 24000,
+      "load_s": 1.27,
+      "reference_audio": "silma-ref-voice-commercial.wav (Arabic speaker; English is cross-lingual)",
+      "deviations": "NeMo normalization stubbed (no pynini on Windows); normalize_numbers=False; reference limit raised from 8.05 s to 8.5 s",
+      "pronunciation_rating": "PENDING (no listeners)",
+      "intelligibility_rating": "PENDING (no listeners)",
+      "peak_alloc_MiB": 444.01953125
+    }
+  ]
+}

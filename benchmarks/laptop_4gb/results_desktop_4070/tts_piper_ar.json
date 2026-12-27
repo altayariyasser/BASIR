@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "experiment": "tts",
+    "texts": [
+      "العجلة مقلوبة. اقلبها ثم ثبتها.",
+      "قرب الكاميرا لأرى المحور بوضوح.",
+      "ثبت المشبك الأزرق على العجلة اليمنى.",
+      "هذا المسمار في المكان الخطأ. انقله إلى الفتحة الثانية.",
+      "يدك تغطي القطعة. أبعدها قليلا حتى أتحقق.",
+      "ممتاز، الخطوة صحيحة. ننتقل إلى الخطوة التالية."
+    ],
+    "synthesis": "noise_scale=0, noise_w_scale=0",
+    "first_audio": "time until the first sentence chunk is returned by the streaming generator",
+    "env": {
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "numpy": "2.5.4",
+      "git_commit": "ab1f643286bcf6f93488a9f43fc74531866734f5",
+      "timestamp": "2026-12-26T01:03:39",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.57.6",
+      "timm": "1.0.32",
+      "sklearn": "1.7.2",
+      "onnxruntime": "1.32.0",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 4070",
+      "vram_total_mib": 12281,
+      "driver": "610.88"
+    }
+  },
+  "rows": [
+    {
+      "model_key": "ar",
+      "model_id": "rhasspy/piper-voices ar_JO-clartts-medium",
+      "revision": "6f75de497640247e030d7607ac2a5fe335b6f8e9",
+      "license": "voice trained on ClArTTS (CC-BY-4.0, attribution required)",
+      "engine": "piper-tts",
+      "precision": "fp32 ONNX",
+      "device": "CPU (onnxruntime CPUExecutionProvider)",
+      "texts": 6,
+      "reps": 5,
+      "n": 30,
+      "median_ms": 81.58825000055003,
+      "p95_ms": 96.3133499999003,
+      "first_audio_n": 30,
+      "first_audio_median_ms": 50.3465500000857,
+      "first_audio_p95_ms": 60.16168500027561,
+      "audio_s": 103.62,
+      "RTF": 0.022573511856603466,
+      "use_tashkeel": true,
+      "load_s": 0.27,
+      "sample_rate": 22050,
+      "pronunciation_rating": "PENDING (no listeners)",
+      "intelligibility_rating": "PENDING (no listeners)"
+    }
+  ]
+}

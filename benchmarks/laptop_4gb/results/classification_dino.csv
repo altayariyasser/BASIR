@@ -1,0 +1,11 @@
+encoder,head,acceptance,tau,test_clips,test_frames,accuracy,macro_f1,incorrect_recall,missing_recall,obscured_recall,open_frames,false_completion_frames,false_completion_rate,open_attempts,false_completion_attempts,attempt_false_completion_rate,mistakes,mistakes_missed,detect_delay_frames_mean,detect_delay_frames_max,detect_delay_s_at_10fps_mean,head_n,head_median_ms,head_p95_ms,head_device,causal
+dino,single_frame_logreg,argmax,,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,0.06059999577701092,0.10683999862521883,CPU (4 threads),True
+dino,single_frame_logreg,val_gate,0.5,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,0.06059999577701092,0.10683999862521883,CPU (4 threads),True
+dino,recent_vote,argmax,,24,193,0.8031088082901554,0.7461124593074874,0.7833333333333333,1.0,0.4117647058823529,131,0,0.0,24,0,0.0,17,0,0.7647058823529411,1,0.07647058823529411,193,0.05329999839887023,0.05965998861938714,CPU (4 threads),True
+dino,recent_vote,val_gate,0.5,24,193,0.8031088082901554,0.7461124593074874,0.7833333333333333,1.0,0.4117647058823529,131,0,0.0,24,0,0.0,17,0,0.7647058823529411,1,0.07647058823529411,193,0.05329999839887023,0.05965998861938714,CPU (4 threads),True
+dino,random_forest,argmax,,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,6.4560999744571745,11.36432002531364,CPU (4 threads),True
+dino,random_forest,val_gate,0.694,24,193,0.9740932642487047,0.9794957983193278,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,6.4560999744571745,11.36432002531364,CPU (4 threads),True
+dino,mlp,argmax,,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,0.0570000265724957,0.0721400254406035,CPU (4 threads),True
+dino,mlp,val_gate,0.5,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,0.0570000265724957,0.0721400254406035,CPU (4 threads),True
+dino,gru,argmax,,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,0.20210002548992634,0.42409999296069095,CPU (4 threads),True
+dino,gru,val_gate,0.5,24,193,1.0,1.0,1.0,1.0,1.0,131,0,0.0,24,0,0.0,17,0,0.0,0,0.0,193,0.20210002548992634,0.42409999296069095,CPU (4 threads),True

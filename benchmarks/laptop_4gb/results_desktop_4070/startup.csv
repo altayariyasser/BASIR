@@ -1,0 +1,11 @@
+phase,ms
+import_numpy,77.3
+import_torch,1260.9
+cuda_context,136.5
+import_transformers,1183.8
+import_timm,3550.5
+read_whisper_small_967MB_cold_or_os_cached,211.2
+build_whisper_small_cpu,3098.6
+to_cuda,248.1
+first_generate,594.4
+second_generate,175.7
