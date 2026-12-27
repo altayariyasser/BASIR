@@ -1,0 +1,15 @@
+{
+ "note": "Fixed before any test clip is scored. Choices use validation only.",
+ "encoders": ["dinov2-base", "siglip-base", "dinov2-small"],
+ "actions": {
+  "selection_metric": "macro F1 over 29 classes on validation timestamps with one label",
+  "linear": {"l2": [0.0001, 0.001, 0.01, 0.1], "class_weights": [false, true]},
+  "smoothing_seconds": [0, 1, 2, 5],
+  "gru": {"hidden": [128, 256], "epochs": 30, "learning_rate": 0.001, "weight_decay": 0.01, "dropout": 0.5, "input_noise": 0.1, "seeds": [0, 1, 2]}
+ },
+ "mistakes": {
+  "selection_metric": "AUROC on validation recordings, then the threshold with the best balanced accuracy on validation",
+  "pooled": {"l2": [0.001, 0.01, 0.1, 1.0]},
+  "gru": {"hidden": [32], "epochs": [5, 10, 20, 40], "learning_rate": 0.001, "weight_decay": 0.05, "dropout": 0.5, "input_noise": 0.1, "seeds": [0, 1, 2], "rate_hz": 1}
+ }
+}

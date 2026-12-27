@@ -1,0 +1,182 @@
+{
+ "clips": 250,
+ "splits": {
+  "train": 127,
+  "test": 79,
+  "validation": 44
+ },
+ "participants": {
+  "train": [
+   "u01",
+   "u14",
+   "u16"
+  ],
+  "validation": [
+   "u15",
+   "u18"
+  ],
+  "test": [
+   "u02",
+   "u17"
+  ]
+ },
+ "hashes_verified": 250,
+ "timestamps": {
+  "test/gap": 9803,
+  "test/overlap": 4,
+  "test/single": 31288,
+  "train/gap": 17913,
+  "train/overlap": 3,
+  "train/single": 54269,
+  "validation/gap": 3406,
+  "validation/overlap": 1,
+  "validation/single": 10432
+ },
+ "classes": 29,
+ "classes_missing_in_train": [],
+ "fewest_training_timestamps": 290,
+ "folds_clips_and_mistakes": {
+  "pc_assembly": {
+   "train": [
+    101,
+    61
+   ],
+   "validation": [
+    38,
+    26
+   ],
+   "test": [
+    14,
+    11
+   ]
+  },
+  "workstation": {
+   "train": [
+    95,
+    58
+   ],
+   "validation": [
+    26,
+    16
+   ],
+   "test": [
+    15,
+    11
+   ]
+  },
+  "battery": {
+   "train": [
+    102,
+    61
+   ],
+   "validation": [
+    38,
+    25
+   ],
+   "test": [
+    19,
+    11
+   ]
+  },
+  "packaging": {
+   "train": [
+    104,
+    65
+   ],
+   "validation": [
+    36,
+    24
+   ],
+   "test": [
+    14,
+    8
+   ]
+  },
+  "camera_mount": {
+   "train": [
+    106,
+    67
+   ],
+   "validation": [
+    38,
+    25
+   ],
+   "test": [
+    17,
+    12
+   ]
+  }
+ },
+ "training_shortcuts": {
+  "pc_assembly": {
+   "median_duration_correct": 175.2,
+   "median_duration_mistake": 135.0,
+   "participant_room": {
+    "u01/r07": 12,
+    "u14/r03": 8,
+    "u16/r03": 6
+   },
+   "mistakes_by_participant": {
+    "u01": "9/12",
+    "u14": "5/8",
+    "u16": "3/6"
+   }
+  },
+  "workstation": {
+   "median_duration_correct": 89.2,
+   "median_duration_mistake": 83.3,
+   "participant_room": {
+    "u01/r07": 17,
+    "u14/r04": 9,
+    "u16/r03": 6
+   },
+   "mistakes_by_participant": {
+    "u01": "9/17",
+    "u14": "5/9",
+    "u16": "6/6"
+   }
+  },
+  "battery": {
+   "median_duration_correct": 38.0,
+   "median_duration_mistake": 42.1,
+   "participant_room": {
+    "u01/r02": 10,
+    "u14/r03": 9,
+    "u16/r04": 6
+   },
+   "mistakes_by_participant": {
+    "u01": "5/10",
+    "u14": "9/9",
+    "u16": "3/6"
+   }
+  },
+  "packaging": {
+   "median_duration_correct": 68.7,
+   "median_duration_mistake": 64.8,
+   "participant_room": {
+    "u01/r01": 8,
+    "u14/r04": 9,
+    "u16/r04": 6
+   },
+   "mistakes_by_participant": {
+    "u01": "4/8",
+    "u14": "6/9",
+    "u16": "3/6"
+   }
+  },
+  "camera_mount": {
+   "median_duration_correct": 230.8,
+   "median_duration_mistake": 196.9,
+   "participant_room": {
+    "u01/r01": 9,
+    "u14/r04": 7,
+    "u16/r04": 5
+   },
+   "mistakes_by_participant": {
+    "u01": "5/9",
+    "u14": "4/7",
+    "u16": "2/5"
+   }
+  }
+ }
+}

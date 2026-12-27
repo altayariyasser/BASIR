@@ -1,0 +1,15 @@
+{
+ "encoder": "siglip-base",
+ "model": "google/siglip-base-patch16-224",
+ "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+ "weights_sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+ "feature_size": 1536,
+ "splits": "train,validation",
+ "clips": 171,
+ "frames": 86024,
+ "seconds": 104.9,
+ "frames_per_s": 820,
+ "gpu_frames_per_s": 868,
+ "peak_vram_mib": 773,
+ "oldest_frame_used_ms": 0
+}
