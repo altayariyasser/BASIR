@@ -1,0 +1,55 @@
+clip_id,person,session,split,setup,scenario,recording_instruction,recorded,reviewed
+P01_S01_T01,P01,S01,train,stand_daylight,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P01_S01_T02,P01,S01,train,stand_daylight,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P01_S01_T03,P01,S01,train,stand_daylight,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P01_S01_T04,P01,S01,train,stand_daylight,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P01_S01_T05,P01,S01,train,stand_daylight,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P01_S01_T06,P01,S01,train,stand_daylight,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P01_S02_T01,P01,S02,train,stand_side_light,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P01_S02_T02,P01,S02,train,stand_side_light,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P01_S02_T03,P01,S02,train,stand_side_light,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P01_S02_T04,P01,S02,train,stand_side_light,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P01_S02_T05,P01,S02,train,stand_side_light,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P01_S02_T06,P01,S02,train,stand_side_light,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P01_S03_T01,P01,S03,validation,slightly_higher_camera,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P01_S03_T02,P01,S03,validation,slightly_higher_camera,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P01_S03_T03,P01,S03,validation,slightly_higher_camera,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P01_S03_T04,P01,S03,validation,slightly_higher_camera,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P01_S03_T05,P01,S03,validation,slightly_higher_camera,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P01_S03_T06,P01,S03,validation,slightly_higher_camera,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P02_S01_T01,P02,S01,train,stand_daylight,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P02_S01_T02,P02,S01,train,stand_daylight,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P02_S01_T03,P02,S01,train,stand_daylight,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P02_S01_T04,P02,S01,train,stand_daylight,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P02_S01_T05,P02,S01,train,stand_daylight,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P02_S01_T06,P02,S01,train,stand_daylight,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P02_S02_T01,P02,S02,train,stand_side_light,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P02_S02_T02,P02,S02,train,stand_side_light,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P02_S02_T03,P02,S02,train,stand_side_light,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P02_S02_T04,P02,S02,train,stand_side_light,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P02_S02_T05,P02,S02,train,stand_side_light,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P02_S02_T06,P02,S02,train,stand_side_light,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P02_S03_T01,P02,S03,validation,slightly_higher_camera,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P02_S03_T02,P02,S03,validation,slightly_higher_camera,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P02_S03_T03,P02,S03,validation,slightly_higher_camera,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P02_S03_T04,P02,S03,validation,slightly_higher_camera,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P02_S03_T05,P02,S03,validation,slightly_higher_camera,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P02_S03_T06,P02,S03,validation,slightly_higher_camera,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P03_S01_T01,P03,S01,test,stand_daylight,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P03_S01_T02,P03,S01,test,stand_daylight,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P03_S01_T03,P03,S01,test,stand_daylight,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P03_S01_T04,P03,S01,test,stand_daylight,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P03_S01_T05,P03,S01,test,stand_daylight,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P03_S01_T06,P03,S01,test,stand_daylight,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P03_S02_T01,P03,S02,test,stand_side_light,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P03_S02_T02,P03,S02,test,stand_side_light,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P03_S02_T03,P03,S02,test,stand_side_light,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P03_S02_T04,P03,S02,test,stand_side_light,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P03_S02_T05,P03,S02,test,stand_side_light,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no
+P03_S02_T06,P03,S02,test,stand_side_light,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P03_S03_T01,P03,S03,test,slightly_higher_camera,clean,"Place front then rear correctly. Hold each result for two seconds.",no,no
+P03_S03_T02,P03,S03,test,slightly_higher_camera,working,"Move slowly over front then briefly cover it while placing correctly. Do not treat motion as an error.",no,no
+P03_S03_T03,P03,S03,test,slightly_higher_camera,blocked,"Cover front during inspection for two seconds. Reveal. Alternate correct and wrong under the hand.",no,no
+P03_S03_T04,P03,S03,test,slightly_higher_camera,skip,"Place rear first. Pause then add front. Record order separately from final appearance.",no,no
+P03_S03_T05,P03,S03,test,slightly_higher_camera,wrong_rear,"Place front correctly. Show blue at rear. Pause then flip to yellow.",no,no
+P03_S03_T06,P03,S03,test,slightly_higher_camera,wrong_front,"Show yellow at front. Pause then flip to blue and finish.",no,no

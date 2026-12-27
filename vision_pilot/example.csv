@@ -1,0 +1,7 @@
+clip_id,start_ms,end_ms,target,visible_state,activity,order_issue,expected_response,reviewer,notes
+DEMO_ONLY,0,1200,front,missing,idle,no,instruct,R1,Empty target is visible
+DEMO_ONLY,1200,2500,front,unclear,working,no,wait,R1,Hand is moving over target
+DEMO_ONLY,2500,4800,front,wrong,idle,no,correct,R1,Yellow face is visible
+DEMO_ONLY,4800,5700,front,unclear,fixing,no,wait,R1,Correction in progress
+DEMO_ONLY,5700,7900,front,correct,idle,no,confirm,R1,Blue face is visible
+DEMO_ONLY,7900,10500,rear,unclear,idle,no,request_view,R1,Rear target stays covered
