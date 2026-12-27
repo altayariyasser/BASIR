@@ -1,0 +1,4 @@
+-r requirements.txt
+# CUDA 12 libraries for speech recognition on an NVIDIA card (about 1.2 GB). Not needed if BASIR_CUDA_DIR points to an existing copy.
+nvidia-cublas-cu12>=12.4,<13
+nvidia-cudnn-cu12>=9.1,<10

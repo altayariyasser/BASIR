@@ -4,14 +4,14 @@ from difflib import SequenceMatcher
 
 PHRASES = {
     'check': {'en': ['done', 'am i done', 'i am done', "i'm done", 'finished', 'i finished', 'check', 'check it', 'check again', 'check the wheel again', 'is it correct', 'is this right'],
-              'ar': ['خلصت', 'انا خلصت', 'هل خلصت', 'خلاص خلصت', 'انتهيت', 'تاكد', 'تاكد منها', 'افحص', 'افحص العجله مره اخري', 'شيك', 'شيك عليها', 'هل هي صحيحه', 'كذا صح', 'صح كذا']},
+              'ar': ['خلصت', 'أنا خلصت', 'هل خلصت', 'خلاص خلصت', 'انتهيت', 'تأكد', 'تأكد منها', 'افحص', 'افحص العجلة مرة أخرى', 'شيّك عليها', 'هل هي صحيحة', 'كذا صح', 'صح كذا']},
     'repeat': {'en': ['repeat', 'repeat that', 'repeat the instructions', 'say it again', 'again please', 'what is the next step', 'what is the step', "what's next", 'what should i do'],
-               'ar': ['اعد', 'اعد التعليمات', 'عيد', 'عيدها', 'كرر', 'مره ثانيه', 'وش الخطوه', 'وش الخطوه اللي بعدها', 'ما هي الخطوه التاليه', 'وش اسوي', 'وش اسوي الحين', 'ماذا افعل']},
+               'ar': ['أعد', 'أعد التعليمات', 'عيد التعليمات', 'عيدها', 'كرر التعليمات', 'مرة ثانية', 'وش الخطوة', 'وش الخطوة اللي بعدها', 'ما هي الخطوة التالية', 'وش أسوي', 'وش أسوي الحين', 'ماذا أفعل']},
     'help': {'en': ['help', 'help me', 'i need help', 'why', 'what is wrong', "what's wrong", 'i do not understand', "i don't understand"],
-             'ar': ['ساعدني', 'مساعده', 'ابغي مساعده', 'ليش', 'لماذا', 'وش الغلط', 'ما هو الخطا', 'ما فهمت', 'لم افهم']},
-    'supervisor': {'en': ['supervisor', 'call the supervisor', 'call supervisor'], 'ar': ['المشرف', 'ناد المشرف', 'ابغي المشرف', 'كلم المشرف']},
-    'pause': {'en': ['pause', 'stop', 'wait'], 'ar': ['توقف', 'وقف', 'انتظر', 'لحظه']},
-    'resume': {'en': ['continue', 'resume', 'go on'], 'ar': ['كمل', 'اكمل', 'استمر', 'نكمل']},
+             'ar': ['ساعدني', 'مساعدة', 'أبغى مساعدة', 'أحتاج مساعدة', 'ليش', 'لماذا', 'وش الغلط', 'ما هو الخطأ', 'ما فهمت', 'لم أفهم']},
+    'supervisor': {'en': ['supervisor', 'call the supervisor', 'call supervisor'], 'ar': ['المشرف', 'نادِ المشرف', 'أبغى المشرف', 'كلّم المشرف']},
+    'pause': {'en': ['pause', 'stop', 'wait'], 'ar': ['توقف', 'وقّف', 'انتظر', 'لحظة']},
+    'resume': {'en': ['continue', 'resume', 'go on'], 'ar': ['كمّل', 'أكمل', 'استمر', 'نكمل']},
 }
 
 

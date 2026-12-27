@@ -24,6 +24,12 @@ def pictures(front, rear, hand=None, dark=False):
     return _cache[k]
 
 
+USED = [('E', 'E'), ('B', 'E'), ('Y', 'E'), ('E', 'Y'), ('B', 'Y'), ('M', 'E'), ('Y', 'E', 'front'), ('B', 'E', 'front'), ('B', 'E', None, True)]
+
+
+def _draw(k): return pictures(*k)
+
+
 class FakeModel(BaseHTTPRequestHandler):
     mode = 'complete'
     def do_POST(self):
@@ -148,7 +154,9 @@ async def _(srv): return await spoken(srv, 'en', {'Repeat the instructions': 're
 @scenario('08 repeated mistakes', 'After three corrections the step is held for a supervisor, also when it is then right')
 async def _(srv):
     async with Trainee(srv) as t:
-        for _ in range(4): await t.show('Y', s=1.8); await t.show('Y', s=1.5, hand='front')
+        for i in range(1, 5):
+            assert await t.show('Y', s=6, until=lambda: t.state['steps'][0]['attempts'] == i), f"attempt {i} not counted: {t.state['steps'][0]}"
+            if i < 4: assert t.step(0) == 'CORRECTION_REQUIRED'; await t.show('Y', s=2.2, hand='front')
         assert t.step(0) == 'SUPERVISOR_REQUIRED'; await t.show('B', s=2.5); assert t.state['cur'] == 0; assert await t.act('redo') == 200; assert await t.show('B', s=4, until=lambda: t.state['cur'] == 1)
 @scenario('09 speech recognition fails', 'Says that it did not hear, and buttons keep working', 'broken')
 async def _(srv):
@@ -214,10 +222,17 @@ async def _(srv):
 async def main(only):
     fake = ThreadingHTTPServer(('127.0.0.1', 0), FakeModel); threading.Thread(target=fake.serve_forever, daemon=True).start(); tmp = Path(tempfile.mkdtemp(prefix='basir-eval-'))
     todo = {k: v for k, v in S.items() if not only or any(k.startswith(o) for o in only)}; kinds = {v[2] for v in todo.values()}; srv = {}
+    from concurrent.futures import ProcessPoolExecutor                       # drawing is slow; doing it during the scenarios would distort their timing
+    with ProcessPoolExecutor(4) as ex:
+        for k, v in zip(USED, ex.map(_draw, USED)): _cache[(*k, None, False)[:4] if len(k) == 2 else (*k, False)[:4]] = v
     if 'main' in kinds: srv['main'] = Server(tmp / 'main')
     if 'broken' in kinds: srv['broken'] = Server(tmp / 'broken', BASIR_REVIEWER='fake', BASIR_OLLAMA_URL=f'http://127.0.0.1:{fake.server_port}', BASIR_ASR='not-installed')
     if 'own' in kinds: srv['own'] = Server(tmp / 'own', BASIR_ASR='off')
-    lat, res, room = [], [], dict(main=asyncio.Semaphore(4), broken=asyncio.Semaphore(1), own=asyncio.Semaphore(1))      # the fake model has one global mode, so its scenarios run one by one
+    for x in srv.values():
+        for _ in range(200):
+            if httpx.get(x.url + '/api/info').json()['asr'] != 'not loaded': break
+            await asyncio.sleep(.2)
+    lat, res, room = [], [], dict(main=asyncio.Semaphore(3), broken=asyncio.Semaphore(1), own=asyncio.Semaphore(1))      # the fake model has one global mode, so its scenarios run one by one
     async def one(name, f, expected, where):
         async with room[where]:
             t = time.perf_counter()

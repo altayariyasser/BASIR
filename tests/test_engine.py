@@ -123,6 +123,17 @@ def test_corrections_are_not_nagging():
 
 def test_short_hand_movement_is_ignored(): assert 'clearer_view' not in Run().show('empty').show('occluded', s=2).show('empty').said()
 def test_long_obstruction_asks_for_a_clearer_view(): assert 'clearer_view' in Run().show('occluded', s=7).said()
+def test_a_hand_that_flickers_between_blocked_and_unclear_still_counts():
+    r = Run()
+    for i in range(20): r.show(('occluded', 'unclear')[i % 2], s=.4)
+    assert 'clearer_view' in r.said() and r.e.cur == 0
+    r = Run()
+    for _ in range(4):
+        r.show('yellow')
+        for i in range(6): r.show(('occluded', 'unclear')[i % 2], s=.4)
+    assert r.states()[0] == Step.SUPERVISOR_REQUIRED
+
+
 def test_bad_light_is_named(): assert 'bad_lighting' in Run().show('unclear', s=7, reason='bad_lighting').said()
 
 

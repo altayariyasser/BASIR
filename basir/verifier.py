@@ -25,6 +25,13 @@ CHECK_OK = _f((R < mat.DISC_R - 1) & (_fx > .2) & (_fx < .8) & (_fy > .2) & (_fy
 CHECK_DARK = _c.ravel()[CHECK_OK]
 
 
+# Every place where a badly placed disc could lie, to tell a disc from a glove or sleeve of the same color.
+COARSE = _f((np.arange(R.size) % 3 == 0) & (np.arange(R.size) // R.shape[1] % 3 == 0) & (R.ravel() < mat.RING_OUT))
+_px, _py = X.ravel()[COARSE], Y.ravel()[COARSE]
+DISCS = np.stack([np.hypot(_px - d * np.cos(a), _py - d * np.sin(a)) < mat.DISC_R for d in range(4, 32, 2) for a in np.arange(24) * np.pi / 12]).astype(np.float32)
+THIRD = np.full(3, 1 / 3, np.float32)
+
+
 @dataclass
 class Target:
     label: str
@@ -47,8 +54,8 @@ def _chroma(rgb):
 
 
 class MatVerifier:
-    name = 'mat_v1'
-    MIN_MARKERS, MAX_REPROJ, MIN_CONTRAST, MAX_BAD_SEGMENTS, MIN_FACE, MAX_OTHER_FACE = 3, 2.5, .30, 1, .92, .02
+    name, WIDTH = 'mat_v1', 960                  # larger pictures are reduced: faster, less noise
+    MIN_MARKERS, MAX_REPROJ, MIN_CONTRAST, MAX_BAD_SEGMENTS, MIN_FACE, MAX_OTHER_FACE, MIN_DISC_FIT = 3, 2.5, .30, 1, .92, .02, .84
 
     def __init__(self):
         p = cv2.aruco.DetectorParameters()
@@ -60,6 +67,7 @@ class MatVerifier:
 
     def observe(self, bgr):
         if bgr is None or bgr.ndim != 3 or min(bgr.shape[:2]) < 200: return self._blank('bad_frame')
+        if bgr.shape[1] > self.WIDTH: bgr = cv2.resize(bgr, None, fx=self.WIDTH / bgr.shape[1], fy=self.WIDTH / bgr.shape[1], interpolation=cv2.INTER_AREA)
         grey = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
         if grey.mean() < 12: return self._blank('too_dark')
         corners, ids, _ = self.detector.detectMarkers(grey)
@@ -108,17 +116,19 @@ class MatVerifier:
         return ref
 
     def _faces(self, rgb, white, ref):
-        c = _chroma(rgb / white)
-        bright = (rgb / white).max(-1)
+        q = rgb * (1 / white).astype(np.float32)
+        r, g, b = q[:, 0], q[:, 1], q[:, 2]
+        s = np.maximum(r + g + b, 1e-3)
+        r, g, b, bright = r / s, g / s, b / s, np.maximum(np.maximum(r, g), b) > .08
         masks = {}
-        for name, r in ref.items():
-            reach = .5 * np.linalg.norm(r - 1 / 3)
-            masks[name] = (np.linalg.norm(c - r, axis=-1) < reach) & (bright > .08)
+        for name, k in ref.items():
+            k = k.astype(np.float32); reach = .5 * np.linalg.norm(k - 1 / 3)
+            masks[name] = ((r - k[0]) ** 2 + (g - k[1]) ** 2 + (b - k[2]) ** 2 < reach ** 2) & bright
         return masks
 
     def _target(self, centre, ref):
         p = self._patch(centre, SIZE).reshape(-1, 3)
-        lum = p.mean(-1)
+        lum = p @ THIRD
         seg = np.array([lum[m].mean() for m in RING])
         light, dark = seg[1::2], seg[0::2]
         white_lum = np.percentile(light, 60)
@@ -136,10 +146,11 @@ class MatVerifier:
         full = {k: float(m[FULL].mean()) for k, m in faces.items()}
         detail = dict(bad_segments=len(bad), blue=round(inner['blue'], 3), yellow=round(inner['yellow'], 3))
         if len(bad) > self.MAX_BAD_SEGMENTS:
-            on_ring = np.mean([max(m[RING[s]].mean() for m in faces.values()) for s in bad])
-            whole = max(full.values())
-            # a disc pushed over the ring: the covered ring segments show a disc colour and the rest of the ring is intact
-            if on_ring > .6 and len(bad) <= 12 and whole > .3: return Target('misaligned', float(on_ring), detail)
+            m = max(faces.values(), key=lambda f: f[COARSE].sum())[COARSE].astype(np.float32)
+            both = DISCS @ m
+            fit = float((both / (DISCS.sum(1) + m.sum() - both)).max())      # overlap with the best fitting disc
+            detail['disc_shape'] = round(fit, 2)
+            if fit > self.MIN_DISC_FIT: return Target('misaligned', fit, detail)
             return Target('occluded', 0, detail)
         g = lum / white.mean()
         a, b = g[CHECK_OK], CHECK_DARK

@@ -10,7 +10,7 @@
  "camera_lost": {"en": "The camera stopped. Your progress is saved, and nothing will be approved until it is back.", "ar": "توقفت الكاميرا. تقدمك محفوظ، وما راح أعتمد أي خطوة حتى ترجع."},
  "camera_back": {"en": "The camera is back. Let me look again.", "ar": "رجعت الكاميرا. خلني أشوف مرة ثانية."},
  "finished": {"en": "All steps are checked. The supervisor will review your session.", "ar": "اكتملت كل الخطوات. المشرف راح يراجع الجلسة."},
- "not_heard": {"en": "I didn't catch that. You can say repeat, help or check, or use the buttons.", "ar": "ما سمعتك زين. قل: أعد، أو ساعدني، أو تأكد، أو استخدم الأزرار."},
+ "not_heard": {"en": "I didn't catch that. You can say repeat, help or check, or use the buttons.", "ar": "ما سمعتك زين. قل: أعد التعليمات، أو ساعدني، أو تأكد منها، أو استخدم الأزرار."},
  "paused": {"en": "Paused. Say continue when you are ready.", "ar": "توقفنا مؤقتًا. قل: كمل، إذا كنت جاهز."},
  "resumed": {"en": "Let's continue.", "ar": "نكمل."},
  "confirmed": {"en": "The supervisor confirmed this step.", "ar": "المشرف أكد هذه الخطوة."},

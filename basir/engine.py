@@ -56,6 +56,7 @@ class StepRecord:
 
 
 HISTORY = 60
+HIDDEN = {'occluded', 'unclear'}      # a hand flickers between these two; both mean that nothing can be judged
 
 
 class Engine:
@@ -105,7 +106,7 @@ class Engine:
         for t, labels, _ in reversed(self.views):
             l = labels.get(target, 'unclear')
             if label is None: label = l
-            if l != label or (last is not None and last - t > self.s.max_gap_s): break
+            if (l != label and not {l, label} <= HIDDEN) or (last is not None and last - t > self.s.max_gap_s): break
             newest = t if last is None else newest
             last = first = t; n += 1
         return label if n >= self.s.min_views and newest - first >= self.s.min_span_s else None
@@ -134,6 +135,10 @@ class Engine:
         was, self.camera, self.last_frame = self.camera, 'ok', now
         if was == 'lost':
             self._forget(); self.emit('camera', now, state='ok'); self.say('camera_back', now)
+
+    def frame_arrived(self, now):
+        """A picture reached the server. It proves that the camera works, before anything is known about its content."""
+        if self.status == 'active' and self.camera == 'ok': self.last_frame = now
 
     def tick(self, now):
         """Call about twice a second. Detects silence from the camera and from the second opinion."""

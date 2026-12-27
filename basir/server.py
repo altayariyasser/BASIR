@@ -40,7 +40,7 @@ class Live:
         self.sid, self.engine, self.mode, self.images = sid, engine, mode, images
         self.ws, self.jpeg, self.verifier, self.last_hash = None, None, MatVerifier(), None
         self.scene, self.sim_task = dict(front='empty', rear='empty', hand=None), None
-        self.ms, self.errors, self.frozen = collections.deque(maxlen=300), 0, 0
+        self.ms, self.errors, self.failing, self.frozen = collections.deque(maxlen=300), 0, 0, 0
 
 
 class App:
@@ -85,14 +85,16 @@ class App:
         now = time.monotonic(); captured = now - max(0., age_s)
         h = hashlib.sha1(jpeg).digest()
         if s.mode == 'live' and h == s.last_hash: s.frozen += 1; return             # a real sensor never repeats itself: treat as no picture
-        s.last_hash = h
+        s.last_hash = h; s.engine.frame_arrived(now)
         def work():
             im = cv2.imdecode(np.frombuffer(jpeg, np.uint8), cv2.IMREAD_COLOR)
             return s.verifier.observe(im)
         try: o = await asyncio.wait_for(asyncio.get_running_loop().run_in_executor(self.vision_pool, work), FRAME_TIMEOUT)
         except Exception as e:
-            s.errors += 1; s.verifier = MatVerifier(); note('vision_error', session=s.sid, error=type(e).__name__); return
-        s.jpeg = jpeg; done = time.monotonic(); s.ms.append((done - now) * 1000)
+            s.errors += 1; s.failing += 1; s.verifier = MatVerifier(); note('vision_error', session=s.sid, error=type(e).__name__)
+            if s.failing >= 3: s.engine.camera_failed('the picture check is not working', time.monotonic())
+            return
+        s.failing = 0; s.jpeg = jpeg; done = time.monotonic(); s.ms.append((done - now) * 1000)
         s.engine.observe({t: x.label for t, x in o.targets.items()}, epoch, captured, done, o.reason)
 
     async def second_opinion(self, s, token, jpeg):
@@ -131,7 +133,8 @@ A: App = None
 async def life(app):
     global A
     setup_log(); A = App(); c = asyncio.create_task(A.clock())
-    A.ear_pool.submit(A.ears.load)
+    MatVerifier().observe(sim.scene(np.random.default_rng(0), 'blue', 'yellow', level=.3))       # the first call is slow; do it before anyone waits
+    A.ear_pool.submit(A.ears.load)                # loads and warms up in the background
     note('started'); yield
     c.cancel(); note('stopped')
 

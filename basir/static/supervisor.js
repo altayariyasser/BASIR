@@ -19,7 +19,7 @@ function draw(d){const v=d.view||{},st=d.snapshot.status,cur=d.snapshot.steps[d.
  if(st=='active'&&cur.state=='SUPERVISOR_REQUIRED')x.push(b('Accept after checking it myself','confirm'),b('Let the trainee try again','redo',1));
  if(st=='review')x.push(b('Pass the session','close_passed',1),b('Do not pass','close_failed'));else if(st!='closed')x.push(b('End session','close_failed'));
  x.push(el('button',{textContent:'Delete',onclick:async()=>{if(confirm('Delete this session, its history and its pictures? This cannot be undone.')){await api('sessions/'+sid,{method:'DELETE'});sid=null;$('#one').replaceChildren(el('p',{className:'note',textContent:'Deleted.'}));refresh()}}}));
- $('#one').replaceChildren(el('h2',{style:'margin-top:0',textContent:`${d.trainee||'Trainee'} · ${MODE[d.mode]}`}),
+ $('#one').replaceChildren(...[el('h2',{style:'margin-top:0',textContent:`${d.trainee||'Trainee'} · ${MODE[d.mode]}`}),
   d.mode!='live'?el('p',{className:'badge',textContent:d.mode=='simulation'?'Simulation: this says nothing about real work':'Recorded video: not a live session'}):null,
   d.live&&st!='closed'?el('div',{className:'stage'},el('img',{id:'shot',alt:'Newest camera picture',src:`/api/supervisor/sessions/${sid}/frame?${Date.now()}`})):null,
   el('ol',{className:'steps',style:'margin:16px 0'},...d.snapshot.steps.map((s,i)=>el('li',{className:s.state+(i==d.snapshot.cur&&st!='closed'?' cur':'')},el('b',{textContent:d.titles[s.id]?.en||s.id}),el('span',{textContent:STEP[s.state]+(s.confirmed_by?' by '+(s.confirmed_by=='vision'?'camera':'supervisor'):'')+(s.attempts?` · ${s.attempts} wrong attempt${s.attempts>1?'s':''}`:'')})))),
@@ -27,5 +27,5 @@ function draw(d){const v=d.view||{},st=d.snapshot.status,cur=d.snapshot.steps[d.
   el('div',{className:'row',style:'margin:12px 0'},...x),el('p',{className:'err',id:'acterr',hidden:true}),
   el('p',{className:'note',textContent:`Time ${Math.floor(S.seconds/60)}:${String(S.seconds%60).padStart(2,'0')} · Mistakes ${S.mistakes} · Undone ${S.undone} · Help ${S.help} · "Is it done?" ${S.checks} · Camera losses ${S.camera_losses}`}),
   d.pictures.length?el('div',{className:'shots'},...d.pictures.map(p=>el('img',{alt:p,src:`/api/supervisor/sessions/${sid}/pictures/${p}`}))):null,
-  el('h3',{textContent:'Timeline'}),el('div',{className:'scroll'},el('table',{},el('tbody',{},...d.events.map(e=>el('tr',{},el('td',{textContent:`${Math.floor((e.at-d.created)/60)}:${String(Math.floor((e.at-d.created)%60)).padStart(2,'0')}`}),el('td',{textContent:d.titles[e.step]?.en||''}),el('td',{dir:'auto',textContent:line(e)})))))))}
+  el('h3',{textContent:'Timeline'}),el('div',{className:'scroll'},el('table',{},el('tbody',{},...d.events.map(e=>el('tr',{},el('td',{textContent:`${Math.floor((e.at-d.created)/60)}:${String(Math.floor((e.at-d.created)%60)).padStart(2,'0')}`}),el('td',{textContent:d.titles[e.step]?.en||''}),el('td',{dir:'auto',textContent:line(e)}))))))].filter(Boolean))}
 refresh();setInterval(()=>{if(!$('#app').hidden)refresh()},1500);

@@ -1,5 +1,6 @@
 """Local speech: Piper voices on the processor (cached per sentence) and Whisper through CTranslate2."""
-import hashlib, io, threading, time, wave
+import hashlib, io, os, threading, time, wave
+from pathlib import Path
 import numpy as np
 from . import config
 
@@ -14,7 +15,7 @@ class Voice:
 
     def wav(self, text, lang):
         """WAV bytes for a sentence. Raises if the voice is missing; the browser then falls back to text."""
-        f = config.DATA / 'audio' / f"{lang}-{hashlib.sha256((VOICES[lang] + text).encode()).hexdigest()[:20]}.wav"
+        f = config.AUDIO / f"{lang}-{hashlib.sha256((VOICES[lang] + text).encode()).hexdigest()[:20]}.wav"
         if f.exists(): return f.read_bytes()
         with self.lock:
             if lang not in self.voices:
@@ -27,6 +28,14 @@ class Voice:
         return b.getvalue()
 
 
+def cuda_libraries():
+    """Lets CTranslate2 find the CUDA libraries that pip packages or an existing PyTorch installation bring along."""
+    import site
+    dirs = [Path(config.CUDA_DIR)] if config.CUDA_DIR else [d for s in site.getsitepackages() for d in Path(s).glob('nvidia/*/bin')]
+    for d in dirs:
+        if d.is_dir() and hasattr(os, 'add_dll_directory'): os.add_dll_directory(str(d)); os.environ['PATH'] = f"{d};{os.environ['PATH']}"
+
+
 class Recognizer:
     def __init__(self):
         self.model, self.lock, self.state = None, threading.Lock(), 'off' if config.ASR == 'off' else 'not loaded'
@@ -37,21 +46,26 @@ class Recognizer:
         if not (path / 'model.bin').exists():
             self.state = 'model missing'
             return None
-        try:
-            from faster_whisper import WhisperModel
-            self.model = WhisperModel(str(path), device=config.ASR_DEVICE, compute_type='int8' if config.ASR_DEVICE == 'cpu' else 'int8_float16', cpu_threads=4, local_files_only=True)
-            self.state = 'ready'
-        except Exception as e: self.state = f'failed: {type(e).__name__}'
-        return self.model
+        cuda_libraries()
+        for device in ('cuda', 'cpu') if config.ASR_DEVICE == 'auto' else (config.ASR_DEVICE,):
+            try:
+                from faster_whisper import WhisperModel
+                m = WhisperModel(str(path), device=device, compute_type='int8' if device == 'cpu' else 'int8_float16', cpu_threads=4, local_files_only=True)
+                t = time.perf_counter(); noise = np.random.default_rng(0).normal(0, .1, 16000).astype(np.float32)
+                for _ in range(2): t = time.perf_counter(); list(m.transcribe(noise, language='en', beam_size=1, max_new_tokens=4, temperature=0.)[0])      # the first call is slow; also proves that the libraries work
+                self.model, self.state = m, f'ready on {device}, about {time.perf_counter() - t:.1f} s per command'
+                return m
+            except Exception as e: self.state = f'failed on {device}: {type(e).__name__}'
+        return None
 
-    HINT = {'ar': 'خلصت. أعد التعليمات. ساعدني. تأكد. وش الخطوة اللي بعدها. المشرف. توقف. كمل.', 'en': 'Done. Repeat. Help. Check it. What is the next step. Supervisor. Pause. Continue.'}
+    HINT = {'ar': 'خلصت. أعد التعليمات. ساعدني. تأكد منها. وش الخطوة اللي بعدها. وش الغلط. نادِ المشرف. توقف. انتظر. كمّل.', 'en': 'Done. Repeat. Help. Check it. What is the next step. Supervisor. Pause. Continue.'}
 
     def transcribe(self, pcm, lang):
         """pcm: 16 kHz mono float32. Returns (text, milliseconds). Silence and non-speech give an empty text."""
         t = time.perf_counter()
         with self.lock:
             if not self.load(): raise RuntimeError(self.state)
-            seg, _ = self.model.transcribe(pcm, language=lang, beam_size=1, temperature=0., condition_on_previous_text=False, vad_filter=True, initial_prompt=self.HINT[lang], without_timestamps=True, max_new_tokens=48)
+            seg, _ = self.model.transcribe(pcm, language=lang, beam_size=1, temperature=0., condition_on_previous_text=False, vad_filter=True, vad_parameters=dict(threshold=.35, min_speech_duration_ms=80, speech_pad_ms=400), initial_prompt=self.HINT[lang], without_timestamps=True, max_new_tokens=48)
             text = ' '.join(s.text for s in seg if s.no_speech_prob < .7 and s.avg_logprob > -1.2).strip()
         return text, (time.perf_counter() - t) * 1000
 
