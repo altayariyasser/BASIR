@@ -1,37 +1,48 @@
 {
  "model": "faster-whisper-small",
- "device": "ready on cuda, about 0.3 s per command",
+ "device": "ready on cuda, about 0.2 s per command",
  "synthetic": {
   "ar clean": {
-   "correct": "11/24",
+   "correct": "18/22",
    "wrong_command": 0,
-   "not_understood": 13
+   "not_understood": 4,
+   "phrases_shown_on_screen": "6/6"
   },
   "ar 10 dB noise": {
-   "correct": "10/24",
+   "correct": "17/22",
    "wrong_command": 0,
-   "not_understood": 14
+   "not_understood": 5,
+   "phrases_shown_on_screen": "6/6"
   },
   "en clean": {
-   "correct": "24/24",
+   "correct": "22/22",
    "wrong_command": 0,
-   "not_understood": 0
+   "not_understood": 0,
+   "phrases_shown_on_screen": "6/6"
   },
   "en 10 dB noise": {
-   "correct": "23/24",
+   "correct": "22/22",
    "wrong_command": 0,
-   "not_understood": 1
+   "not_understood": 0,
+   "phrases_shown_on_screen": "6/6"
   }
  },
- "fleurs_false_triggers": {},
+ "fleurs_false_triggers": {
+  "ar": "0/50",
+  "en": "0/50"
+ },
  "ms": {
   "ar": {
-   "p50": 514,
-   "p95": 911
+   "p50": 241,
+   "p95": 480
   },
   "en": {
-   "p50": 368,
-   "p95": 485
+   "p50": 186,
+   "p95": 261
+  },
+  "real": {
+   "p50": 512,
+   "p95": 752
   }
  },
  "errors": {
@@ -39,33 +50,17 @@
    {
     "lang": "ar",
     "snr": null,
-    "said": "عيد",
+    "said": "المشرف",
+    "want": "supervisor",
+    "heard": "المشوف.",
+    "got": "unknown"
+   },
+   {
+    "lang": "ar",
+    "snr": null,
+    "said": "عيدها",
     "want": "repeat",
-    "heard": "",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "افحص",
-    "want": "check",
-    "heard": "أدخص.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "وش الغلط",
-    "want": "help",
-    "heard": "وش غلط.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "ابغي مساعده",
-    "want": "help",
-    "heard": "هبري موسعيدي.",
+    "heard": "ايدها.",
     "got": "unknown"
    },
    {
@@ -73,111 +68,39 @@
     "snr": null,
     "said": "لماذا",
     "want": "help",
-    "heard": "ليمال د.",
+    "heard": "لِمَلْدَ.",
     "got": "unknown"
    },
    {
     "lang": "ar",
     "snr": null,
-    "said": "وش اسوي الحين",
-    "want": "repeat",
-    "heard": "وشوس في الحين.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "صح كذا",
-    "want": "check",
-    "heard": "صحك ده.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "انتظر",
+    "said": "وقّف",
     "want": "pause",
-    "heard": "أنتدر.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "مساعده",
-    "want": "help",
-    "heard": "مصر ايدو.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "اعد",
-    "want": "repeat",
-    "heard": "",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "نكمل",
-    "want": "resume",
-    "heard": "نتخل.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "لحظه",
-    "want": "pause",
-    "heard": "دهو.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": null,
-    "said": "كرر",
-    "want": "repeat",
-    "heard": "ها.",
+    "heard": "وخى.",
     "got": "unknown"
    },
    {
     "lang": "ar",
     "snr": 10,
-    "said": "افحص العجله مره اخري",
+    "said": "لم أفهم",
+    "want": "help",
+    "heard": "نمّقُفّن.",
+    "got": "unknown"
+   },
+   {
+    "lang": "ar",
+    "snr": 10,
+    "said": "عيدها",
+    "want": "repeat",
+    "heard": "ايدها.",
+    "got": "unknown"
+   },
+   {
+    "lang": "ar",
+    "snr": 10,
+    "said": "انتهيت",
     "want": "check",
-    "heard": "أحسن العجب. ومراهن دخيل.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "عيد",
-    "want": "repeat",
-    "heard": "ها.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "افحص",
-    "want": "check",
-    "heard": "ادخو.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "وش الغلط",
-    "want": "help",
-    "heard": "وش رغب.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "ابغي مساعده",
-    "want": "help",
-    "heard": "تبري مسائد.",
+    "heard": "انتهيب.",
     "got": "unknown"
    },
    {
@@ -185,83 +108,19 @@
     "snr": 10,
     "said": "لماذا",
     "want": "help",
-    "heard": "لما أبقى.",
+    "heard": "يمكنك أن تتعليم.",
     "got": "unknown"
    },
    {
     "lang": "ar",
     "snr": 10,
-    "said": "صح كذا",
-    "want": "check",
-    "heard": "صحة كده.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "انتظر",
+    "said": "وقّف",
     "want": "pause",
-    "heard": "",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "مساعده",
-    "want": "help",
-    "heard": "متاعيدو.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "اعد",
-    "want": "repeat",
-    "heard": "",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "نكمل",
-    "want": "resume",
-    "heard": "نتخل.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "لحظه",
-    "want": "pause",
-    "heard": "يهو.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "كرر",
-    "want": "repeat",
-    "heard": "ها.",
-    "got": "unknown"
-   },
-   {
-    "lang": "ar",
-    "snr": 10,
-    "said": "خلاص خلصت",
-    "want": "check",
-    "heard": "في لاثن خلصة.",
+    "heard": "بك.",
     "got": "unknown"
    }
   ],
-  "en": [
-   {
-    "lang": "en",
-    "snr": 10,
-    "said": "call supervisor",
-    "want": "supervisor",
-    "heard": "Pause. Supervisor.",
-    "got": "unknown"
-   }
-  ]
+  "en": [],
+  "real": []
  }
 }

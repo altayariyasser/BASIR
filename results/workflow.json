@@ -2,9 +2,9 @@
  "data": "SYNTHETIC pictures and voices, real server, verifier, engine, storage and speech recognition",
  "passed": "22/22",
  "picture_to_answer_ms": {
-  "p50": 49,
-  "p95": 639,
-  "n": 431,
+  "p50": 54,
+  "p95": 143,
+  "n": 441,
   "note": "up to five sessions at once"
  },
  "scenarios": [
@@ -14,9 +14,9 @@
    "passed": true,
    "failure": "",
    "measured": {
-    "pass_after_s": 1.26
+    "pass_after_s": 1.15
    },
-   "seconds": 8.4
+   "seconds": 10.1
   },
   {
    "scenario": "02 wrong side, then fixed",
@@ -24,10 +24,10 @@
    "passed": true,
    "failure": "",
    "measured": {
-    "correction_after_s": 1.1,
-    "fix_accepted_after_s": 1.85
+    "correction_after_s": 1.14,
+    "fix_accepted_after_s": 3.45
    },
-   "seconds": 6.9
+   "seconds": 8.6
   },
   {
    "scenario": "03 missing part and \"I am done\"",
@@ -35,7 +35,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 5.5
+   "seconds": 5.7
   },
   {
    "scenario": "04 blocked view, then clear",
@@ -43,7 +43,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 8.0
+   "seconds": 9.1
   },
   {
    "scenario": "05 skipped first step",
@@ -61,14 +61,14 @@
    "measured": {
     "أعد التعليمات": "repeat",
     "ms": [
-     1594,
-     237,
-     291
+     1711,
+     365,
+     562
     ],
     "ساعدني": "help",
     "تأكد منها": "check"
    },
-   "seconds": 4.8
+   "seconds": 5.3
   },
   {
    "scenario": "07 English voice commands",
@@ -78,14 +78,14 @@
    "measured": {
     "Repeat the instructions": "repeat",
     "ms": [
-     220,
-     212,
-     206
+     295,
+     234,
+     307
     ],
     "I need help": "help",
     "Am I done?": "check"
    },
-   "seconds": 3.6
+   "seconds": 3.9
   },
   {
    "scenario": "08 repeated mistakes",
@@ -93,7 +93,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 18.2
+   "seconds": 19.5
   },
   {
    "scenario": "09 speech recognition fails",
@@ -101,7 +101,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 3.8
+   "seconds": 4.0
   },
   {
    "scenario": "10a language model hangs",
@@ -109,7 +109,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 11.4
+   "seconds": 12.2
   },
   {
    "scenario": "10b language model out of memory",
@@ -117,7 +117,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 3.3
+   "seconds": 4.0
   },
   {
    "scenario": "11 camera lost and back",
@@ -125,9 +125,9 @@
    "passed": true,
    "failure": "",
    "measured": {
-    "noticed_after_s": 2.38
+    "noticed_after_s": 2.0
    },
-   "seconds": 6.4
+   "seconds": 5.4
   },
   {
    "scenario": "12 supervisor confirms each step",
@@ -135,7 +135,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 6.4
+   "seconds": 7.4
   },
   {
    "scenario": "13 finished work is undone",
@@ -143,7 +143,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 9.2
+   "seconds": 9.8
   },
   {
    "scenario": "14a camera says right, model says wrong",
@@ -151,7 +151,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 3.8
+   "seconds": 3.3
   },
   {
    "scenario": "14b camera says wrong, model says right",
@@ -167,7 +167,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 7.1
+   "seconds": 7.7
   },
   {
    "scenario": "16 part off center",
@@ -175,7 +175,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 2.8
+   "seconds": 2.4
   },
   {
    "scenario": "17 frozen camera",
@@ -183,7 +183,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 5.9
+   "seconds": 6.1
   },
   {
    "scenario": "18 almost no light",
@@ -191,7 +191,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 6.5
+   "seconds": 6.1
   },
   {
    "scenario": "19 browser reload",
@@ -199,7 +199,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 4.1
+   "seconds": 3.9
   },
   {
    "scenario": "20 server crash and restart",
@@ -207,7 +207,7 @@
    "passed": true,
    "failure": "",
    "measured": null,
-   "seconds": 7.0
+   "seconds": 8.1
   }
  ]
 }

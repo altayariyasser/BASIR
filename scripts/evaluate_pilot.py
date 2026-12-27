@@ -27,7 +27,7 @@ def run(video):
         ok, im = c.read()
         if not ok: break
         t = c.get(cv2.CAP_PROP_POS_MSEC) / 1000
-        if t - last < .2: continue
+        if t - last < .19: continue
         last = t; h, w = im.shape[:2]; k = min(1, 1280 / w); im = cv2.resize(im, None, fx=k, fy=k) if k < 1 else im
         o = V.observe(im); labels = {a: b.label for a, b in o.targets.items()}; step = e.step['target']
         e.observe(labels, e.epoch, t, t, o.reason); seen.append((t, labels, o.reason)); passed += [(t, x['step']) for x in e.drain() if x['kind'] == 'verified']

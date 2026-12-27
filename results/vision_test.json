@@ -1,0 +1,112 @@
+{
+ "data": "SYNTHETIC pictures only",
+ "split": "test",
+ "wrong_faces_examples": [],
+ "table": [
+  {
+   "disturbance": 0.4,
+   "hand": false,
+   "targets": 400,
+   "wrong_face_reported": 0,
+   "wrong_face_without_ring_check": 0,
+   "faces_seen": "154/154",
+   "empty_seen": "77/77",
+   "misaligned_not_accepted": "169/169",
+   "misaligned_named": "169/169",
+   "blocked_15pct_held": "0/0",
+   "blocked_labels": {},
+   "false_empty": 0,
+   "reasons": {}
+  },
+  {
+   "disturbance": 0.4,
+   "hand": true,
+   "targets": 400,
+   "wrong_face_reported": 0,
+   "wrong_face_without_ring_check": 12,
+   "faces_seen": "65/79",
+   "empty_seen": "39/46",
+   "misaligned_not_accepted": "75/75",
+   "misaligned_named": "73/75",
+   "blocked_15pct_held": "200/200",
+   "blocked_labels": {},
+   "false_empty": 0,
+   "reasons": {}
+  },
+  {
+   "disturbance": 1.0,
+   "hand": false,
+   "targets": 400,
+   "wrong_face_reported": 0,
+   "wrong_face_without_ring_check": 0,
+   "faces_seen": "147/148",
+   "empty_seen": "95/97",
+   "misaligned_not_accepted": "155/155",
+   "misaligned_named": "154/155",
+   "blocked_15pct_held": "0/0",
+   "blocked_labels": {},
+   "false_empty": 0,
+   "reasons": {
+    "mat_not_visible": 4
+   }
+  },
+  {
+   "disturbance": 1.0,
+   "hand": true,
+   "targets": 400,
+   "wrong_face_reported": 0,
+   "wrong_face_without_ring_check": 8,
+   "faces_seen": "67/77",
+   "empty_seen": "36/45",
+   "misaligned_not_accepted": "78/78",
+   "misaligned_named": "75/78",
+   "blocked_15pct_held": "198/200",
+   "blocked_labels": {
+    "misaligned": 2
+   },
+   "false_empty": 0,
+   "reasons": {
+    "mat_not_visible": 8
+   }
+  },
+  {
+   "disturbance": 1.5,
+   "hand": false,
+   "targets": 400,
+   "wrong_face_reported": 0,
+   "wrong_face_without_ring_check": 0,
+   "faces_seen": "162/164",
+   "empty_seen": "79/80",
+   "misaligned_not_accepted": "156/156",
+   "misaligned_named": "155/156",
+   "blocked_15pct_held": "0/0",
+   "blocked_labels": {},
+   "false_empty": 0,
+   "reasons": {
+    "mat_not_visible": 4
+   }
+  },
+  {
+   "disturbance": 1.5,
+   "hand": true,
+   "targets": 400,
+   "wrong_face_reported": 0,
+   "wrong_face_without_ring_check": 5,
+   "faces_seen": "63/68",
+   "empty_seen": "43/55",
+   "misaligned_not_accepted": "77/77",
+   "misaligned_named": "71/77",
+   "blocked_15pct_held": "200/200",
+   "blocked_labels": {},
+   "false_empty": 0,
+   "reasons": {
+    "mat_not_visible": 10
+   }
+  }
+ ],
+ "verifier_ms": {
+  "p50": 79.7,
+  "p95": 126.0,
+  "note": "several processes in parallel"
+ }
+}
