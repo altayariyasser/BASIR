@@ -1,0 +1,15 @@
+{
+ "encoder": "dinov2-base",
+ "model": "facebook/dinov2-base",
+ "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+ "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+ "feature_size": 1536,
+ "splits": "train,validation",
+ "clips": 60,
+ "frames": 34438,
+ "seconds": 49.5,
+ "frames_per_s": 695,
+ "gpu_frames_per_s": 757,
+ "peak_vram_mib": 890,
+ "oldest_frame_used_ms": 0
+}

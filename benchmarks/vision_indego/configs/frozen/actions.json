@@ -1,0 +1,101 @@
+{
+ "chosen": {
+  "linear/dinov2-base": {
+   "settings": {
+    "l2": 0.1,
+    "class_weights": true,
+    "smoothing_s": 0
+   },
+   "validation_macro_f1": 0.4402892075018372
+  },
+  "smoothed/dinov2-base": {
+   "settings": {
+    "l2": 0.1,
+    "class_weights": true,
+    "smoothing_s": 1
+   },
+   "validation_macro_f1": 0.46524041470584815
+  },
+  "gru/dinov2-base": {
+   "settings": {
+    "hidden": 256,
+    "epochs": [
+     20,
+     23,
+     16
+    ]
+   },
+   "validation_macro_f1": 0.5736068111394855,
+   "per_seed": [
+    0.5844366764682387,
+    0.5855374331125265,
+    0.5508463238376912
+   ]
+  },
+  "linear/siglip-base": {
+   "settings": {
+    "l2": 0.01,
+    "class_weights": true,
+    "smoothing_s": 0
+   },
+   "validation_macro_f1": 0.4587342078030745
+  },
+  "smoothed/siglip-base": {
+   "settings": {
+    "l2": 0.001,
+    "class_weights": true,
+    "smoothing_s": 2
+   },
+   "validation_macro_f1": 0.49463603582322646
+  },
+  "gru/siglip-base": {
+   "settings": {
+    "hidden": 256,
+    "epochs": [
+     27,
+     27,
+     24
+    ]
+   },
+   "validation_macro_f1": 0.5481049568395091,
+   "per_seed": [
+    0.5489410876748193,
+    0.5351298610627248,
+    0.5602439217809831
+   ]
+  },
+  "linear/dinov2-small": {
+   "settings": {
+    "l2": 0.01,
+    "class_weights": true,
+    "smoothing_s": 0
+   },
+   "validation_macro_f1": 0.4484218610775099
+  },
+  "smoothed/dinov2-small": {
+   "settings": {
+    "l2": 0.01,
+    "class_weights": true,
+    "smoothing_s": 1
+   },
+   "validation_macro_f1": 0.46709973881502204
+  },
+  "gru/dinov2-small": {
+   "settings": {
+    "hidden": 256,
+    "epochs": [
+     13,
+     13,
+     21
+    ]
+   },
+   "validation_macro_f1": 0.5320692261437839,
+   "per_seed": [
+    0.5255541431950495,
+    0.5150971222499027,
+    0.5555564129863996
+   ]
+  }
+ },
+ "winner": "gru/dinov2-base"
+}

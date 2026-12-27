@@ -1,0 +1,1002 @@
+{
+ "pc_assembly": {
+  "pipelines": {
+   "duration": {
+    "settings": {},
+    "validation_auroc": 0.6762820512820513,
+    "threshold": 0.19136435798636736,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.8076923076923077,
+     "recall": 0.8076923076923077,
+     "f1": 0.8076923076923077,
+     "balanced_accuracy": 0.6955128205128205,
+     "missed_mistakes": 5,
+     "false_alarms": 5,
+     "correct_recordings": 12,
+     "true_positives": 21
+    }
+   },
+   "pooled/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7339743589743589,
+    "threshold": 2.61149841182492,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.8823529411764706,
+     "recall": 0.5769230769230769,
+     "f1": 0.6976744186046512,
+     "balanced_accuracy": 0.7051282051282051,
+     "missed_mistakes": 11,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 15
+    }
+   },
+   "first2s/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7692307692307692,
+    "threshold": 0.38685052063336534,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.9444444444444444,
+     "recall": 0.6538461538461539,
+     "f1": 0.7727272727272727,
+     "balanced_accuracy": 0.7852564102564102,
+     "missed_mistakes": 9,
+     "false_alarms": 1,
+     "correct_recordings": 12,
+     "true_positives": 17
+    }
+   },
+   "gru/dinov2-base": {
+    "settings": {
+     "epochs": 40
+    },
+    "validation_auroc": 0.6057692307692307,
+    "threshold": 6.125324249267578,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.8571428571428571,
+     "recall": 0.46153846153846156,
+     "f1": 0.6,
+     "balanced_accuracy": 0.6474358974358975,
+     "missed_mistakes": 14,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 12
+    }
+   },
+   "pooled/siglip-base": {
+    "settings": {
+     "l2": 0.1
+    },
+    "validation_auroc": 0.7692307692307693,
+    "threshold": 3.7341699893500304,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 1.0,
+     "recall": 0.4230769230769231,
+     "f1": 0.5945945945945946,
+     "balanced_accuracy": 0.7115384615384616,
+     "missed_mistakes": 15,
+     "false_alarms": 0,
+     "correct_recordings": 12,
+     "true_positives": 11
+    }
+   },
+   "first2s/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7275641025641026,
+    "threshold": -1.5851265874145686,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.8695652173913043,
+     "recall": 0.7692307692307693,
+     "f1": 0.8163265306122449,
+     "balanced_accuracy": 0.7596153846153846,
+     "missed_mistakes": 6,
+     "false_alarms": 3,
+     "correct_recordings": 12,
+     "true_positives": 20
+    }
+   },
+   "gru/siglip-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.7083333333333334,
+    "threshold": 1.3024077415466309,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 1.0,
+     "recall": 0.6153846153846154,
+     "f1": 0.7619047619047619,
+     "balanced_accuracy": 0.8076923076923077,
+     "missed_mistakes": 10,
+     "false_alarms": 0,
+     "correct_recordings": 12,
+     "true_positives": 16
+    }
+   },
+   "pooled/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6121794871794872,
+    "threshold": -0.9270930164793387,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.8,
+     "recall": 0.7692307692307693,
+     "f1": 0.7843137254901961,
+     "balanced_accuracy": 0.6762820512820513,
+     "missed_mistakes": 6,
+     "false_alarms": 5,
+     "correct_recordings": 12,
+     "true_positives": 20
+    }
+   },
+   "first2s/dinov2-small": {
+    "settings": {
+     "l2": 0.01
+    },
+    "validation_auroc": 0.7788461538461537,
+    "threshold": -1.2198043705376052,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.9047619047619048,
+     "recall": 0.7307692307692307,
+     "f1": 0.8085106382978723,
+     "balanced_accuracy": 0.782051282051282,
+     "missed_mistakes": 7,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 19
+    }
+   },
+   "gru/dinov2-small": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6442307692307693,
+    "threshold": 0.9854151010513306,
+    "validation": {
+     "n": 38,
+     "mistakes": 26,
+     "precision": 0.875,
+     "recall": 0.5384615384615384,
+     "f1": 0.6666666666666666,
+     "balanced_accuracy": 0.6858974358974359,
+     "missed_mistakes": 12,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 14
+    }
+   }
+  },
+  "winner": "pooled/siglip-base",
+  "majority": 1,
+  "development_tasks": [
+   "battery",
+   "camera_mount",
+   "packaging",
+   "workstation"
+  ]
+ },
+ "workstation": {
+  "pipelines": {
+   "duration": {
+    "settings": {},
+    "validation_auroc": 0.71875,
+    "threshold": -0.11836129200053702,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 0.7272727272727273,
+     "recall": 1.0,
+     "f1": 0.8421052631578947,
+     "balanced_accuracy": 0.7,
+     "missed_mistakes": 0,
+     "false_alarms": 6,
+     "correct_recordings": 10,
+     "true_positives": 16
+    }
+   },
+   "pooled/dinov2-base": {
+    "settings": {
+     "l2": 0.01
+    },
+    "validation_auroc": 0.65,
+    "threshold": 10.33404786082959,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 0.9,
+     "recall": 0.5625,
+     "f1": 0.6923076923076923,
+     "balanced_accuracy": 0.73125,
+     "missed_mistakes": 7,
+     "false_alarms": 1,
+     "correct_recordings": 10,
+     "true_positives": 9
+    }
+   },
+   "first2s/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6749999999999999,
+    "threshold": -0.09492082843978528,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666,
+     "balanced_accuracy": 0.75,
+     "missed_mistakes": 8,
+     "false_alarms": 0,
+     "correct_recordings": 10,
+     "true_positives": 8
+    }
+   },
+   "gru/dinov2-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.65,
+    "threshold": 0.7230890989303589,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 1.0,
+     "recall": 0.375,
+     "f1": 0.5454545454545454,
+     "balanced_accuracy": 0.6875,
+     "missed_mistakes": 10,
+     "false_alarms": 0,
+     "correct_recordings": 10,
+     "true_positives": 6
+    }
+   },
+   "pooled/siglip-base": {
+    "settings": {
+     "l2": 0.001
+    },
+    "validation_auroc": 0.6499999999999999,
+    "threshold": 10.848426181033616,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 1.0,
+     "recall": 0.4375,
+     "f1": 0.6086956521739131,
+     "balanced_accuracy": 0.71875,
+     "missed_mistakes": 9,
+     "false_alarms": 0,
+     "correct_recordings": 10,
+     "true_positives": 7
+    }
+   },
+   "first2s/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.725,
+    "threshold": -0.2932666566666994,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 0.8333333333333334,
+     "recall": 0.625,
+     "f1": 0.7142857142857143,
+     "balanced_accuracy": 0.7125,
+     "missed_mistakes": 6,
+     "false_alarms": 2,
+     "correct_recordings": 10,
+     "true_positives": 10
+    }
+   },
+   "gru/siglip-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.68125,
+    "threshold": 0.7019418478012085,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 1.0,
+     "recall": 0.4375,
+     "f1": 0.6086956521739131,
+     "balanced_accuracy": 0.71875,
+     "missed_mistakes": 9,
+     "false_alarms": 0,
+     "correct_recordings": 10,
+     "true_positives": 7
+    }
+   },
+   "pooled/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6,
+    "threshold": 3.4733065539874333,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 0.8571428571428571,
+     "recall": 0.375,
+     "f1": 0.5217391304347826,
+     "balanced_accuracy": 0.6375,
+     "missed_mistakes": 10,
+     "false_alarms": 1,
+     "correct_recordings": 10,
+     "true_positives": 6
+    }
+   },
+   "first2s/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.56875,
+    "threshold": -0.05917312972792488,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 0.7333333333333333,
+     "recall": 0.6875,
+     "f1": 0.7096774193548387,
+     "balanced_accuracy": 0.64375,
+     "missed_mistakes": 5,
+     "false_alarms": 4,
+     "correct_recordings": 10,
+     "true_positives": 11
+    }
+   },
+   "gru/dinov2-small": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.70625,
+    "threshold": 0.554289698600769,
+    "validation": {
+     "n": 26,
+     "mistakes": 16,
+     "precision": 0.8888888888888888,
+     "recall": 0.5,
+     "f1": 0.64,
+     "balanced_accuracy": 0.7,
+     "missed_mistakes": 8,
+     "false_alarms": 1,
+     "correct_recordings": 10,
+     "true_positives": 8
+    }
+   }
+  },
+  "winner": "gru/dinov2-small",
+  "majority": 1,
+  "development_tasks": [
+   "battery",
+   "camera_mount",
+   "packaging",
+   "pc_assembly"
+  ]
+ },
+ "battery": {
+  "pipelines": {
+   "duration": {
+    "settings": {},
+    "validation_auroc": 0.7476923076923077,
+    "threshold": 0.45098039232794085,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.85,
+     "recall": 0.68,
+     "f1": 0.7555555555555555,
+     "balanced_accuracy": 0.7246153846153847,
+     "missed_mistakes": 8,
+     "false_alarms": 3,
+     "correct_recordings": 13,
+     "true_positives": 17
+    }
+   },
+   "pooled/dinov2-base": {
+    "settings": {
+     "l2": 0.001
+    },
+    "validation_auroc": 0.7384615384615385,
+    "threshold": -11.546997257409462,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.7575757575757576,
+     "recall": 1.0,
+     "f1": 0.8620689655172413,
+     "balanced_accuracy": 0.6923076923076923,
+     "missed_mistakes": 0,
+     "false_alarms": 8,
+     "correct_recordings": 13,
+     "true_positives": 25
+    }
+   },
+   "first2s/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7907692307692309,
+    "threshold": -0.3243700660333754,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 1.0,
+     "recall": 0.68,
+     "f1": 0.8095238095238095,
+     "balanced_accuracy": 0.8400000000000001,
+     "missed_mistakes": 8,
+     "false_alarms": 0,
+     "correct_recordings": 13,
+     "true_positives": 17
+    }
+   },
+   "gru/dinov2-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6307692307692307,
+    "threshold": 0.42239731550216675,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 1.0,
+     "recall": 0.36,
+     "f1": 0.5294117647058824,
+     "balanced_accuracy": 0.6799999999999999,
+     "missed_mistakes": 16,
+     "false_alarms": 0,
+     "correct_recordings": 13,
+     "true_positives": 9
+    }
+   },
+   "pooled/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7569230769230769,
+    "threshold": 2.4218694718060054,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 1.0,
+     "recall": 0.44,
+     "f1": 0.6111111111111112,
+     "balanced_accuracy": 0.72,
+     "missed_mistakes": 14,
+     "false_alarms": 0,
+     "correct_recordings": 13,
+     "true_positives": 11
+    }
+   },
+   "first2s/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7046153846153845,
+    "threshold": -2.1080557031456757,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8,
+     "balanced_accuracy": 0.7076923076923077,
+     "missed_mistakes": 5,
+     "false_alarms": 5,
+     "correct_recordings": 13,
+     "true_positives": 20
+    }
+   },
+   "gru/siglip-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6523076923076924,
+    "threshold": 0.7904539108276367,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.9166666666666666,
+     "recall": 0.44,
+     "f1": 0.5945945945945946,
+     "balanced_accuracy": 0.6815384615384615,
+     "missed_mistakes": 14,
+     "false_alarms": 1,
+     "correct_recordings": 13,
+     "true_positives": 11
+    }
+   },
+   "pooled/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6707692307692308,
+    "threshold": -1.0508041755237274,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.7916666666666666,
+     "recall": 0.76,
+     "f1": 0.7755102040816326,
+     "balanced_accuracy": 0.6876923076923077,
+     "missed_mistakes": 6,
+     "false_alarms": 5,
+     "correct_recordings": 13,
+     "true_positives": 19
+    }
+   },
+   "first2s/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6984615384615386,
+    "threshold": -0.7117827104077066,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.8333333333333334,
+     "recall": 0.8,
+     "f1": 0.8163265306122449,
+     "balanced_accuracy": 0.7461538461538462,
+     "missed_mistakes": 5,
+     "false_alarms": 4,
+     "correct_recordings": 13,
+     "true_positives": 20
+    }
+   },
+   "gru/dinov2-small": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6430769230769231,
+    "threshold": -0.6750611662864685,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.7407407407407407,
+     "recall": 0.8,
+     "f1": 0.7692307692307693,
+     "balanced_accuracy": 0.6307692307692307,
+     "missed_mistakes": 5,
+     "false_alarms": 7,
+     "correct_recordings": 13,
+     "true_positives": 20
+    }
+   }
+  },
+  "winner": "pooled/siglip-base",
+  "majority": 1,
+  "development_tasks": [
+   "camera_mount",
+   "packaging",
+   "pc_assembly",
+   "workstation"
+  ]
+ },
+ "packaging": {
+  "pipelines": {
+   "duration": {
+    "settings": {},
+    "validation_auroc": 0.7430555555555556,
+    "threshold": 0.3295012239243653,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.8888888888888888,
+     "recall": 0.6666666666666666,
+     "f1": 0.7619047619047619,
+     "balanced_accuracy": 0.75,
+     "missed_mistakes": 8,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 16
+    }
+   },
+   "pooled/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7083333333333334,
+    "threshold": 0.11437091546284184,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.875,
+     "recall": 0.5833333333333334,
+     "f1": 0.7,
+     "balanced_accuracy": 0.7083333333333334,
+     "missed_mistakes": 10,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 14
+    }
+   },
+   "first2s/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7256944444444445,
+    "threshold": -0.9165236027470473,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.9333333333333333,
+     "recall": 0.5833333333333334,
+     "f1": 0.717948717948718,
+     "balanced_accuracy": 0.75,
+     "missed_mistakes": 10,
+     "false_alarms": 1,
+     "correct_recordings": 12,
+     "true_positives": 14
+    }
+   },
+   "gru/dinov2-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.638888888888889,
+    "threshold": 0.0025980398058891296,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.8823529411764706,
+     "recall": 0.625,
+     "f1": 0.7317073170731707,
+     "balanced_accuracy": 0.7291666666666667,
+     "missed_mistakes": 9,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 15
+    }
+   },
+   "pooled/siglip-base": {
+    "settings": {
+     "l2": 0.1
+    },
+    "validation_auroc": 0.7604166666666666,
+    "threshold": 3.957075572841483,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666,
+     "balanced_accuracy": 0.75,
+     "missed_mistakes": 12,
+     "false_alarms": 0,
+     "correct_recordings": 12,
+     "true_positives": 12
+    }
+   },
+   "first2s/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7291666666666666,
+    "threshold": -0.4687212316261915,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.782608695652174,
+     "recall": 0.75,
+     "f1": 0.7659574468085106,
+     "balanced_accuracy": 0.6666666666666667,
+     "missed_mistakes": 6,
+     "false_alarms": 5,
+     "correct_recordings": 12,
+     "true_positives": 18
+    }
+   },
+   "gru/siglip-base": {
+    "settings": {
+     "epochs": 20
+    },
+    "validation_auroc": 0.6909722222222223,
+    "threshold": 2.292829990386963,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.875,
+     "recall": 0.5833333333333334,
+     "f1": 0.7,
+     "balanced_accuracy": 0.7083333333333334,
+     "missed_mistakes": 10,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 14
+    }
+   },
+   "pooled/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6875,
+    "threshold": 0.2718510430202222,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.8666666666666667,
+     "recall": 0.5416666666666666,
+     "f1": 0.6666666666666666,
+     "balanced_accuracy": 0.6875,
+     "missed_mistakes": 11,
+     "false_alarms": 2,
+     "correct_recordings": 12,
+     "true_positives": 13
+    }
+   },
+   "first2s/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6770833333333334,
+    "threshold": -0.3445301363895523,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.8235294117647058,
+     "recall": 0.5833333333333334,
+     "f1": 0.6829268292682927,
+     "balanced_accuracy": 0.6666666666666667,
+     "missed_mistakes": 10,
+     "false_alarms": 3,
+     "correct_recordings": 12,
+     "true_positives": 14
+    }
+   },
+   "gru/dinov2-small": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6736111111111112,
+    "threshold": 0.21024823188781738,
+    "validation": {
+     "n": 36,
+     "mistakes": 24,
+     "precision": 0.8125,
+     "recall": 0.5416666666666666,
+     "f1": 0.65,
+     "balanced_accuracy": 0.6458333333333333,
+     "missed_mistakes": 11,
+     "false_alarms": 3,
+     "correct_recordings": 12,
+     "true_positives": 13
+    }
+   }
+  },
+  "winner": "pooled/siglip-base",
+  "majority": 1,
+  "development_tasks": [
+   "battery",
+   "camera_mount",
+   "pc_assembly",
+   "workstation"
+  ]
+ },
+ "camera_mount": {
+  "pipelines": {
+   "duration": {
+    "settings": {},
+    "validation_auroc": 0.7323076923076923,
+    "threshold": 0.1709857693688609,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.8076923076923077,
+     "recall": 0.84,
+     "f1": 0.8235294117647058,
+     "balanced_accuracy": 0.7276923076923076,
+     "missed_mistakes": 4,
+     "false_alarms": 5,
+     "correct_recordings": 13,
+     "true_positives": 21
+    }
+   },
+   "pooled/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7076923076923077,
+    "threshold": 2.043254603731711,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.8333333333333334,
+     "recall": 0.6,
+     "f1": 0.6976744186046512,
+     "balanced_accuracy": 0.6846153846153846,
+     "missed_mistakes": 10,
+     "false_alarms": 3,
+     "correct_recordings": 13,
+     "true_positives": 15
+    }
+   },
+   "first2s/dinov2-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.8153846153846153,
+    "threshold": -0.6939282196621678,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.9,
+     "recall": 0.72,
+     "f1": 0.8,
+     "balanced_accuracy": 0.783076923076923,
+     "missed_mistakes": 7,
+     "false_alarms": 2,
+     "correct_recordings": 13,
+     "true_positives": 18
+    }
+   },
+   "gru/dinov2-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6553846153846155,
+    "threshold": 0.31833481788635254,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8,
+     "balanced_accuracy": 0.7076923076923077,
+     "missed_mistakes": 5,
+     "false_alarms": 5,
+     "correct_recordings": 13,
+     "true_positives": 20
+    }
+   },
+   "pooled/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.8215384615384616,
+    "threshold": 0.9968148070907499,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 1.0,
+     "recall": 0.68,
+     "f1": 0.8095238095238095,
+     "balanced_accuracy": 0.8400000000000001,
+     "missed_mistakes": 8,
+     "false_alarms": 0,
+     "correct_recordings": 13,
+     "true_positives": 17
+    }
+   },
+   "first2s/siglip-base": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.7815384615384615,
+    "threshold": -0.34157856551551213,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.8695652173913043,
+     "recall": 0.8,
+     "f1": 0.8333333333333334,
+     "balanced_accuracy": 0.7846153846153847,
+     "missed_mistakes": 5,
+     "false_alarms": 3,
+     "correct_recordings": 13,
+     "true_positives": 20
+    }
+   },
+   "gru/siglip-base": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.7969230769230768,
+    "threshold": 0.7239671945571899,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.9473684210526315,
+     "recall": 0.72,
+     "f1": 0.8181818181818182,
+     "balanced_accuracy": 0.8215384615384616,
+     "missed_mistakes": 7,
+     "false_alarms": 1,
+     "correct_recordings": 13,
+     "true_positives": 18
+    }
+   },
+   "pooled/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6523076923076923,
+    "threshold": -1.4495476565982373,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.7586206896551724,
+     "recall": 0.88,
+     "f1": 0.8148148148148148,
+     "balanced_accuracy": 0.6707692307692308,
+     "missed_mistakes": 3,
+     "false_alarms": 7,
+     "correct_recordings": 13,
+     "true_positives": 22
+    }
+   },
+   "first2s/dinov2-small": {
+    "settings": {
+     "l2": 1.0
+    },
+    "validation_auroc": 0.6615384615384615,
+    "threshold": -1.2690541480801951,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.7419354838709677,
+     "recall": 0.92,
+     "f1": 0.8214285714285714,
+     "balanced_accuracy": 0.6523076923076924,
+     "missed_mistakes": 2,
+     "false_alarms": 8,
+     "correct_recordings": 13,
+     "true_positives": 23
+    }
+   },
+   "gru/dinov2-small": {
+    "settings": {
+     "epochs": 5
+    },
+    "validation_auroc": 0.6307692307692307,
+    "threshold": 0.28660187125205994,
+    "validation": {
+     "n": 38,
+     "mistakes": 25,
+     "precision": 0.76,
+     "recall": 0.76,
+     "f1": 0.76,
+     "balanced_accuracy": 0.6492307692307693,
+     "missed_mistakes": 6,
+     "false_alarms": 6,
+     "correct_recordings": 13,
+     "true_positives": 19
+    }
+   }
+  },
+  "winner": "pooled/siglip-base",
+  "majority": 1,
+  "development_tasks": [
+   "battery",
+   "packaging",
+   "pc_assembly",
+   "workstation"
+  ]
+ }
+}

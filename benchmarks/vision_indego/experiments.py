@@ -1,12 +1,12 @@
 """Action recognition and whole-recording mistake detection on frozen features.
-Usage: experiments.py actions|mistakes|folds   choose settings on validation and freeze them
+Usage: experiments.py actions|mistakes|folds, then missing   choose settings on validation and freeze them
        experiments.py test                     score the frozen choices on test data, once
 Models see visual features only. GRUs run forward in time. Labels come from the plan files and are used for training and scoring."""
 import hashlib, sys, time
 import numpy as np, torch, torch.nn.functional as F
 from sklearn.metrics import roc_auc_score
 from common import *
-CFG = json.loads((HERE / 'configs/candidates.json').read_text('utf8')); DEV = 'cuda'; OUT = CACHE / 'models'; OUT.mkdir(parents=True, exist_ok=True); FREEZE = HERE / 'configs/frozen_selection.json'; V = vocabulary(); K = len(V); CT = np.array([TASKS.index(v[0]) for v in V])
+CFG = json.loads((HERE / 'configs/candidates.json').read_text('utf8')); DEV = 'cuda'; OUT = CACHE / 'models'; OUT.mkdir(parents=True, exist_ok=True); FREEZE = HERE / 'configs/frozen'; V = vocabulary(); K = len(V); CT = np.array([TASKS.index(v[0]) for v in V])
 torch.backends.cudnn.deterministic = True; META = {c['clip_id']: c for c in clips()}
 def feats(enc, ids): return [torch.from_numpy(np.load(CACHE / f'features/{enc}/{i}.npy').astype(np.float32)) for i in ids]
 def norm(X): a = torch.cat(X); return a.mean(0), a.std(0) + 1e-3
@@ -101,16 +101,29 @@ def score_clips(k, blob, ids):
     R = feats(enc, ids)
     if kind == 'gru': q = CFG['mistakes']['gru']; X = [((x[::5 // q['rate_hz']] - b['mu']) / b['sd']).to(DEV) for x in R]; return np.mean([run_clip(s, X, q) for s in b['states']], 0)
     P = torch.stack([pool(x[:10 if kind == 'first2s' else None]) for x in R]); return (((P - b['mu']) / b['sd']).double() @ b['w'][:-1] + b['w'][-1]).numpy()
-def freeze(name, x): f = json.loads(FREEZE.read_text('utf8')) if FREEZE.exists() else {}; f[name] = x; dump(FREEZE, f)
+def freeze(name, x): dump(FREEZE / f'{name}.json', x)
 def mistakes(): freeze('mistakes', fit_mistakes([c['clip_id'] for c in clips('train')], [c['clip_id'] for c in clips('validation')], 'standard', True))
 def folds():
     r = {}
     for t in TASKS: f = fold(t); r[t] = fit_mistakes(f['train'], f['validation'], 'unseen_' + t, False); assert t not in r[t]['development_tasks']
     freeze('unseen_task', r)
+# ---- missing steps
+def step_runs(split, ids):
+    """Longest run in seconds of each step of the known task, per recording, from causal predictions."""
+    z = json.loads((FREEZE / 'actions.json').read_text('utf8')); k = max((k for k in z['chosen'] if k.startswith('gru/')), key=lambda k: z['chosen'][k]['validation_macro_f1']); m = torch.load(OUT / f"action_gru_{k.split('/')[1]}.pt"); N = []; R = []
+    for s in m['states']: n = Net(len(m['mu']), m['hidden'], K, 0).to(DEV); n.load_state_dict(s); N.append(n.eval())
+    for i, x in zip(ids, feats(k.split('/')[1], ids)):
+        with torch.no_grad(): p = torch.stack([n(((x - m['mu']) / m['sd']).to(DEV)[None])[0][0].softmax(1) for n in N]).mean(0).cpu().numpy()
+        C = np.where(CT == TASKS.index(META[i]['task']))[0]; q = C[p[:, C].argmax(1)]; b = {c: 0 for c in C}; run = 0
+        for j, c in enumerate(q): run = run + 1 if j and q[j - 1] == c else 1; b[c] = max(b[c], run)
+        R.append({int(c): v / 5 for c, v in b.items()})
+    return k, R
+def missing():
+    ids = [c['clip_id'] for c in clips('validation')]; y = np.array([int(META[i]['has_mistake']) for i in ids]); k, R = step_runs('validation', ids); S = {t: binary(y, [min(r.values()) < t for r in R]) for t in CFG['missing_step']['seconds']}; t = max(S, key=lambda t: S[t]['balanced_accuracy']); freeze('missing_step', dict(action_model=k, seconds=t, validation=S[t], all_settings={str(t): round(v['balanced_accuracy'], 3) for t, v in S.items()})); print(k, t, S[t], {t: round(v['balanced_accuracy'], 2) for t, v in S.items()})
 # ---- test
 def boot(fn, n, groups=None, B=1000): g = np.random.default_rng(0); v = [x for _ in range(B) if (x := fn(g.integers(0, n, n))) is not None and np.isfinite(x)]; return [float(np.quantile(v, .025)), float(np.quantile(v, .975))]
 def test():
-    Z = json.loads(FREEZE.read_text('utf8')); files = sorted(OUT.glob('*.pt')); assert {'actions', 'mistakes', 'unseen_task'} <= set(Z); ids = [c['clip_id'] for c in clips('test')]; Y = [y.numpy() for y in labels('test', ids)]; yy = np.concatenate(Y); ok = yy >= 0; cid = np.repeat(np.arange(len(ids)), [len(y) for y in Y])[ok]; A = {}; tk = [TASKS.index(META[i]['task']) for i in ids]
+    Z = {f.stem: json.loads(f.read_text('utf8')) for f in FREEZE.glob('*.json')}; files = sorted(OUT.glob('*.pt')); assert {'actions', 'mistakes', 'unseen_task', 'missing_step'} <= set(Z); ids = [c['clip_id'] for c in clips('test')]; Y = [y.numpy() for y in labels('test', ids)]; yy = np.concatenate(Y); ok = yy >= 0; cid = np.repeat(np.arange(len(ids)), [len(y) for y in Y])[ok]; A = {}; tk = [TASKS.index(META[i]['task']) for i in ids]
     trn = torch.cat(labels('train', [c['clip_id'] for c in clips('train')])); top = int(torch.bincount(trn[trn >= 0]).argmax()); y = yy[ok]
     def report(P, extra):  # P: list of per-clip logits
         p = torch.cat([l.argmax(1) for l in P]).cpu().numpy()[ok]; mask = [torch.tensor(np.where(CT == t, 0., -1e9), device=l.device, dtype=l.dtype) for l, t in zip(P, tk)]; pk = torch.cat([(l + m).argmax(1) for l, m in zip(P, mask)]).cpu().numpy()[ok]; yt_ = CT[y]; C = np.zeros((len(ids), K, 3)); np.add.at(C, (cid, y, 0), y == p); np.add.at(C, (cid, y, 1), 1); np.add.at(C, (cid, p, 2), 1)
@@ -132,9 +145,10 @@ def test():
             s = np.full(len(ids), float(z['majority'])) if k == 'majority' else score_clips(k, b, ids); p = s > (.5 if k == 'majority' else z['pipelines'][k]['threshold']); R[k] = binary(yb, p) | dict(auroc=None if k == 'majority' else auroc(yb, s), balanced_accuracy_ci95=boot(lambda i: binary(yb[i], p[i])['balanced_accuracy'] if 0 < yb[i].sum() < len(i) else None, len(ids)), per_task={t: binary(yb[j], p[j]) for t in TASKS if len(j := np.array([n for n, i in enumerate(ids) if META[i]['task'] == t], int))}, predictions=[int(q) for q in p])
         return dict(selected=z['winner'], results=R, clip_ids=ids, truth=[int(v) for v in yb])
     M = clipwise(Z['mistakes'], 'standard', ids); U = {t: clipwise(Z['unseen_task'][t], 'unseen_' + t, fold(t)['test']) for t in TASKS}
-    pooled = {}
+    pooled = {}; kk, R = step_runs('test', ids); assert kk == Z['missing_step']['action_model']; yb = np.array(M['truth']); p = np.array([min(r.values()) < Z['missing_step']['seconds'] for r in R]); M['results']['missing_step'] = binary(yb, p) | dict(auroc=None, balanced_accuracy_ci95=boot(lambda i: binary(yb[i], p[i])['balanced_accuracy'] if 0 < yb[i].sum() < len(i) else None, len(ids)), per_task={t: binary(yb[j], p[j]) for t in TASKS if len(j := np.array([n for n, i in enumerate(ids) if META[i]['task'] == t], int))}, predictions=[int(q) for q in p])
+    tg = {(r['clip_id'], int(r['step_index'])): r for r in table(PREP / 'step_targets.csv')}; G = [(tg[i, V[c][1]]['interval_count'] == '0', v < Z['missing_step']['seconds']) for i, r in zip(ids, R) if META[i]['has_step_targets'] == '1' for c, v in r.items()]; M['skipped_steps'] = dict(note='steps without any reference interval, in recordings that have step targets') | binary([a for a, _ in G], [b for _, b in G])
     for k in ['majority', 'duration', 'selected']: tr = sum((U[t]['truth'] for t in TASKS), []); pr = sum((U[t]['results'][U[t]['selected'] if k == 'selected' else k]['predictions'] for t in TASKS), []); pooled[k] = binary(tr, pr)
-    dump(RES / 'test_results.json', dict(frozen_selection_sha256=hashlib.sha256(FREEZE.read_bytes()).hexdigest(), models_sha256={f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in files}, actions=dict(selected=Z['actions']['winner'], majority=maj, results=A), mistakes=M, unseen_task=dict(folds=U, all_folds=pooled)))
+    dump(RES / 'test_results.json', dict(frozen_selection_sha256={f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(FREEZE.glob('*.json'))}, models_sha256={f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in files}, actions=dict(selected=Z['actions']['winner'], majority=maj, results=A), mistakes=M, unseen_task=dict(folds=U, all_folds=pooled)))
     print('actions majority', maj); [print(k, round(v['validation'], 3), round(v['macro_f1'], 3), [round(c, 3) for c in v['ci95']], round(v['accuracy'], 3), 'task known', round(v['macro_f1_task_known'], 3)) for k, v in A.items()]; sh = lambda r: (r['auroc'] and round(r['auroc'], 2), 'BA', round(r['balanced_accuracy'], 2), 'miss', f"{r['missed_mistakes']}/{r['mistakes']}", 'false', f"{r['false_alarms']}/{r['correct_recordings']}")
     [print('mistakes', k, sh(r)) for k, r in M['results'].items()]; print('selected', M['selected']); [print('unseen', t, U[t]['selected'], sh(U[t]['results'][U[t]['selected']]), 'majority', sh(U[t]['results']['majority'])) for t in TASKS]; print(pooled)
 if __name__ == '__main__': t = time.time(); globals()[sys.argv[1]](); print(sys.argv[1], 'took', round(time.time() - t), 's')
