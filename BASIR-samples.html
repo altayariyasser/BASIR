@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BASIR | Sample room</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5ef;color:#142e30;margin:0 auto;padding:24px 5%;max-width:1340px;font:16px/1.5 system-ui}header{display:flex;justify-content:space-between;border-bottom:1px solid #bbc6c1;padding:10px 0;font-weight:700}h1{font-size:clamp(28px,4vw,52px);letter-spacing:-.05em;line-height:1.09;margin:28px 0 10px}p{max-width:78ch}main{display:grid;grid-template-columns: minmax(260px,34%) 1fr;gap:24px;margin:28px 0}button{font:inherit;color:inherit;cursor:pointer}nav{display:flex;flex-direction:column;gap:5px;max-height:690px;overflow:auto}nav button{background:white;text-align:left;border:1px solid #dae0d9;padding:10px 16px;border-radius:9px}small{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#38645f}nav button[aria-current=true]{color:white;background:#134f49}nav button[aria-current=true] small{color:#b6edcc}article{padding:20px;border-radius:16px;background:white;min-width:0;align-self:start}h2{margin:5px 0 14px;line-height:1.2}video{width:100%;background:#102b2e;max-height:390px;aspect-ratio:16/9;border-radius:10px}a{color:#006654;font-weight:600}#links{display:flex;gap:18px;flex-wrap:wrap}#jump{border:none;background:#ddf2e3;padding:7px 13px;border-radius:7px}aside{padding:16px;background:#ebf5ee;border-left:3px solid #258267}footer{font-size:14px}#ar{font-size:20px;margin-top:7px}@media(max-width:760px){main{grid-template-columns:1fr}nav{max-height:210px}}
+</style>
+<header><span>BASIR &nbsp; / &nbsp; بصير</span><span>DATASET REVIEW</span></header>
+<h1>What can the camera verify?</h1>
+<p>Start with the three PC clips. Choose a sample, then press play. The time button jumps to a relevant moment. An omitted step has no exact timestamp, so check the earlier footage too.</p>
+<main><nav id="menu"></nav><article><small id="tag"></small><h2 id="title"></h2><div id="screen"></div><button id="jump"></button><p id="note"></p><aside><small>Example BASIR response · written for this review</small><div id="ar" dir="rtl" lang="ar"></div></aside><p id="links"></p></article></main>
+<footer><b>Sources and limits</b><p>Videos remain on their publishers’ sites. Playback requires internet and may use substantial data. If playback fails, open the video page. I checked metadata and labels, not every frame. All spoken examples are proposed lines. Do not use them to certify mechanical safety.</p>
+<p><a href="https://huggingface.co/datasets/FraunhoferIPK/IndEgo">IndEgo · Chavan et al., Fraunhofer IPK</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Times rounded and labels summarized. The PC index uses 1-based positions in the source task template, not necessarily the chronological order of actions. <a href="BASIR-PC-index.csv">46-clip index</a>.</p>
+<p><a href="https://github.com/coin-dataset/annotations">COIN</a> · Noncommercial annotation license. YouTube videos retain their own rights. <a href="https://huggingface.co/datasets/akumalondon/egocentric-car-service-stereo-sample">Akuma London</a> · CC BY-NC 4.0. Check terms before public reuse.</p></footer>
+<script>
+const hf='https://huggingface.co/datasets/', ind=hf+'FraunhoferIPK/IndEgo/', car=hf+'akumalondon/egocentric-car-service-stereo-sample/';
+const rows=[
+['22_u01_r07_c_01','PC · Correct example','RAM installation',55,'The human label places RAM installation at 00:55.5–01:13.3. This run has no recorded mistakes. Compare it with the next two examples.','أشوف الرام في مكانها. خلّنا نراجع الخطوة التالية.'],
+['22_u14_r03_m_03','PC · Omission','RAM skipped',92,'The case starts closing at 01:32.4. The record flags the RAM step as missing. Replay from the beginning to see what happened before closure.','لحظة، ما شفت تركيب الرام. ورّني مكانها قبل ما نكمل.'],
+['22_u14_r03_m_04','PC · Omission','Fan skipped',98,'The case starts closing at 01:38.7. The annotated mistake is a missing fan. Compare with the correct clip around 01:24.','ما قدرت أتأكد من تركيب المروحة. ورّني مكانها.'],
+['11_u01_r07_m_01','Workstation','PC setup',64,'Mouse connection starts at 01:04.2. The final computer power-on step is marked missing. A cable in view alone does not establish that the PC is running.','باقي نتأكد إن الجهاز اشتغل. ورّني الشاشة.'],
+['02_u01_r01_m_02','Logistics','Packing an incomplete order',39,'Sealing starts at 00:39.1. The annotation flags a forgotten item. The packing list would be the reference for a live coach.','قبل ما تقفل الكرتون، راجع عدد القطع مع قائمة الطلب.'],
+['16_u01_r02_m_02','Maintenance','Wrong battery size',21,'Insertion starts at 00:21.2. The labels flag the wrong size, missing closure and missing final test. Ask for a close view if the size is unreadable.','قرّب البطارية عشان نقدر نقارن المقاس المطلوب.'],
+['23_u01_r01_m_02','Equipment','Camera mount assembly',122,'The second annotated interval begins at 02:02. The step-level labels flag an omitted holder bar attachment, camera attachment and inspection. An attempt does not establish completion.','ما تأكدت إن الكاميرا تركبت على الحامل. ورّني الحامل كامل.'],
+['car','Workshop · first person','Real car service',0,'Akuma London episode 0. A mechanic removes the front of a car. The left-camera file is about 501 MB. No step-level mistake labels are provided.','ورّني الجزء اللي تشتغل عليه من زاوية أوضح.'],
+['Mk9lciiwkqQ','COIN · car','Car tire change',11,'COIN marks a fastener-related action at 00:11–00:19. These are activity labels only. Do not infer torque from video.','أقدر أشوف حركة الأداة، لكن ما أقدر أؤكد عزم الربط من الفيديو.'],
+['0yWx7c5zkB8','COIN · car','Windshield wiper blade',35,'The old rubber strip is being removed at 00:35–00:39. The new strip is labeled at 00:42–00:51.','ورّني طرف المسّاحة عشان أشوف الشريط بوضوح.'],
+['i5K-DXt9djA','COIN · bicycle','Road bike tire change',35,'Wheel removal is labeled at 00:35–00:49 and inner tube removal at 01:11–01:13.','ورّني الأنبوب الداخلي عشان نراجع الخطوة.']
+];
+const el=id=>document.getElementById(id);
+function show(i){
+ const [id,tag,title,t,note,ar]=rows[i],isPC=id.includes('_u'),ak=id==='car',yt=!isPC&&!ak,task=Number(id.slice(0,2)),folder='Mistake_Detection/Task_'+task+'/',path=ak?'videos/observation.images.left/chunk-000/file-000.mp4':folder+'mp4_480/'+id+'_480.mp4',base=ak?car:ind;
+ [...el('menu').children].forEach((b,j)=>b.setAttribute('aria-current',j===i));
+ for(let [k,v] of Object.entries({tag,title,note,ar}))el(k).textContent=v;
+ el('screen').replaceChildren();el('links').replaceChildren();el('jump').hidden=yt||!t;
+ function link(label,url){let a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=label;el('links').append(a)}
+ if(yt){link('Watch on YouTube at '+t+'s','https://www.youtube.com/watch?v='+id+'&t='+t+'s');link('COIN annotations','https://github.com/coin-dataset/annotations/blob/master/COIN.json');return}
+ let v=document.createElement('video');v.controls=true;v.preload='none';v.playsInline=true;v.src=base+'resolve/main/'+path;el('screen').append(v);
+ el('jump').textContent='Jump to '+Math.floor(t/60)+':'+String(t%60).padStart(2,'0');el('jump').onclick=()=>{v.currentTime=t;v.play().catch(()=>{})};
+ link('Video page',base+'blob/main/'+path);
+ if(isPC){link('Step times',ind+'blob/main/'+folder+'annotations/keystep_annotations/'+id+'_keystep.json');link('Mistake labels',ind+'blob/main/Mistake_Detection/renamed_annotation_mistakes/A_Task_'+id.slice(0,2)+'.json')}
+}
+rows.forEach(([id,tag,name],i)=>{let b=document.createElement('button');b.innerHTML='<small>'+String(i+1).padStart(2,'0')+' · '+tag+'</small>'+name;b.onclick=()=>show(i);el('menu').append(b)});show(0)
+</script></html>
