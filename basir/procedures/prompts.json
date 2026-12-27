@@ -1,0 +1,18 @@
+{
+ "clearer_view": {"en": "I can't see the wheel clearly. Please move your hand away.", "ar": "ما أقدر أشوف العجلة بوضوح. أبعد يدك شوي."},
+ "mat_not_visible": {"en": "I can't see the whole mat. Adjust the camera so the corner markers are visible.", "ar": "ما أشوف اللوحة كاملة. عدل الكاميرا حتى تظهر علامات الزوايا."},
+ "bad_lighting": {"en": "The lighting is not good enough to check colors. Add light or remove the glare.", "ar": "الإضاءة ما تكفي للتأكد من الألوان. زد الإضاءة أو أبعد الانعكاس."},
+ "checking": {"en": "Hold on. I need a steady, clear view before I can confirm.", "ar": "لحظة. أحتاج أشوفها بوضوح وثبات قبل ما أأكد."},
+ "waiting_confirm": {"en": "It looks right. Please wait for the supervisor to confirm.", "ar": "تبدو صحيحة. انتظر تأكيد المشرف."},
+ "supervisor": {"en": "I can't settle this step myself. A supervisor needs to look at it.", "ar": "ما أقدر أحسم هذه الخطوة. لازم المشرف يشوفها."},
+ "order": {"en": "You skipped a step. Finish the earlier wheel first.", "ar": "فيه خطوة ناقصة. ركب العجلة اللي قبلها أول."},
+ "undone": {"en": "An earlier wheel has changed. Let's fix that one first.", "ar": "فيه عجلة سابقة تغيرت. خلنا نصلحها أول."},
+ "camera_lost": {"en": "The camera stopped. Your progress is saved, and nothing will be approved until it is back.", "ar": "توقفت الكاميرا. تقدمك محفوظ، وما راح أعتمد أي خطوة حتى ترجع."},
+ "camera_back": {"en": "The camera is back. Let me look again.", "ar": "رجعت الكاميرا. خلني أشوف مرة ثانية."},
+ "finished": {"en": "All steps are checked. The supervisor will review your session.", "ar": "اكتملت كل الخطوات. المشرف راح يراجع الجلسة."},
+ "not_heard": {"en": "I didn't catch that. You can say repeat, help or check, or use the buttons.", "ar": "ما سمعتك زين. قل: أعد، أو ساعدني، أو تأكد، أو استخدم الأزرار."},
+ "paused": {"en": "Paused. Say continue when you are ready.", "ar": "توقفنا مؤقتًا. قل: كمل، إذا كنت جاهز."},
+ "resumed": {"en": "Let's continue.", "ar": "نكمل."},
+ "confirmed": {"en": "The supervisor confirmed this step.", "ar": "المشرف أكد هذه الخطوة."},
+ "reopened": {"en": "The supervisor asked you to do this step again.", "ar": "المشرف طلب إعادة هذه الخطوة."}
+}

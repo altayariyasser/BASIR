@@ -10,3 +10,9 @@ data/
 # blinded rating: names stay local until the ratings are complete
 benchmarks/reasoning_langgraph/results/extended/human/
 benchmarks/reasoning_langgraph/results/aggregated/human_key_v2.json
+# product
+.pytest_cache/
+*.webm
+*.mjpeg
+.cache/
+basir-data/

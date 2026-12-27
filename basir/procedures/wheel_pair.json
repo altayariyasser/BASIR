@@ -1,0 +1,25 @@
+{
+ "id": "wheel_pair", "version": 1, "verifier": "mat_v1", "approved_by": null,
+ "title": {"en": "Fit the wheel pair", "ar": "تركيب العجلتين"},
+ "summary": {"en": "Front wheel blue side up, then rear wheel yellow side up.", "ar": "العجلة الأمامية بالوجه الأزرق، ثم الخلفية بالوجه الأصفر."},
+ "steps": [
+  {"id": "front", "target": "front", "expect": "blue",
+   "title": {"en": "Front wheel", "ar": "العجلة الأمامية"},
+   "say": {
+    "instruct": {"en": "Place the front wheel inside the front ring, blue side up.", "ar": "ضع العجلة الأمامية داخل الدائرة الأمامية، والوجه الأزرق للأعلى."},
+    "wrong_face": {"en": "I can see the yellow side at the front. Flip the wheel so blue faces up.", "ar": "الوجه الأصفر ظاهر في الأمام. اقلب العجلة حتى يظهر الأزرق."},
+    "misaligned": {"en": "The front wheel is off center. Move it fully inside the ring.", "ar": "العجلة الأمامية مو في المنتصف. حركها حتى تصير داخل الدائرة."},
+    "missing": {"en": "The front wheel is not in place yet. Put it inside the front ring.", "ar": "العجلة الأمامية ما ركبت للحين. ضعها داخل الدائرة الأمامية."},
+    "done": {"en": "Correct. The front wheel shows blue.", "ar": "صحيح. العجلة الأمامية على الوجه الأزرق."},
+    "why": {"en": "The blue face marks the outer side of the front wheel in this exercise.", "ar": "الوجه الأزرق يحدد الجهة الخارجية للعجلة الأمامية في هذا التمرين."}}},
+  {"id": "rear", "target": "rear", "expect": "yellow",
+   "title": {"en": "Rear wheel", "ar": "العجلة الخلفية"},
+   "say": {
+    "instruct": {"en": "Now place the rear wheel inside the rear ring, yellow side up.", "ar": "الآن ضع العجلة الخلفية داخل الدائرة الخلفية، والوجه الأصفر للأعلى."},
+    "wrong_face": {"en": "I can see the blue side at the rear. Flip the wheel so yellow faces up.", "ar": "الوجه الأزرق ظاهر في الخلف. اقلب العجلة حتى يظهر الأصفر."},
+    "misaligned": {"en": "The rear wheel is off center. Move it fully inside the ring.", "ar": "العجلة الخلفية مو في المنتصف. حركها حتى تصير داخل الدائرة."},
+    "missing": {"en": "The rear wheel is not in place yet. Put it inside the rear ring.", "ar": "العجلة الخلفية ما ركبت للحين. ضعها داخل الدائرة الخلفية."},
+    "done": {"en": "Correct. The rear wheel shows yellow.", "ar": "صحيح. العجلة الخلفية على الوجه الأصفر."},
+    "why": {"en": "The rear wheel is mounted the other way round, so its yellow face is visible.", "ar": "العجلة الخلفية تركب بالاتجاه المعاكس، لذلك يظهر الوجه الأصفر."}}}
+ ]
+}
